@@ -4,6 +4,26 @@ Consigner ici seulement les ajouts et déplacements effectifs, avec la date, les
 IDs concernés et une justification qualitative. Pour une veille sans changement,
 indiquer « classement vérifié, conservé » dans son compte rendu.
 
+## 30 novembre 2026 — couverture du traitement du VIH dans le monde
+
+- Nouvelle fiche `hommes-vih-couverture-traitement-monde-2025` : neuvième parmi
+  les hommes, position 17 après réentrelacement, après la tuberculose mondiale
+  et avant les accidents du travail en France. Enjeu mondial de prise en charge
+  d’une infection chronique grave, population de plusieurs dizaines de millions
+  de personnes et écart de couverture documenté dans les estimations ONUSIDA.
+  La récence du rapport ne motive pas ce rang ; les grandes mortalités et
+  l’incidence mondiale de tuberculose conservent leur priorité.
+- Confiance moyenne : estimations modélisées et bornes d’incertitude larges.
+  Comparaison de la part traitée parmi les personnes de 15 ans ou plus vivant
+  avec le VIH de chaque sexe, pas des seuls diagnostics ni de la population
+  générale. Le taux ne fournit ni une mesure de refus individuel de soins ni
+  un décompte des décès par sexe. Davantage de femmes sans traitement dans
+  deux régions africaines peut coexister avec une meilleure couverture féminine.
+- Priorités internes des 114 fiches antérieures conservées. Alternance hommes
+  puis femmes recomposée ; `hommes-esperance-vie` première, mpox dernier parmi
+  les hommes et accessible par recherche. Les positions globales suivantes
+  se décalent mécaniquement ; aucune autre fiche factuelle ou date modifiée.
+
 ## 15 novembre 2026 — tuberculose, incidence mondiale estimée
 
 - Nouvelle fiche `hommes-tuberculose-cas-estimes-monde-2025` : huitième parmi

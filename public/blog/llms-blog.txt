@@ -13,6 +13,14 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### VIH : 74 % des hommes et 84 % des femmes sous traitement dans l’estimation mondiale 2025
+- URL: https://isora.info/blog/2026-11-30-vih-traitement-femmes-hommes-monde-2025/
+- Date: 2026-11-30
+- Sujet: Santé, mortalité et parcours de soin
+- Fiches isora liees: hommes-vih-couverture-traitement-monde-2025
+- Resume: Le rapport ONUSIDA publié le 24 novembre 2026 examine l’accès à la prévention et au traitement du VIH dans le monde. Les estimations pour 2025 indiquent une couverture du traitement plus faible chez les hommes de 15 ans ou plus vivant avec le virus. Les taux, les effectifs de personnes non traitées et les limites de modélisation doivent être distingués.
+- Sources: ONUSIDA (novembre 2026 ; estimations 2025): https://www.unaids.org/sites/default/files/2026-11/20261124_Global_HIV_Factsheet.pdf; ONUSIDA (24 novembre 2026): https://www.unaids.org/sites/default/files/2026-11/2026-WAD-report_0.pdf; ONUSIDA (novembre 2026): https://www.unaids.org/sites/default/files/2026-11/GAU2026-report_Annex-Methods.pdf; Organisation mondiale de la Santé (27 juillet 2026): https://www.who.int/news-room/fact-sheets/detail/hiv-aids
+
 ### Violences domestiques : le nouvel écart mesuré en Angleterre et au pays de Galles
 - URL: https://isora.info/blog/2026-11-28-violences-domestiques-femmes-hommes-angleterre-galles-2026/
 - Date: 2026-11-28

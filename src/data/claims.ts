@@ -107,6 +107,68 @@ type RawClaim = Omit<
 
 const rawClaims: RawClaim[] = [
   {
+    "id": "hommes-vih-couverture-traitement-monde-2025",
+    "side": "hommes",
+    "angle": "désavantage_subi",
+    "domain": "Santé",
+    "title": "VIH : une couverture du traitement plus faible chez les hommes dans l’estimation mondiale",
+    "metric": "74 % H / 84 % F",
+    "summary": "Le VIH, virus de l’immunodéficience humaine, affaiblit les défenses immunitaires. Les traitements antirétroviraux freinent sa multiplication. Pour 2025, l’ONUSIDA estime que 74 % des hommes de 15 ans ou plus vivant avec le VIH reçoivent ce traitement, contre 84 % des femmes du même âge vivant avec le VIH, dans le monde. Le dénominateur inclut les infections estimées, diagnostiquées ou non.",
+    "tags": [
+      "santé",
+      "VIH",
+      "traitement",
+      "accès aux soins",
+      "Monde",
+      "ONUSIDA"
+    ],
+    "source": {
+      "label": "Fact sheet 2026 — page 1 : couverture du traitement chez les femmes et hommes de 15 ans ou plus",
+      "publisher": "ONUSIDA",
+      "url": "https://www.unaids.org/sites/default/files/2026-11/20261124_Global_HIV_Factsheet.pdf",
+      "date": "novembre 2026 ; estimations 2025"
+    },
+    "additionalSources": [
+      {
+        "label": "Ending AIDS Starts With Access — pages 50–51 : couverture et effectifs sans traitement selon les régions",
+        "publisher": "ONUSIDA",
+        "url": "https://www.unaids.org/sites/default/files/2026-11/2026-WAD-report_0.pdf",
+        "date": "24 novembre 2026 ; estimations 2025"
+      },
+      {
+        "label": "Methods for deriving UNAIDS HIV estimates — pages 1–4 : modèles et bornes d’incertitude",
+        "publisher": "ONUSIDA",
+        "url": "https://www.unaids.org/sites/default/files/2026-11/GAU2026-report_Annex-Methods.pdf",
+        "date": "novembre 2026"
+      },
+      {
+        "label": "HIV and AIDS — définition du VIH et traitement antirétroviral",
+        "publisher": "Organisation mondiale de la Santé",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+        "date": "27 juillet 2026"
+      }
+    ],
+    "confidence": "moyenne",
+    "lastChecked": "30 novembre 2026",
+    "nuance": "Bornes d’incertitude ONUSIDA : 56–88 % pour les hommes et 63 % à plus de 98 % pour les femmes ; elles ne donnent pas un intervalle de l’écart entre sexes. Ces estimations combinent modèles et données nationales, sans mesurer un refus individuel de soins ni une cause unique. Un taux de couverture plus élevé peut coexister avec davantage de personnes non traitées : en Afrique orientale et australe, le rapport estime 1,5 million de femmes de 15 ans ou plus sans traitement, contre 1,4 million d’hommes en 2025. Le résultat mondial ne décrit pas chaque pays, ni la situation de novembre 2026.",
+    "translations": {
+      "en": {
+        "title": "HIV: lower treatment coverage among men in the global estimate",
+        "summary": "HIV, the human immunodeficiency virus, weakens the immune system. Antiretroviral medicines suppress its replication. For 2025, UNAIDS estimates that 74% of men aged 15 and over living with HIV were receiving this treatment worldwide, compared with 84% of women of the same age living with HIV. The denominator includes estimated infections, diagnosed or not.",
+        "nuance": "UNAIDS uncertainty bounds are 56–88% for men and 63% to over 98% for women; they do not provide an interval for the difference between sexes. These estimates combine models and national data and do not measure individual denial of care or a single cause. Higher coverage can coexist with more untreated people: in eastern and southern Africa, the report estimates 1.5 million women aged 15 and over without treatment, compared with 1.4 million men in 2025. The global result does not describe every country or the situation in November 2026.",
+        "sourcePopulation": "Population measured: males and females aged 15 and over living with HIV in UNAIDS global estimates for 2025, whether diagnosed or not. Treatment coverage is calculated within each sex. Source categories do not measure chromosomes.",
+        "tags": [
+          "health",
+          "HIV",
+          "treatment",
+          "access to care",
+          "World",
+          "UNAIDS"
+        ]
+      }
+    }
+  },
+  {
     "id": "hommes-tuberculose-cas-estimes-monde-2025",
     "side": "hommes",
     "angle": "désavantage_subi",
@@ -4732,6 +4794,8 @@ const rawClaims: RawClaim[] = [
 ];
 
 const sourcePopulationLabels: Record<string, string> = {
+  "hommes-vih-couverture-traitement-monde-2025":
+    "Population mesurée : hommes et femmes de 15 ans ou plus vivant avec le VIH dans les estimations mondiales ONUSIDA pour 2025, diagnostiqués ou non. Proportion sous traitement calculée séparément dans chaque sexe. Les catégories de la source ne mesurent pas les chromosomes.",
   "hommes-tuberculose-cas-estimes-monde-2025": "Hommes et femmes de 15 ans ou plus dans les estimations mondiales d’incidence de la tuberculose pour 2025, rapport OMS 2026. Les moins de 15 ans constituent un groupe distinct. Estimations fondées sur surveillance, enquêtes et modèles ; catégories de sexe de la source, sans mesure des chromosomes.",
   "femmes-episodes-depressifs-france-2024":
     "Adultes de 18 à 79 ans interrogés dans le Baromètre de Santé publique France 2024, France hexagonale, Guadeloupe, Martinique, Guyane et La Réunion, hors Mayotte ; 34 795 réponses exploitables pour la prévalence. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
@@ -4972,6 +5036,15 @@ type ClaimMeta = {
 };
 
 const claimMetadata: Record<string, ClaimMeta> = {
+  "hommes-vih-couverture-traitement-monde-2025": {
+    "pays_ou_zone": "Monde",
+    "regionScope": "Monde",
+    "periode_debut": "2025",
+    "periode_fin": "2025",
+    "statut_temporel": "actuel",
+    "intensite_contextuelle": "forte",
+    "legalType": "proportion estimée sous traitement antirétroviral parmi les personnes de 15 ans ou plus vivant avec le VIH de chaque sexe ; pas un taux de traitement parmi les seuls diagnostics"
+  },
   "hommes-violence-domestique-royaume-uni": {
     "pays_ou_zone": "Angleterre et pays de Galles",
     "regionScope": "Europe",

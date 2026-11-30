@@ -2,8 +2,61 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-11-28T20:26:16.494Z",
+  "generatedAt": "2026-11-30T22:13:13.727Z",
   "posts": [
+    {
+      "id": "2026-11-30-vih-traitement-femmes-hommes-monde-2025",
+      "title": "VIH : 74 % des hommes et 84 % des femmes sous traitement dans l’estimation mondiale 2025",
+      "url": "https://isora.info/blog/2026-11-30-vih-traitement-femmes-hommes-monde-2025/",
+      "description": "Le rapport ONUSIDA de novembre éclaire l’écart de couverture du traitement du VIH : population mesurée, incertitude et différence entre taux et effectifs.",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T01:41:53Z",
+      "updatedAt": "2026-11-30T01:41:53Z",
+      "topic": {
+        "id": "sante-mortalite",
+        "label": "Santé, mortalité et parcours de soin"
+      },
+      "keywords": [
+        "VIH traitement femmes hommes 2025",
+        "ONUSIDA rapport novembre 2026",
+        "74 % hommes 84 % femmes",
+        "couverture antirétrovirale estimations"
+      ],
+      "relatedClaimIds": [
+        "hommes-vih-couverture-traitement-monde-2025"
+      ],
+      "readingMinutes": 3,
+      "sources": [
+        {
+          "title": "Fact sheet 2026 — Global HIV statistics",
+          "publisher": "ONUSIDA",
+          "url": "https://www.unaids.org/sites/default/files/2026-11/20261124_Global_HIV_Factsheet.pdf",
+          "date": "novembre 2026 ; estimations 2025",
+          "type": "fiche chiffrée primaire ; page 1, couverture par sexe chez les 15 ans ou plus"
+        },
+        {
+          "title": "Ending AIDS Starts With Access — UNAIDS Global AIDS Update 2026",
+          "publisher": "ONUSIDA",
+          "url": "https://www.unaids.org/sites/default/files/2026-11/2026-WAD-report_0.pdf",
+          "date": "24 novembre 2026",
+          "type": "rapport primaire ; pages 50–51 (feuilles PDF 52–53), taux et effectifs régionaux"
+        },
+        {
+          "title": "Methods for deriving UNAIDS HIV estimates",
+          "publisher": "ONUSIDA",
+          "url": "https://www.unaids.org/sites/default/files/2026-11/GAU2026-report_Annex-Methods.pdf",
+          "date": "novembre 2026",
+          "type": "annexe méthodologique ; pages 1–4 (feuilles PDF 3–6), données, modèles et incertitude"
+        },
+        {
+          "title": "HIV and AIDS",
+          "publisher": "Organisation mondiale de la Santé",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+          "date": "27 juillet 2026",
+          "type": "repères médicaux : définitions du VIH, du sida et du traitement"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-violences-domestiques-femmes-hommes-angleterre-galles-2026",
       "title": "Violences domestiques : le nouvel écart mesuré en Angleterre et au pays de Galles",

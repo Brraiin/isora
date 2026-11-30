@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "hommes-vih-couverture-traitement-monde-2025",
+    "side": "hommes",
+    "claimTitle": "VIH : une couverture du traitement plus faible chez les hommes dans l’estimation mondiale",
+    "claimMetric": "74 % H / 84 % F",
+    "blogTitle": "VIH : 74 % des hommes et 84 % des femmes sous traitement dans l’estimation mondiale 2025",
+    "blogUrl": "/blog/2026-11-30-vih-traitement-femmes-hommes-monde-2025/",
+    "date": "2026-11-30",
+    "updatedAt": "2026-11-30T01:41:53Z"
+  },
+  {
     "claimId": "hommes-violence-domestique-royaume-uni",
     "side": "hommes",
     "claimTitle": "Violences domestiques en Angleterre et au pays de Galles : victimes des deux sexes",

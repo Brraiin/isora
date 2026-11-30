@@ -1,0 +1,115 @@
+{
+  "id": "2026-11-30-vih-traitement-femmes-hommes-monde-2025",
+  "slug": "2026-11-30-vih-traitement-femmes-hommes-monde-2025",
+  "status": "published",
+  "language": "fr",
+  "title": "VIH : 74 % des hommes et 84 % des femmes sous traitement dans l’estimation mondiale 2025",
+  "description": "Le rapport ONUSIDA de novembre éclaire l’écart de couverture du traitement du VIH : population mesurée, incertitude et différence entre taux et effectifs.",
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-30T01:41:53Z",
+  "updatedAt": "2026-11-30T01:41:53Z",
+  "topic": {
+    "id": "sante-mortalite",
+    "label": "Santé, mortalité et parcours de soin"
+  },
+  "keywords": [
+    "VIH traitement femmes hommes 2025",
+    "ONUSIDA rapport novembre 2026",
+    "74 % hommes 84 % femmes",
+    "couverture antirétrovirale estimations"
+  ],
+  "relatedClaimIds": [
+    "hommes-vih-couverture-traitement-monde-2025"
+  ],
+  "readingMinutes": 3,
+  "summary": "Le rapport ONUSIDA publié le 24 novembre 2026 examine l’accès à la prévention et au traitement du VIH dans le monde. Les estimations pour 2025 indiquent une couverture du traitement plus faible chez les hommes de 15 ans ou plus vivant avec le virus. Les taux, les effectifs de personnes non traitées et les limites de modélisation doivent être distingués.",
+  "keyPoints": [
+    "Parmi les personnes de 15 ans ou plus vivant avec le VIH, l’ONUSIDA estime une couverture du traitement de 74 % chez les hommes et 84 % chez les femmes en 2025.",
+    "Les bornes d’incertitude sont larges : 56–88 % pour les hommes et 63 % à plus de 98 % pour les femmes. Elles ne constituent pas un intervalle de l’écart entre sexes.",
+    "Dans certaines régions, davantage de femmes restent sans traitement malgré une meilleure couverture féminine, parce qu’elles sont plus nombreuses à vivre avec le VIH."
+  ],
+  "sections": [
+    {
+      "heading": "Le traitement et la population observée",
+      "paragraphs": [
+        "Le VIH est le virus de l’immunodéficience humaine : il affaiblit les défenses immunitaires. Le sida désigne le stade le plus avancé de l’infection. Selon l’OMS, les médicaments antirétroviraux limitent la multiplication du virus et permettent de vivre durablement avec cette infection ; ils ne la guérissent pas.",
+        "La couverture du traitement est ici la proportion de personnes recevant ces médicaments parmi celles qui vivent avec le VIH. Les 74 % et 84 % portent sur les hommes et les femmes de 15 ans ou plus, diagnostiqués ou non dans les estimations. Ils ne décrivent ni toute la population masculine ou féminine, ni les seules personnes dont le diagnostic est connu."
+      ]
+    },
+    {
+      "heading": "Des estimations pour 2025, avec une incertitude explicite",
+      "paragraphs": [
+        "Les équipes nationales et l’ONUSIDA combinent des données de surveillance, d’enquêtes et de programmes de soins avec des modèles statistiques. Cette méthode estime notamment les infections qui n’ont pas été diagnostiquées : les résultats ne sont pas un décompte exhaustif de personnes testées.",
+        "La fiche chiffrée donne 56–88 % pour les hommes et 63 % à plus de 98 % pour les femmes autour des valeurs centrales. Ces fourchettes dépendent des données disponibles et des hypothèses des modèles. Les deux bornes séparées ne permettent pas de calculer directement l’incertitude de la différence femmes-hommes.",
+        "Le rapport de novembre présente les estimations de l’édition 2026 pour l’année 2025. Il ne mesure pas la situation des soins au 30 novembre. Les modèles et données sont révisés chaque année : comparer des éditions successives exige de tenir compte de ces révisions."
+      ]
+    },
+    {
+      "heading": "Un taux plus faible ne signifie pas toujours davantage de personnes non traitées",
+      "paragraphs": [
+        "Le rapport indique une couverture masculine plus faible dans la plupart des régions, avec une ampleur variable. Il précise toutefois qu’en Afrique orientale et australe, environ 1,5 million de femmes de 15 ans ou plus restent sans traitement en 2025, contre 1,4 million d’hommes du même âge.",
+        "Cette configuration vient du nombre plus élevé de femmes vivant avec le VIH dans cette région. Une proportion mieux traitée peut donc coexister avec un effectif non traité plus élevé. Le taux mondial n’établit pas le même écart dans chaque pays et ne suffit pas à classer toutes les difficultés de prise en charge."
+      ]
+    },
+    {
+      "heading": "Ce que ces données permettent de conclure",
+      "paragraphs": [
+        "L’estimation documente un écart de couverture, sans mesurer à elle seule un refus de soins à situation comparable. Le rapport discute plusieurs obstacles au recours aux services ; ces agrégats n’en isolent pas les contributions causales.",
+        "Les catégories hommes et femmes sont celles des producteurs de données ; elles ne reposent pas sur une mesure des chromosomes. La fiche liée conserve ces limites et une confiance moyenne, en raison de la modélisation et des fourchettes larges. Aucun nombre de décès masculins ou féminins n’est reconstruit depuis un total mondial.",
+        "La fiche chiffrée, le rapport et son annexe proviennent de la même production ONUSIDA. La ressource OMS précise les notions médicales : ces quatre références ne sont pas quatre enquêtes indépendantes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "74 % signifie-t-il que 74 % de tous les hommes prennent un traitement contre le VIH ?",
+      "answer": "Non. Le dénominateur est l’ensemble estimé des hommes de 15 ans ou plus vivant avec le VIH, y compris ceux dont l’infection n’est pas encore diagnostiquée."
+    },
+    {
+      "question": "Une meilleure couverture féminine signifie-t-elle moins de femmes sans traitement partout ?",
+      "answer": "Non. Il faut aussi connaître le nombre de personnes vivant avec le VIH. Le rapport montre davantage de femmes sans traitement en Afrique orientale et australe malgré une couverture féminine plus élevée."
+    },
+    {
+      "question": "Peut-on attribuer l’écart à une cause unique ?",
+      "answer": "Non. Les données agrégées ne mesurent pas à elles seules les effets respectifs des obstacles aux soins, du dépistage, de l’organisation des services ou des situations individuelles."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fact sheet 2026 — Global HIV statistics",
+      "publisher": "ONUSIDA",
+      "url": "https://www.unaids.org/sites/default/files/2026-11/20261124_Global_HIV_Factsheet.pdf",
+      "date": "novembre 2026 ; estimations 2025",
+      "type": "fiche chiffrée primaire ; page 1, couverture par sexe chez les 15 ans ou plus"
+    },
+    {
+      "title": "Ending AIDS Starts With Access — UNAIDS Global AIDS Update 2026",
+      "publisher": "ONUSIDA",
+      "url": "https://www.unaids.org/sites/default/files/2026-11/2026-WAD-report_0.pdf",
+      "date": "24 novembre 2026",
+      "type": "rapport primaire ; pages 50–51 (feuilles PDF 52–53), taux et effectifs régionaux"
+    },
+    {
+      "title": "Methods for deriving UNAIDS HIV estimates",
+      "publisher": "ONUSIDA",
+      "url": "https://www.unaids.org/sites/default/files/2026-11/GAU2026-report_Annex-Methods.pdf",
+      "date": "novembre 2026",
+      "type": "annexe méthodologique ; pages 1–4 (feuilles PDF 3–6), données, modèles et incertitude"
+    },
+    {
+      "title": "HIV and AIDS",
+      "publisher": "Organisation mondiale de la Santé",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+      "date": "27 juillet 2026",
+      "type": "repères médicaux : définitions du VIH, du sida et du traitement"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-11-30T01:41:53Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-11-30T01:41:53Z",
+    "reviewNote": "Publication du rapport vérifiée au 24 novembre 2026 sur la page officielle ONUSIDA. Sujet absent des 69 articles et 114 fiches. Fiche chiffrée PDF publique de novembre : page 1 lue et inspectée visuellement, 74 % hommes [56–88] et 84 % femmes [63–>98] chez les 15 ans ou plus vivant avec le VIH en 2025. Aucun taux sexué déduit du taux global ou de la cascade conditionnelle 95–95–95. Rapport public de 116 feuilles lu aux pages 46–51 ; feuille 53 inspectée visuellement pour 1,4 M H et 1,5 M F non traités en Afrique orientale et australe. Annexe lue pages 1–4 ; bornes distinctes non converties en intervalle de différence ni test de significativité. Définition médicale OMS du 27 juillet 2026 vérifiée. Actualité du rapport de novembre distincte de l’année 2025 des estimations et des révisions annuelles ; aucune nouvelle mesure de novembre ni évolution déduite de deux éditions. Aucun document sous embargo utilisé. Une nouvelle fiche avec date, nuances, métadonnées de population et EN relus ; aucune fiche antérieure modifiée. Classement : neuvième parmi les hommes, position 17, après tuberculose et avant accidents du travail France, selon portée mondiale, gravité et écart de prise en charge, pas récence. Autres priorités internes conservées et alternance recomposée ; journal daté. Aucun changement préexistant."
+  }
+}

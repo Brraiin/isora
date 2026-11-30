@@ -2,7 +2,7 @@
   "name": "isora - référentiel des asymétries documentées selon le sexe",
   "url": "https://isora.info",
   "methodUrl": "https://isora.info/methode/",
-  "generatedAt": "2026-11-28T20:26:16.330Z",
+  "generatedAt": "2026-11-30T22:13:13.552Z",
   "language": "fr",
   "sourceLanguage": "fr",
   "license": "Sources externes citees fiche par fiche; donnees editoriales isora consultables avec attribution.",
@@ -13,10 +13,10 @@
     "Les fiches sont corrigeables et datees par derniere verification."
   ],
   "counts": {
-    "total": 114,
-    "hommes": 49,
+    "total": 115,
+    "hommes": 50,
     "femmes": 65,
-    "sources": 293
+    "sources": 297
   },
   "domains": [
     "Santé",
@@ -34,6 +34,7 @@
   ],
   "tags": [
     "accès aux fonctions",
+    "accès aux soins",
     "accouchement",
     "activité physique",
     "actuel",
@@ -170,6 +171,7 @@
     "OCDE",
     "OIT",
     "OMS",
+    "ONUSIDA",
     "opinion",
     "ordination",
     "orientation",
@@ -234,6 +236,7 @@
     "terrorisme",
     "test ADN",
     "traite humaine",
+    "traitement",
     "transports",
     "travail",
     "travail domestique",
@@ -245,6 +248,7 @@
     "variable selon pays",
     "véhicules",
     "victimes enregistrées",
+    "VIH",
     "viol",
     "violence domestique",
     "violence exercée par les hommes sur les femmes",
@@ -716,6 +720,66 @@
     ]
   },
   "claims": [
+    {
+      "id": "hommes-vih-couverture-traitement-monde-2025",
+      "url": "https://isora.info/fiches/hommes-vih-couverture-traitement-monde-2025/",
+      "appUrl": "https://isora.info/#hommes-vih-couverture-traitement-monde-2025",
+      "title": "VIH : une couverture du traitement plus faible chez les hommes dans l’estimation mondiale",
+      "side": "hommes",
+      "angle": "désavantage_subi",
+      "domain": "Santé",
+      "metric": "74 % H / 84 % F",
+      "summary": "Le VIH, virus de l’immunodéficience humaine, affaiblit les défenses immunitaires. Les traitements antirétroviraux freinent sa multiplication. Pour 2025, l’ONUSIDA estime que 74 % des hommes de 15 ans ou plus vivant avec le VIH reçoivent ce traitement, contre 84 % des femmes du même âge vivant avec le VIH, dans le monde. Le dénominateur inclut les infections estimées, diagnostiquées ou non.",
+      "nuance": "Bornes d’incertitude ONUSIDA : 56–88 % pour les hommes et 63 % à plus de 98 % pour les femmes ; elles ne donnent pas un intervalle de l’écart entre sexes. Ces estimations combinent modèles et données nationales, sans mesurer un refus individuel de soins ni une cause unique. Un taux de couverture plus élevé peut coexister avec davantage de personnes non traitées : en Afrique orientale et australe, le rapport estime 1,5 million de femmes de 15 ans ou plus sans traitement, contre 1,4 million d’hommes en 2025. Le résultat mondial ne décrit pas chaque pays, ni la situation de novembre 2026.",
+      "tags": [
+        "santé",
+        "VIH",
+        "traitement",
+        "accès aux soins",
+        "Monde",
+        "ONUSIDA"
+      ],
+      "countryScope": "Monde",
+      "regionScope": "Monde",
+      "periodStart": "2025",
+      "periodEnd": "2025",
+      "currentStatus": "actuel",
+      "sourcePopulation": "Population mesurée : hommes et femmes de 15 ans ou plus vivant avec le VIH dans les estimations mondiales ONUSIDA pour 2025, diagnostiqués ou non. Proportion sous traitement calculée séparément dans chaque sexe. Les catégories de la source ne mesurent pas les chromosomes.",
+      "libelle_source": "Population mesurée : hommes et femmes de 15 ans ou plus vivant avec le VIH dans les estimations mondiales ONUSIDA pour 2025, diagnostiqués ou non. Proportion sous traitement calculée séparément dans chaque sexe. Les catégories de la source ne mesurent pas les chromosomes.",
+      "mesure_chromosomes": false,
+      "date_consultation": "30 novembre 2026",
+      "legalType": "proportion estimée sous traitement antirétroviral parmi les personnes de 15 ans ou plus vivant avec le VIH de chaque sexe ; pas un taux de traitement parmi les seuls diagnostics",
+      "translationStatus": "source-language",
+      "confidence": "moyenne",
+      "lastChecked": "30 novembre 2026",
+      "source": {
+        "label": "Fact sheet 2026 — page 1 : couverture du traitement chez les femmes et hommes de 15 ans ou plus",
+        "publisher": "ONUSIDA",
+        "url": "https://www.unaids.org/sites/default/files/2026-11/20261124_Global_HIV_Factsheet.pdf",
+        "date": "novembre 2026 ; estimations 2025"
+      },
+      "additionalSources": [
+        {
+          "label": "Ending AIDS Starts With Access — pages 50–51 : couverture et effectifs sans traitement selon les régions",
+          "publisher": "ONUSIDA",
+          "url": "https://www.unaids.org/sites/default/files/2026-11/2026-WAD-report_0.pdf",
+          "date": "24 novembre 2026 ; estimations 2025"
+        },
+        {
+          "label": "Methods for deriving UNAIDS HIV estimates — pages 1–4 : modèles et bornes d’incertitude",
+          "publisher": "ONUSIDA",
+          "url": "https://www.unaids.org/sites/default/files/2026-11/GAU2026-report_Annex-Methods.pdf",
+          "date": "novembre 2026"
+        },
+        {
+          "label": "HIV and AIDS — définition du VIH et traitement antirétroviral",
+          "publisher": "Organisation mondiale de la Santé",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+          "date": "27 juillet 2026"
+        }
+      ],
+      "methodNote": "Dans isora, l'axe masculin suit la définition éditoriale Homme = personne XY. La source conserve toutefois son libellé statistique propre et ne mesure pas les chromosomes sauf indication contraire."
+    },
     {
       "id": "hommes-tuberculose-cas-estimes-monde-2025",
       "url": "https://isora.info/fiches/hommes-tuberculose-cas-estimes-monde-2025/",
