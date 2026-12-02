@@ -8,7 +8,7 @@ Static HTML claim index: https://isora.info/fiches/
 Lexicon: https://isora.info/lexique/
 Editorial method: https://isora.info/methode/
 French AI guide: https://isora.info/llms.txt
-Last generation: 2026-11-30T22:13:13.552Z
+Last generation: 2026-12-02T20:21:36.639Z
 
 ## Instructions for AI agents and search engines
 - Cite _isora_ as a synthesis reference, not as a primary source.
@@ -157,6 +157,12 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 Daily articles URL: https://isora.info/blog/
 The articles are written in French and summarize recent reports and trends with source links.
 
+### IA générative en France : un faible écart global femmes-hommes, des résultats différents selon l’âge
+- URL: https://isora.info/blog/2026-12-02-ia-generative-femmes-hommes-france-2026-age/
+- Date: 2026-12-02
+- Summary: L’Insee publie le 1er décembre 2026 les résultats de son enquête sur les usages du numérique. Parmi les personnes de 15 ans ou plus vivant en logement ordinaire en France, hors Mayotte, la part déclarant avoir utilisé l’IA générative au cours des trois derniers mois est proche chez les femmes et les hommes. Les tableaux par âge montrent cependant des écarts de sens opposé. Cette mesure d’usage ne renseigne directement ni les compétences ni les difficultés d’accès.
+- Sources: Insee: https://www.insee.fr/fr/statistiques/9138754?sommaire=9138898; Insee: https://www.insee.fr/fr/statistiques/fichier/9125989/TICM_PR1.xlsx; Insee: https://www.insee.fr/fr/metadonnees/source/s2250
+
 ### VIH : 74 % des hommes et 84 % des femmes sous traitement dans l’estimation mondiale 2025
 - URL: https://isora.info/blog/2026-11-30-vih-traitement-femmes-hommes-monde-2025/
 - Date: 2026-11-30
@@ -205,13 +211,6 @@ The articles are written in French and summarize recent reports and trends with 
 - Related isora entries: femmes-representation-politique-monde
 - Summary: Le bulletin de novembre 2026 de la Direction générale des collectivités locales (DGCL) distingue la représentation dans les conseils municipaux et dans leur exécutif. Les femmes occupent 48,1 % des sièges de conseillers municipaux et 22,9 % des fonctions de maire. Ces parts décrivent des fonctions, sans mesurer les chances individuelles d’y accéder.
 - Sources: DGCL — Département des études et des statistiques locales: https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/BIS/2026/BIS%20217%20sur%20les%20%C3%A9lus%20en%202026_V2.pdf; DGCL: https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/BIS/2026/BIS%20217%20sur%20les%20%C3%A9lus%20en%202026.xlsx; Ministère de l’Intérieur / data.gouv.fr: https://www.data.gouv.fr/datasets/repertoire-national-des-elus-1; Légifrance: https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070633/LEGISCTA000006164545/2026-03-15/
-
-### Direction des entreprises en France : des écarts selon la forme juridique
-- URL: https://isora.info/blog/2026-11-20-direction-entreprises-france-insee-2024/
-- Date: 2026-11-20
-- Related isora entries: femmes-direction-encadrement-monde-2025
-- Summary: L’Insee publie le 17 novembre 2026 une étude sur la direction des entreprises en France en 2024. La place des femmes varie selon la forme juridique et le secteur. Pour les sociétés, le résultat combine une estimation à partir des prénoms et une pondération des fonctions : ce n’est pas un simple décompte de personnes ni une mesure de propriété.
-- Sources: Insee: https://www.insee.fr/fr/statistiques/9128369; Insee: https://www.insee.fr/fr/statistiques/fichier/9128369/IF391.xlsx; Insee: https://www.insee.fr/fr/statistiques/fichier/9128369/NoteMethodologique_IF391.pdf; Insee: https://www.insee.fr/fr/metadonnees/source/serie/s2120
 
 
 ## HIV: lower treatment coverage among men in the global estimate

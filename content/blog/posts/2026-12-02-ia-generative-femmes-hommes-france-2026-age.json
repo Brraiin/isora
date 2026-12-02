@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-02-ia-generative-femmes-hommes-france-2026-age",
+  "slug": "2026-12-02-ia-generative-femmes-hommes-france-2026-age",
+  "status": "published",
+  "language": "fr",
+  "title": "IA générative en France : un faible écart global femmes-hommes, des résultats différents selon l’âge",
+  "description": "Les tableaux Insee publiés le 1er décembre donnent 48,1 % d’utilisatrices et 49,7 % d’utilisateurs en 2026. Le sens de l’écart change selon l’âge.",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T20:20:42Z",
+  "updatedAt": "2026-12-02T20:20:42Z",
+  "topic": {
+    "id": "droits-autonomie",
+    "label": "Droits, autonomie et accès aux services"
+  },
+  "keywords": [
+    "IA générative femmes hommes France 2026",
+    "Insee usages du numérique",
+    "usage déclaré âge sexe",
+    "48,1 49,7 pour cent"
+  ],
+  "relatedClaimIds": [],
+  "readingMinutes": 3,
+  "summary": "L’Insee publie le 1er décembre 2026 les résultats de son enquête sur les usages du numérique. Parmi les personnes de 15 ans ou plus vivant en logement ordinaire en France, hors Mayotte, la part déclarant avoir utilisé l’IA générative au cours des trois derniers mois est proche chez les femmes et les hommes. Les tableaux par âge montrent cependant des écarts de sens opposé. Cette mesure d’usage ne renseigne directement ni les compétences ni les difficultés d’accès.",
+  "keyPoints": [
+    "En 2026, 48,1 % des femmes et 49,7 % des hommes de 15 ans ou plus déclarent un usage de l’IA au cours des trois derniers mois, soit 1,6 point d’écart entre les valeurs publiées.",
+    "Entre 15 et 44 ans, le taux est plus élevé chez les femmes : 76,4 %, contre 72,3 % chez les hommes. À partir de 60 ans, les valeurs sont de 14,5 % et 19,0 %.",
+    "Ces proportions sont calculées dans chaque groupe de population. Elles ne donnent pas la répartition des utilisateurs entre femmes et hommes, ni une mesure de maîtrise des outils."
+  ],
+  "sections": [
+    {
+      "heading": "Ce que l’enquête mesure",
+      "paragraphs": [
+        "L’intelligence artificielle générative désigne des outils qui produisent notamment du texte ou des images à partir d’une demande. La publication Insee porte ici sur le fait d’en avoir utilisé au cours des trois derniers mois. Une utilisation occasionnelle suffit à entrer dans cet indicateur : il ne décrit pas une pratique quotidienne ni le niveau de maîtrise.",
+        "Le champ couvre les personnes de 15 ans ou plus vivant dans un logement ordinaire en France métropolitaine et dans les départements d’outre-mer, hors Mayotte. Les personnes vivant en établissement collectif ne font pas partie de ce champ. Le dénominateur est la population du groupe étudié, pas seulement les internautes, les actifs ou les personnes déjà utilisatrices de l’IA.",
+        "La documentation situe la collecte annuelle entre mars et juin. Les résultats publiés en décembre renvoient à l’enquête 2026 et aux trois mois précédant la réponse ; ils ne constituent pas une photographie des usages au 2 décembre."
+      ]
+    },
+    {
+      "heading": "L’écart global ne décrit pas chaque âge",
+      "paragraphs": [
+        "Le tableau PR1_sexe donne 48,1 % pour les femmes et 49,7 % pour les hommes. La différence de 1,6 point est un calcul à partir des deux taux publiés, arrondis au dixième. Elle ne signifie pas que les femmes représentent 48,1 % des utilisateurs : ces deux proportions ont des dénominateurs différents.",
+        "Le tableau PR1_sexe_age permet de comparer les sexes au sein des mêmes tranches d’âge. Chez les 15-44 ans, les taux sont de 76,4 % pour les femmes et 72,3 % pour les hommes. Chez les 45-59 ans, ils sont très proches dans le tableau : 48,5 % et 48,4 %. Chez les 60 ans ou plus, ils sont de 14,5 % et 19,0 %.",
+        "Le sens de l’écart observé dans l’ensemble ne se retrouve donc pas dans toutes les tranches. Le taux global est une mesure brute, sans correction de la structure par âge. Les résultats ne permettent pas d’attribuer l’écart global au sexe seul, ni de déterminer ici la contribution précise de l’âge, du diplôme, de l’activité ou d’autres caractéristiques."
+      ]
+    },
+    {
+      "heading": "Usage déclaré, compétences et emploi restent distincts",
+      "paragraphs": [
+        "L’enquête est déclarative : elle recueille ce que les personnes disent avoir fait. Elle ne comporte pas, dans ces tableaux d’usage, de test évaluant la qualité des réponses obtenues avec l’IA. Une fréquence plus élevée ne démontre ni une meilleure compétence, ni un bénéfice professionnel supérieur ; une fréquence plus faible ne suffit pas à établir une exclusion.",
+        "Le classeur distingue aussi les usages personnels, professionnels et liés à une formation. Ces motifs ne doivent pas être confondus avec l’indicateur tous usages présenté ici. Une exposition d’un métier à l’automatisation constitue encore une autre mesure : les taux de pratique ne permettent pas de la calculer.",
+        "Les tableaux consultés ne fournissent pas d’intervalle d’incertitude ni de test de significativité pour ces différences. Les écarts sont décrits comme des valeurs publiées, sans les qualifier de différences statistiquement établies. Les catégories femmes et hommes sont celles de la source ; elles ne reposent pas sur une mesure des chromosomes."
+      ]
+    },
+    {
+      "heading": "Précautions pour les comparaisons dans le temps",
+      "paragraphs": [
+        "En 2026, l’enquête sur les usages du numérique remplace l’enquête sur les technologies de l’information et de la communication auprès des ménages. La documentation décrit aussi un protocole de collecte séquentiel par internet, papier et téléphone. Les codes des variables et modalités ont été harmonisés selon les standards européens.",
+        "Cette synthèse compare les femmes et les hommes dans la même enquête 2026. Elle ne transforme pas les écarts entre éditions en évolution certaine d’un désavantage. Les trois documents cités — résultats, classeur et présentation de l’enquête — proviennent de l’Insee et décrivent la même production statistique ; ils ne constituent pas trois enquêtes indépendantes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "48,1 % signifie-t-il que les femmes représentent près de la moitié des utilisateurs de l’IA ?",
+      "answer": "Non. Il s’agit de la part des femmes de 15 ans ou plus qui déclarent un usage, calculée parmi les femmes du champ de l’enquête. La composition de l’ensemble des utilisateurs est un autre indicateur."
+    },
+    {
+      "question": "Les hommes utilisent-ils davantage l’IA dans chaque tranche d’âge ?",
+      "answer": "Non. Le tableau 2026 donne un taux plus élevé pour les femmes de 15 à 44 ans, des taux très proches entre 45 et 59 ans et un taux plus élevé pour les hommes de 60 ans ou plus."
+    },
+    {
+      "question": "Peut-on en déduire un écart de compétences numériques ?",
+      "answer": "Non. Ces chiffres mesurent un usage déclaré au cours des trois derniers mois. Ils ne mesurent ni la compétence, ni la qualité des usages, ni les raisons du recours ou du non-recours."
+    }
+  ],
+  "sources": [
+    {
+      "title": "L’usage d’internet et de l’IA entre 2009 et 2026 — principaux résultats",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/9138754?sommaire=9138898",
+      "date": "1er décembre 2026",
+      "type": "publication primaire ; indicateur, champ et calendrier de collecte"
+    },
+    {
+      "title": "TICM_PR1 — Pratiques en ligne selon l’âge et le sexe",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9125989/TICM_PR1.xlsx",
+      "date": "1er décembre 2026 ; enquête 2026",
+      "type": "tableaux primaires ; PR1_sexe O58:O59 et PR1_sexe_age P214:P221, libellé de mesure ligne 4"
+    },
+    {
+      "title": "Enquêtes sur les usages du numérique",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/metadonnees/source/s2250",
+      "date": "26 novembre 2026",
+      "type": "documentation officielle ; objectifs, collecte et changement de protocole"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-02T20:20:42Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-02T20:20:42Z",
+    "reviewNote": "Pages Insee et XLSX téléchargés HTTP 200. Publication au 1er décembre confirmée. PR1_sexe et PR1_sexe_age lus avec openpyxl en lecture seule ; chiffres vérifiés par étiquettes, année et indicateur, jamais déduits du total 48,9 %. Champs des personnes en logement ordinaire de 15 ans ou plus, France hors Mayotte, période de rappel de trois mois. Comparaison 2026 seule, changement de protocole expliqué, aucune causalité ni significativité déduite. Sujet absent des 70 articles ; article OIT de juillet sur exposition professionnelle à l’IA distinct de l’usage déclaré. Aucune fiche créée ou modifiée : l’écart brut faible et de sens variable selon âge ne mesure pas un désavantage documenté d’accès ou de compétence. relatedClaimIds vide afin de ne pas actualiser artificiellement une fiche d’un autre indicateur. Classement vérifié, conservé : priorités de mortalité, violences, santé et droits cohérentes ; fiche VIH neuvième parmi les hommes conservée pour portée mondiale et gravité, mpox dernier homme, alternance intacte. Aucune modification préexistante."
+  }
+}

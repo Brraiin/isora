@@ -13,6 +13,13 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### IA générative en France : un faible écart global femmes-hommes, des résultats différents selon l’âge
+- URL: https://isora.info/blog/2026-12-02-ia-generative-femmes-hommes-france-2026-age/
+- Date: 2026-12-02
+- Sujet: Droits, autonomie et accès aux services
+- Resume: L’Insee publie le 1er décembre 2026 les résultats de son enquête sur les usages du numérique. Parmi les personnes de 15 ans ou plus vivant en logement ordinaire en France, hors Mayotte, la part déclarant avoir utilisé l’IA générative au cours des trois derniers mois est proche chez les femmes et les hommes. Les tableaux par âge montrent cependant des écarts de sens opposé. Cette mesure d’usage ne renseigne directement ni les compétences ni les difficultés d’accès.
+- Sources: Insee (1er décembre 2026): https://www.insee.fr/fr/statistiques/9138754?sommaire=9138898; Insee (1er décembre 2026 ; enquête 2026): https://www.insee.fr/fr/statistiques/fichier/9125989/TICM_PR1.xlsx; Insee (26 novembre 2026): https://www.insee.fr/fr/metadonnees/source/s2250
+
 ### VIH : 74 % des hommes et 84 % des femmes sous traitement dans l’estimation mondiale 2025
 - URL: https://isora.info/blog/2026-11-30-vih-traitement-femmes-hommes-monde-2025/
 - Date: 2026-11-30
