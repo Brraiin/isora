@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "femmes-dependance-financiere-france-2023",
+    "side": "femmes",
+    "claimTitle": "Dépendance financière : davantage de femmes selon l’indicateur de l’Insee",
+    "claimMetric": "21 % F / 8 % H",
+    "blogTitle": "Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee",
+    "blogUrl": "/blog/2026-12-04-dependance-financiere-femmes-hommes-france-2023/",
+    "date": "2026-12-04",
+    "updatedAt": "2026-12-04T12:20:09Z"
+  },
+  {
     "claimId": "hommes-vih-couverture-traitement-monde-2025",
     "side": "hommes",
     "claimTitle": "VIH : une couverture du traitement plus faible chez les hommes dans l’estimation mondiale",

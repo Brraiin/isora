@@ -4,6 +4,25 @@ Consigner ici seulement les ajouts et déplacements effectifs, avec la date, les
 IDs concernés et une justification qualitative. Pour une veille sans changement,
 indiquer « classement vérifié, conservé » dans son compte rendu.
 
+## 4 décembre 2026 — dépendance financière en France
+
+- Nouvelle fiche `femmes-dependance-financiere-france-2023` : dix-huitième
+  parmi les femmes, position 36 après réentrelacement, après le niveau de vie
+  après séparation et avant le temps partiel. Enjeu d’autonomie économique
+  concernant une part importante des adultes, avec effets potentiellement
+  durables sur les ressources et la famille ; la récence ne motive pas ce rang.
+- Les mortalités, violences, droits et grands enjeux sanitaires gardent leur
+  priorité. La fiche de séparation reste devant : elle mesure des variations
+  observées, tandis que le nouvel indicateur dépend de conventions de partage
+  des ressources et charges. Confiance moyenne, hypothèses et champ explicites.
+- Les 21 % de femmes et 8 % d’hommes concernent l’ensemble des 25 ans ou plus
+  du champ, pas les seuls couples. Les 31 % parmi les femmes en couple ont un
+  autre dénominateur. Aucune pauvreté après séparation ou cause individuelle
+  n’est déduite. Données 2023, publication 2026 clairement distinguées.
+- Priorités internes des 115 fiches antérieures conservées ; alternance hommes
+  puis femmes recomposée, `hommes-esperance-vie` première et mpox dernier homme.
+  Aucun fait ni date d’une fiche antérieure modifié.
+
 ## 30 novembre 2026 — couverture du traitement du VIH dans le monde
 
 - Nouvelle fiche `hommes-vih-couverture-traitement-monde-2025` : neuvième parmi

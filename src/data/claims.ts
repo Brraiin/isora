@@ -107,6 +107,62 @@ type RawClaim = Omit<
 
 const rawClaims: RawClaim[] = [
   {
+    "id": "femmes-dependance-financiere-france-2023",
+    "side": "femmes",
+    "angle": "désavantage_subi",
+    "domain": "Revenus",
+    "title": "Dépendance financière : davantage de femmes selon l’indicateur de l’Insee",
+    "metric": "21 % F / 8 % H",
+    "summary": "Le niveau de vie autonome est une estimation des ressources attribuées à chacun sans mise en commun, tenant compte des enfants à charge. Selon l’Insee, en 2023, 21 % des femmes et 8 % des hommes de 25 ans ou plus du champ étudié ont un niveau de vie autonome inférieur au seuil de pauvreté, alors que celui de leur ménage est supérieur à ce seuil. La comparaison porte sur la France hexagonale et inclut les personnes en couple ou non.",
+    "tags": [
+      "revenus",
+      "autonomie financière",
+      "ménage",
+      "pauvreté",
+      "France",
+      "Insee"
+    ],
+    "source": {
+      "label": "Dossier sur la dépendance financière — figure 6 et méthodes, pages 9–13 du PDF autonome",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf",
+      "date": "3 décembre 2026 ; données 2023"
+    },
+    "additionalSources": [
+      {
+        "label": "44 % des femmes étaient en situation de dépendance financière vis-à-vis de leur conjoint en 1975, elles sont 21 % en 2023",
+        "publisher": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/9092587?sommaire=9092603",
+        "date": "3 décembre 2026"
+      },
+      {
+        "label": "Présentation statistique de l’enquête Revenus fiscaux et sociaux 2023 — données administratives et champ",
+        "publisher": "Insee",
+        "url": "https://www.insee.fr/fr/metadonnees/source/operation/s2263/presentation",
+        "date": "23 novembre 2026"
+      }
+    ],
+    "confidence": "moyenne",
+    "lastChecked": "4 décembre 2026",
+    "nuance": "Mesure conventionnelle, pas observation des ressources après une séparation ni du contrôle de l’argent dans le ménage. Les revenus, impôts, prestations non individuels et charges d’enfants sont répartis selon les hypothèses du dossier. Les revenus du patrimoine financier et certaines prestations sont exclus pour la comparaison historique ; le seuil utilisé vaut 1 225 euros mensuels par unité de consommation en 2023, contre 1 288 euros sur le périmètre complet. Les 21 % portent sur l’ensemble des femmes de 25 ans ou plus du champ ; parmi les femmes en couple, le dossier donne 31 %, avec un autre dénominateur. Pour les personnes seules, niveau de vie autonome et niveau de vie du ménage coïncident. Le résultat ne mesure ni une intention du conjoint ni une cause unique. En 1975, les parts correspondantes étaient de 44 % pour les femmes et 7 % pour les hommes.",
+    "translations": {
+      "en": {
+        "title": "Financial dependence: more women affected under the INSEE indicator",
+        "summary": "Autonomous living standards estimate the resources attributed to each person without pooling, taking dependent children into account. INSEE finds that in 2023, 21% of women and 8% of men aged 25 and over in the study population had autonomous living standards below the poverty threshold while their household living standards exceeded it. The comparison covers metropolitan France and includes people living with or without a partner.",
+        "nuance": "This is a measure based on conventions, not an observation of resources after separation or control over money within the household. Non-individual income, taxes, benefits and child-related needs are allocated according to the study’s assumptions. Income from financial assets and some benefits are excluded for historical comparability; the 2023 threshold is EUR 1,225 per month per consumption unit, compared with EUR 1,288 using the full income scope. The 21% refers to all women aged 25 and over in the study population; the report gives 31% among partnered women, a different denominator. For people living alone, autonomous and household living standards coincide. The result measures neither a partner’s intent nor a single cause. The corresponding shares in 1975 were 44% for women and 7% for men.",
+        "sourcePopulation": "People aged 25 and over living in ordinary housing in metropolitan France, in households with non-negative declared income and a non-student reference person; 2023 Tax and Social Income Survey, indicator published in December 2026. Shares are calculated within each sex, not only among partnered people. Source sex categories do not measure chromosomes.",
+        "tags": [
+          "income",
+          "financial autonomy",
+          "household",
+          "poverty",
+          "France",
+          "INSEE"
+        ]
+      }
+    }
+  },
+  {
     "id": "hommes-vih-couverture-traitement-monde-2025",
     "side": "hommes",
     "angle": "désavantage_subi",
@@ -4794,6 +4850,7 @@ const rawClaims: RawClaim[] = [
 ];
 
 const sourcePopulationLabels: Record<string, string> = {
+  "femmes-dependance-financiere-france-2023": "Personnes de 25 ans ou plus vivant en logement ordinaire en France hexagonale, dans un ménage au revenu déclaré positif ou nul dont la personne de référence n’est pas étudiante ; ERFS 2023, indicateur du dossier Insee publié en décembre 2026. Pourcentages calculés dans chaque sexe, pas seulement parmi les personnes en couple. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
   "hommes-vih-couverture-traitement-monde-2025":
     "Population mesurée : hommes et femmes de 15 ans ou plus vivant avec le VIH dans les estimations mondiales ONUSIDA pour 2025, diagnostiqués ou non. Proportion sous traitement calculée séparément dans chaque sexe. Les catégories de la source ne mesurent pas les chromosomes.",
   "hommes-tuberculose-cas-estimes-monde-2025": "Hommes et femmes de 15 ans ou plus dans les estimations mondiales d’incidence de la tuberculose pour 2025, rapport OMS 2026. Les moins de 15 ans constituent un groupe distinct. Estimations fondées sur surveillance, enquêtes et modèles ; catégories de sexe de la source, sans mesure des chromosomes.",
@@ -5036,6 +5093,15 @@ type ClaimMeta = {
 };
 
 const claimMetadata: Record<string, ClaimMeta> = {
+  "femmes-dependance-financiere-france-2023": {
+    "pays_ou_zone": "France",
+    "regionScope": "France",
+    "periode_debut": "2023",
+    "periode_fin": "2023",
+    "statut_temporel": "actuel",
+    "intensite_contextuelle": "forte",
+    "legalType": "part dont le niveau de vie autonome conventionnel est sous le seuil de pauvreté, mais le niveau de vie du ménage au-dessus ; hypothèses de répartition, pas observation après séparation"
+  },
   "hommes-vih-couverture-traitement-monde-2025": {
     "pays_ou_zone": "Monde",
     "regionScope": "Monde",

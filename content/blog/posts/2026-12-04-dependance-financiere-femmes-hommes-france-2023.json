@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-04-dependance-financiere-femmes-hommes-france-2023",
+  "slug": "2026-12-04-dependance-financiere-femmes-hommes-france-2023",
+  "status": "published",
+  "language": "fr",
+  "title": "Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee",
+  "description": "Le dossier Insee du 3 décembre distingue niveau de vie du ménage et autonomie financière en 2023. Définition, dénominateurs et limites de la comparaison.",
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T12:20:09Z",
+  "updatedAt": "2026-12-04T12:20:09Z",
+  "topic": {
+    "id": "travail-revenus",
+    "label": "Travail, revenus et conditions d'emploi"
+  },
+  "keywords": [
+    "dépendance financière femmes hommes Insee 2023",
+    "niveau de vie autonome",
+    "21 pour cent femmes 8 hommes",
+    "France portrait social 2026"
+  ],
+  "relatedClaimIds": [
+    "femmes-dependance-financiere-france-2023"
+  ],
+  "readingMinutes": 4,
+  "summary": "L’Insee publie le 3 décembre 2026 un dossier sur les revenus et l’autonomie financière. Pour 2023, il estime que 21 % des femmes et 8 % des hommes de 25 ans ou plus du champ étudié dépendent de la mise en commun des ressources pour dépasser le seuil de pauvreté retenu. Ces taux ne portent pas seulement sur les personnes en couple. Ils reposent sur un indicateur conventionnel, distinct de la pauvreté observée après une séparation.",
+  "keyPoints": [
+    "En 2023, 21 % des femmes et 8 % des hommes du champ ont un niveau de vie autonome sous le seuil retenu, tandis que le niveau de vie de leur ménage est au-dessus.",
+    "Le dénominateur comprend les personnes de 25 ans ou plus du champ, en couple ou non. Parmi les femmes en couple, le taux est de 31 % : il s’agit d’un autre dénominateur.",
+    "La dépendance ainsi calculée a reculé depuis 1975 chez les femmes, de 44 % à 21 %. Les parts masculines correspondantes sont de 7 % et 8 %."
+  ],
+  "sections": [
+    {
+      "heading": "Deux façons de mesurer les ressources",
+      "paragraphs": [
+        "Le niveau de vie usuel rapporte le revenu disponible du ménage à ses besoins, évalués à l’aide d’unités de consommation. Il attribue le même niveau de vie à chacun de ses membres. Cette convention décrit les ressources communes, sans mesurer la somme dont chaque personne dispose effectivement.",
+        "Le dossier propose un niveau de vie autonome : les ressources attribuées à chaque personne si les revenus et les dépenses n’étaient pas mis en commun, compte tenu des enfants à charge. Une personne est dite financièrement dépendante lorsque cette estimation est sous le seuil de pauvreté, alors que le niveau de vie de son ménage est au-dessus.",
+        "Ce n’est donc pas un synonyme de pauvreté monétaire du ménage. Les personnes concernées vivent, par définition de cet indicateur, dans un ménage au-dessus du seuil ; c’est l’estimation de leurs ressources autonomes qui passe en dessous."
+      ]
+    },
+    {
+      "heading": "Le dénominateur des 21 % et des 8 %",
+      "paragraphs": [
+        "La figure 6 du dossier donne 21 % pour les femmes et 8 % pour les hommes en 2023. Le champ est celui des personnes de 25 ans ou plus vivant en logement ordinaire en France hexagonale, dans un ménage au revenu déclaré positif ou nul, dont la personne de référence n’est pas étudiante. Les départements et régions d’outre-mer et les personnes hors logement ordinaire ne sont pas inclus.",
+        "Ces pourcentages sont calculés dans chaque sexe, parmi l’ensemble de la population retenue, en couple ou non. Ils ne signifient ni que 21 % des femmes en couple sont dépendantes, ni que les femmes représentent 21 % des personnes dépendantes.",
+        "Le dossier donne séparément 31 % parmi les femmes en couple. Dans son analyse, le sous-groupe « couples » vise les couples cohabitants de sexe différent ; les autres configurations sont comptées avec le reste de la population. Le taux de 31 % ne doit pas être comparé aux 8 % de l’ensemble des hommes comme si les deux dénominateurs étaient identiques. Pour une personne seule, niveau de vie autonome et niveau de vie usuel coïncident par construction."
+      ]
+    },
+    {
+      "heading": "Des hypothèses qui comptent",
+      "paragraphs": [
+        "L’indicateur associe les informations de l’enquête Emploi et des données fiscales et sociales. Les revenus qui ne sont pas individuels, certains impôts et prestations sont ensuite répartis entre personnes selon des conventions. Les besoins liés aux enfants sont également attribués selon des règles explicites.",
+        "Pour comparer les périodes anciennes et récentes, les auteurs excluent notamment les revenus du patrimoine financier et certaines prestations. Le seuil retenu dans ce périmètre vaut 1 225 euros mensuels par unité de consommation en 2023, au lieu de 1 288 euros avec le périmètre complet. Ces deux montants ne sont pas deux seuils applicables à des années différentes.",
+        "Le résultat n’observe pas un budget après divorce ou séparation : un changement de logement, de charges, d’impôts ou de prestations pourrait modifier cette situation. Il ne mesure pas non plus le contrôle de l’argent dans le ménage, un refus de partage ou l’intention du conjoint. Les catégories femmes et hommes restent celles de la source, sans mesure des chromosomes."
+      ]
+    },
+    {
+      "heading": "Une évolution longue, avec un écart qui demeure",
+      "paragraphs": [
+        "Le dossier situe la part des femmes concernées à 44 % en 1975, contre 21 % en 2023. Chez les hommes, les parts correspondantes sont de 7 % et 8 %. Cette évolution de long terme et la différence entre sexes en 2023 sont deux constats à conserver ensemble.",
+        "Les résultats de 2023 ne décrivent pas directement la situation de décembre 2026. La comparaison historique utilise des séries harmonisées et des conventions de revenus ; elle ne permet pas de suivre les choix ou les contraintes d’une même personne sur cinquante ans.",
+        "Les trois références citées décrivent une même production statistique Insee : page de publication, dossier détaillé et documentation de l’enquête. Elles ne constituent pas trois enquêtes indépendantes. La fiche liée conserve les hypothèses de calcul et une confiance moyenne, sans transformer cette estimation en mesure de pauvreté après séparation."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Les 21 % concernent-ils uniquement les femmes en couple ?",
+      "answer": "Non. Ils portent sur l’ensemble des femmes de 25 ans ou plus du champ étudié. Le dossier donne 31 % lorsque le dénominateur est restreint aux femmes en couple."
+    },
+    {
+      "question": "Cela signifie-t-il que ces personnes vivent actuellement sous le seuil de pauvreté ?",
+      "answer": "Non. Dans cet indicateur, le niveau de vie du ménage est au-dessus du seuil, mais le niveau de vie autonome estimé de la personne est en dessous."
+    },
+    {
+      "question": "Peut-on en déduire ce qui arriverait financièrement après une séparation ?",
+      "answer": "Non. L’indicateur repose sur une répartition conventionnelle des ressources et des charges du ménage existant. Il ne recalcule pas toute la situation après une séparation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dossier sur la dépendance financière — figure 6 et méthodes, pages 9–13 du PDF autonome",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf",
+      "date": "3 décembre 2026 ; données 2023",
+      "type": "étude primaire ; figure 6 page 10, champ et méthodes pages 11–13"
+    },
+    {
+      "title": "44 % des femmes étaient en situation de dépendance financière vis-à-vis de leur conjoint en 1975, elles sont 21 % en 2023",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/9092587?sommaire=9092603",
+      "date": "3 décembre 2026",
+      "type": "page officielle de publication et synthèse"
+    },
+    {
+      "title": "Présentation statistique de l’enquête Revenus fiscaux et sociaux 2023 — données administratives et champ",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/metadonnees/source/operation/s2263/presentation",
+      "date": "23 novembre 2026",
+      "type": "documentation statistique officielle ; appariement et champ de l’ERFS"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-04T12:20:09Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-04T12:20:09Z",
+    "reviewNote": "Publication Insee du 3 décembre 2026 confirmée. Sujet absent des 71 articles et 115 fiches. PDF autonome téléchargé HTTP 200 : figure 6 page 10 lue et inspectée visuellement, 21 % femmes / 8 % hommes sans déduction depuis un total ; pages 9–13 lues pour la définition, le champ 25 ans ou plus, les exclusions, le seuil propre au périmètre, les conventions et la différence entre 21 % ensemble et 31 % parmi les femmes en couple. Méthode ERFS 2023 consultée sur page officielle s2263. Sources communes, pas trois enquêtes indépendantes. Nouvelle fiche seulement, date et détails explicites, population, métadonnées et traduction EN relus. Fiche de séparation existante non modifiée car indicateur distinct. Rang féminin 18, global 36, après séparation et avant temps partiel, portée sociale et limites justifiées dans le journal ; autres priorités internes préservées, alternance recomposée. Aucun changement préexistant."
+  }
+}

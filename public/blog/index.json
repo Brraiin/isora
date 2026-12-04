@@ -2,8 +2,54 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-02T20:21:36.810Z",
+  "generatedAt": "2026-12-04T19:28:24.965Z",
   "posts": [
+    {
+      "id": "2026-12-04-dependance-financiere-femmes-hommes-france-2023",
+      "title": "Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee",
+      "url": "https://isora.info/blog/2026-12-04-dependance-financiere-femmes-hommes-france-2023/",
+      "description": "Le dossier Insee du 3 décembre distingue niveau de vie du ménage et autonomie financière en 2023. Définition, dénominateurs et limites de la comparaison.",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T12:20:09Z",
+      "updatedAt": "2026-12-04T12:20:09Z",
+      "topic": {
+        "id": "travail-revenus",
+        "label": "Travail, revenus et conditions d'emploi"
+      },
+      "keywords": [
+        "dépendance financière femmes hommes Insee 2023",
+        "niveau de vie autonome",
+        "21 pour cent femmes 8 hommes",
+        "France portrait social 2026"
+      ],
+      "relatedClaimIds": [
+        "femmes-dependance-financiere-france-2023"
+      ],
+      "readingMinutes": 4,
+      "sources": [
+        {
+          "title": "Dossier sur la dépendance financière — figure 6 et méthodes, pages 9–13 du PDF autonome",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf",
+          "date": "3 décembre 2026 ; données 2023",
+          "type": "étude primaire ; figure 6 page 10, champ et méthodes pages 11–13"
+        },
+        {
+          "title": "44 % des femmes étaient en situation de dépendance financière vis-à-vis de leur conjoint en 1975, elles sont 21 % en 2023",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/9092587?sommaire=9092603",
+          "date": "3 décembre 2026",
+          "type": "page officielle de publication et synthèse"
+        },
+        {
+          "title": "Présentation statistique de l’enquête Revenus fiscaux et sociaux 2023 — données administratives et champ",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/metadonnees/source/operation/s2263/presentation",
+          "date": "23 novembre 2026",
+          "type": "documentation statistique officielle ; appariement et champ de l’ERFS"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-ia-generative-femmes-hommes-france-2026-age",
       "title": "IA générative en France : un faible écart global femmes-hommes, des résultats différents selon l’âge",

@@ -13,6 +13,14 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee
+- URL: https://isora.info/blog/2026-12-04-dependance-financiere-femmes-hommes-france-2023/
+- Date: 2026-12-04
+- Sujet: Travail, revenus et conditions d'emploi
+- Fiches isora liees: femmes-dependance-financiere-france-2023
+- Resume: L’Insee publie le 3 décembre 2026 un dossier sur les revenus et l’autonomie financière. Pour 2023, il estime que 21 % des femmes et 8 % des hommes de 25 ans ou plus du champ étudié dépendent de la mise en commun des ressources pour dépasser le seuil de pauvreté retenu. Ces taux ne portent pas seulement sur les personnes en couple. Ils reposent sur un indicateur conventionnel, distinct de la pauvreté observée après une séparation.
+- Sources: Insee (3 décembre 2026 ; données 2023): https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf; Insee (3 décembre 2026): https://www.insee.fr/fr/statistiques/9092587?sommaire=9092603; Insee (23 novembre 2026): https://www.insee.fr/fr/metadonnees/source/operation/s2263/presentation
+
 ### IA générative en France : un faible écart global femmes-hommes, des résultats différents selon l’âge
 - URL: https://isora.info/blog/2026-12-02-ia-generative-femmes-hommes-france-2026-age/
 - Date: 2026-12-02

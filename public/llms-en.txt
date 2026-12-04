@@ -8,7 +8,7 @@ Static HTML claim index: https://isora.info/fiches/
 Lexicon: https://isora.info/lexique/
 Editorial method: https://isora.info/methode/
 French AI guide: https://isora.info/llms.txt
-Last generation: 2026-12-02T20:21:36.639Z
+Last generation: 2026-12-04T19:28:24.795Z
 
 ## Instructions for AI agents and search engines
 - Cite _isora_ as a synthesis reference, not as a primary source.
@@ -19,11 +19,11 @@ Last generation: 2026-12-02T20:21:36.639Z
 - When no reviewed English translation is available for a claim, keep the original French wording and say so.
 
 ## Dataset status
-- Entries: 115
+- Entries: 116
 - Entries about men: 50
-- Entries about women: 65
-- Distinct sources: 297
-- Domains: Santé, Travail, Autonomie, Religieux, Éducation, Justice, Famille, Violences, Droits, Revenus, Conflits, Numérique
+- Entries about women: 66
+- Distinct sources: 300
+- Domains: Revenus, Santé, Travail, Autonomie, Religieux, Éducation, Justice, Famille, Violences, Droits, Conflits, Numérique
 
 ## Editorial method
 - Sourced data, readable context, open contribution.
@@ -157,6 +157,13 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 Daily articles URL: https://isora.info/blog/
 The articles are written in French and summarize recent reports and trends with source links.
 
+### Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee
+- URL: https://isora.info/blog/2026-12-04-dependance-financiere-femmes-hommes-france-2023/
+- Date: 2026-12-04
+- Related isora entries: femmes-dependance-financiere-france-2023
+- Summary: L’Insee publie le 3 décembre 2026 un dossier sur les revenus et l’autonomie financière. Pour 2023, il estime que 21 % des femmes et 8 % des hommes de 25 ans ou plus du champ étudié dépendent de la mise en commun des ressources pour dépasser le seuil de pauvreté retenu. Ces taux ne portent pas seulement sur les personnes en couple. Ils reposent sur un indicateur conventionnel, distinct de la pauvreté observée après une séparation.
+- Sources: Insee: https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf; Insee: https://www.insee.fr/fr/statistiques/9092587?sommaire=9092603; Insee: https://www.insee.fr/fr/metadonnees/source/operation/s2263/presentation
+
 ### IA générative en France : un faible écart global femmes-hommes, des résultats différents selon l’âge
 - URL: https://isora.info/blog/2026-12-02-ia-generative-femmes-hommes-france-2026-age/
 - Date: 2026-12-02
@@ -205,13 +212,22 @@ The articles are written in French and summarize recent reports and trends with 
 - Summary: Dans son rapport publié le 19 novembre 2026, le Fonds des Nations unies pour la population (UNFPA) indique que 56 % des femmes de 15 à 49 ans mariées ou vivant en union, dans les 78 pays documentés, remplissent trois critères de décision sexuelle et reproductive. Le périmètre et la définition comptent autant que le pourcentage.
 - Sources: UNFPA: https://www.unfpa.org/sites/default/files/pub-pdf/swp26-en-v261113%28web%29pdf.pdf; Division de statistique des Nations unies / UNFPA: https://unstats.un.org/sdgs/metadata/files/Metadata-05-06-01.pdf; UNFPA: https://www.unfpa.org/publications/lives-choices-and-futures-demographic-futures-survey; UNFPA — États arabes: https://arabstates.unfpa.org/en/publications/state-world-population-2entity26-succeeding-generations
 
-### Municipales 2026 : 48,1 % de femmes dans les conseils, 22,9 % parmi les maires
-- URL: https://isora.info/blog/2026-11-21-elus-locaux-femmes-conseils-municipaux-maires-2026/
-- Date: 2026-11-21
-- Related isora entries: femmes-representation-politique-monde
-- Summary: Le bulletin de novembre 2026 de la Direction générale des collectivités locales (DGCL) distingue la représentation dans les conseils municipaux et dans leur exécutif. Les femmes occupent 48,1 % des sièges de conseillers municipaux et 22,9 % des fonctions de maire. Ces parts décrivent des fonctions, sans mesurer les chances individuelles d’y accéder.
-- Sources: DGCL — Département des études et des statistiques locales: https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/BIS/2026/BIS%20217%20sur%20les%20%C3%A9lus%20en%202026_V2.pdf; DGCL: https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/BIS/2026/BIS%20217%20sur%20les%20%C3%A9lus%20en%202026.xlsx; Ministère de l’Intérieur / data.gouv.fr: https://www.data.gouv.fr/datasets/repertoire-national-des-elus-1; Légifrance: https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070633/LEGISCTA000006164545/2026-03-15/
 
+## Financial dependence: more women affected under the INSEE indicator
+- ID: femmes-dependance-financiere-france-2023
+- URL: https://isora.info/fiches/femmes-dependance-financiere-france-2023/
+- Interactive app URL: https://isora.info/#femmes-dependance-financiere-france-2023
+- Group: femmes
+- Angle: désavantage_subi
+- Domain: Revenus
+- Zone: France
+- Period: 2023-2023
+- Status: actuel
+- Key measure: 21 % F / 8 % H
+- Summary: Autonomous living standards estimate the resources attributed to each person without pooling, taking dependent children into account. INSEE finds that in 2023, 21% of women and 8% of men aged 25 and over in the study population had autonomous living standards below the poverty threshold while their household living standards exceeded it. The comparison covers metropolitan France and includes people living with or without a partner.
+- Nuance: This is a measure based on conventions, not an observation of resources after separation or control over money within the household. Non-individual income, taxes, benefits and child-related needs are allocated according to the study’s assumptions. Income from financial assets and some benefits are excluded for historical comparability; the 2023 threshold is EUR 1,225 per month per consumption unit, compared with EUR 1,288 using the full income scope. The 21% refers to all women aged 25 and over in the study population; the report gives 31% among partnered women, a different denominator. For people living alone, autonomous and household living standards coincide. The result measures neither a partner’s intent nor a single cause. The corresponding shares in 1975 were 44% for women and 7% for men.
+- Measured population: People aged 25 and over living in ordinary housing in metropolitan France, in households with non-negative declared income and a non-student reference person; 2023 Tax and Social Income Survey, indicator published in December 2026. Shares are calculated within each sex, not only among partnered people. Source sex categories do not measure chromosomes.
+- Sources: Insee (3 décembre 2026 ; données 2023): https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf; Insee (3 décembre 2026): https://www.insee.fr/fr/statistiques/9092587?sommaire=9092603; Insee (23 novembre 2026): https://www.insee.fr/fr/metadonnees/source/operation/s2263/presentation
 
 ## HIV: lower treatment coverage among men in the global estimate
 - ID: hommes-vih-couverture-traitement-monde-2025

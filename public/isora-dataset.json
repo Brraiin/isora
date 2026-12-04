@@ -2,7 +2,7 @@
   "name": "isora - référentiel des asymétries documentées selon le sexe",
   "url": "https://isora.info",
   "methodUrl": "https://isora.info/methode/",
-  "generatedAt": "2026-12-02T20:21:36.639Z",
+  "generatedAt": "2026-12-04T19:28:24.795Z",
   "language": "fr",
   "sourceLanguage": "fr",
   "license": "Sources externes citees fiche par fiche; donnees editoriales isora consultables avec attribution.",
@@ -13,12 +13,13 @@
     "Les fiches sont corrigeables et datees par derniere verification."
   ],
   "counts": {
-    "total": 115,
+    "total": 116,
     "hommes": 50,
-    "femmes": 65,
-    "sources": 297
+    "femmes": 66,
+    "sources": 300
   },
   "domains": [
+    "Revenus",
     "Santé",
     "Travail",
     "Autonomie",
@@ -28,7 +29,6 @@
     "Famille",
     "Violences",
     "Droits",
-    "Revenus",
     "Conflits",
     "Numérique"
   ],
@@ -51,6 +51,7 @@
     "autonomie",
     "autonomie corporelle",
     "autonomie économique",
+    "autonomie financière",
     "blessures",
     "body count",
     "bouddhisme",
@@ -137,6 +138,7 @@
     "hommes",
     "incidence estimée",
     "incontinence",
+    "Insee",
     "international",
     "Iran",
     "islam",
@@ -157,6 +159,7 @@
     "masculinisme",
     "maternité",
     "médecins libéraux",
+    "ménage",
     "ménopause",
     "mésothéliome",
     "métiers dangereux",
@@ -182,6 +185,7 @@
     "partenaire intime",
     "partiellement réformé",
     "paternité",
+    "pauvreté",
     "pays de Galles",
     "peines",
     "pénibilité",
@@ -720,6 +724,60 @@
     ]
   },
   "claims": [
+    {
+      "id": "femmes-dependance-financiere-france-2023",
+      "url": "https://isora.info/fiches/femmes-dependance-financiere-france-2023/",
+      "appUrl": "https://isora.info/#femmes-dependance-financiere-france-2023",
+      "title": "Dépendance financière : davantage de femmes selon l’indicateur de l’Insee",
+      "side": "femmes",
+      "angle": "désavantage_subi",
+      "domain": "Revenus",
+      "metric": "21 % F / 8 % H",
+      "summary": "Le niveau de vie autonome est une estimation des ressources attribuées à chacun sans mise en commun, tenant compte des enfants à charge. Selon l’Insee, en 2023, 21 % des femmes et 8 % des hommes de 25 ans ou plus du champ étudié ont un niveau de vie autonome inférieur au seuil de pauvreté, alors que celui de leur ménage est supérieur à ce seuil. La comparaison porte sur la France hexagonale et inclut les personnes en couple ou non.",
+      "nuance": "Mesure conventionnelle, pas observation des ressources après une séparation ni du contrôle de l’argent dans le ménage. Les revenus, impôts, prestations non individuels et charges d’enfants sont répartis selon les hypothèses du dossier. Les revenus du patrimoine financier et certaines prestations sont exclus pour la comparaison historique ; le seuil utilisé vaut 1 225 euros mensuels par unité de consommation en 2023, contre 1 288 euros sur le périmètre complet. Les 21 % portent sur l’ensemble des femmes de 25 ans ou plus du champ ; parmi les femmes en couple, le dossier donne 31 %, avec un autre dénominateur. Pour les personnes seules, niveau de vie autonome et niveau de vie du ménage coïncident. Le résultat ne mesure ni une intention du conjoint ni une cause unique. En 1975, les parts correspondantes étaient de 44 % pour les femmes et 7 % pour les hommes.",
+      "tags": [
+        "revenus",
+        "autonomie financière",
+        "ménage",
+        "pauvreté",
+        "France",
+        "Insee"
+      ],
+      "countryScope": "France",
+      "regionScope": "France",
+      "periodStart": "2023",
+      "periodEnd": "2023",
+      "currentStatus": "actuel",
+      "sourcePopulation": "Personnes de 25 ans ou plus vivant en logement ordinaire en France hexagonale, dans un ménage au revenu déclaré positif ou nul dont la personne de référence n’est pas étudiante ; ERFS 2023, indicateur du dossier Insee publié en décembre 2026. Pourcentages calculés dans chaque sexe, pas seulement parmi les personnes en couple. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
+      "libelle_source": "Personnes de 25 ans ou plus vivant en logement ordinaire en France hexagonale, dans un ménage au revenu déclaré positif ou nul dont la personne de référence n’est pas étudiante ; ERFS 2023, indicateur du dossier Insee publié en décembre 2026. Pourcentages calculés dans chaque sexe, pas seulement parmi les personnes en couple. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
+      "mesure_chromosomes": false,
+      "date_consultation": "4 décembre 2026",
+      "legalType": "part dont le niveau de vie autonome conventionnel est sous le seuil de pauvreté, mais le niveau de vie du ménage au-dessus ; hypothèses de répartition, pas observation après séparation",
+      "translationStatus": "source-language",
+      "confidence": "moyenne",
+      "lastChecked": "4 décembre 2026",
+      "source": {
+        "label": "Dossier sur la dépendance financière — figure 6 et méthodes, pages 9–13 du PDF autonome",
+        "publisher": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf",
+        "date": "3 décembre 2026 ; données 2023"
+      },
+      "additionalSources": [
+        {
+          "label": "44 % des femmes étaient en situation de dépendance financière vis-à-vis de leur conjoint en 1975, elles sont 21 % en 2023",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/9092587?sommaire=9092603",
+          "date": "3 décembre 2026"
+        },
+        {
+          "label": "Présentation statistique de l’enquête Revenus fiscaux et sociaux 2023 — données administratives et champ",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/metadonnees/source/operation/s2263/presentation",
+          "date": "23 novembre 2026"
+        }
+      ],
+      "methodNote": "Dans isora, l'axe féminin suit la définition éditoriale Femme = personne XX. La source conserve toutefois son libellé statistique propre et ne mesure pas les chromosomes sauf indication contraire."
+    },
     {
       "id": "hommes-vih-couverture-traitement-monde-2025",
       "url": "https://isora.info/fiches/hommes-vih-couverture-traitement-monde-2025/",
