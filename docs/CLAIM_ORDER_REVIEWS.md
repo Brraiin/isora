@@ -144,3 +144,8 @@ indiquer « classement vérifié, conservé » dans son compte rendu.
   reste en position 8. L’article cardiovasculaire n’introduit aucune fiche ni
   modification de portée. `hommes-esperance-vie` reste première et le mpox
   reste dernier parmi les hommes. Classement vérifié, conservé.
+
+## 5 décembre 2026 — Promotions internes en France
+
+- `femmes-promotions-internes-france-2012-2022` : rang féminin 34, position globale 68, après l’encadrement mondial et avant les perceptions HCE. Les perspectives de carrière concernent une large population salariée et peuvent avoir des effets durables ; toutefois le champ français sélectionné (49,2 % des contrats ordinaires privés), la période 2012–2022, l’écart ajusté modeste et la hiérarchie reconstituée justifient de conserver devant elle les enjeux de mortalité, violences, santé, droits et revenus de plus grande portée, ainsi que l’encadrement mondial.
+- Priorités internes des 116 fiches existantes conservées ; entrelacement recomposé, hommes-esperance-vie première, mpox dernier parmi les hommes. Aucune autre fiche redatée.

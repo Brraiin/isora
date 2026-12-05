@@ -8,7 +8,7 @@ Static HTML claim index: https://isora.info/fiches/
 Lexicon: https://isora.info/lexique/
 Editorial method: https://isora.info/methode/
 French AI guide: https://isora.info/llms.txt
-Last generation: 2026-12-04T19:28:24.795Z
+Last generation: 2026-12-05T22:24:07.777Z
 
 ## Instructions for AI agents and search engines
 - Cite _isora_ as a synthesis reference, not as a primary source.
@@ -19,11 +19,11 @@ Last generation: 2026-12-04T19:28:24.795Z
 - When no reviewed English translation is available for a claim, keep the original French wording and say so.
 
 ## Dataset status
-- Entries: 116
+- Entries: 117
 - Entries about men: 50
-- Entries about women: 66
-- Distinct sources: 300
-- Domains: Revenus, Santé, Travail, Autonomie, Religieux, Éducation, Justice, Famille, Violences, Droits, Conflits, Numérique
+- Entries about women: 67
+- Distinct sources: 303
+- Domains: Travail, Revenus, Santé, Autonomie, Religieux, Éducation, Justice, Famille, Violences, Droits, Conflits, Numérique
 
 ## Editorial method
 - Sourced data, readable context, open contribution.
@@ -157,6 +157,13 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 Daily articles URL: https://isora.info/blog/
 The articles are written in French and summarize recent reports and trends with source links.
 
+### Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes
+- URL: https://isora.info/blog/2026-12-05-promotions-internes-femmes-hommes-insee/
+- Date: 2026-12-05
+- Related isora entries: femmes-promotions-internes-france-2012-2022
+- Summary: L’Insee publie le 3 décembre 2026 une étude sur les promotions au sein des entreprises privées. Dans l’échantillon retenu, 3,6 % des femmes et 4,1 % des hommes sont promus en moyenne chaque année. L’écart dépend beaucoup des caractéristiques comparées et ne suffit pas à identifier une discrimination. Les données portent sur 2011–2022, avec des transitions étudiées en 2012–2022 hors 2016.
+- Sources: Insee: https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf; Insee: https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603; Insee: https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx
+
 ### Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee
 - URL: https://isora.info/blog/2026-12-04-dependance-financiere-femmes-hommes-france-2023/
 - Date: 2026-12-04
@@ -205,13 +212,22 @@ The articles are written in French and summarize recent reports and trends with 
 - Summary: Le 17 novembre, l’Institut européen pour l’égalité entre les hommes et les femmes (EIGE), une agence de l’Union européenne, a publié son indice 2026. La France arrive première avec 74,8 points sur 100. Ce classement repose sur un ensemble défini de mesures : il ne décrit pas toutes les asymétries vécues par les femmes et les hommes.
 - Sources: EIGE: https://eige.europa.eu/newsroom/news/france-tops-gender-equality-index-first-time; EIGE / Office des publications de l’Union européenne: https://eige.europa.eu/sites/default/files/documents/mh0126055enn_002.pdf; EIGE: https://eige.europa.eu/publications-resources/publications/gender-equality-index-2026-country-briefs; EIGE: https://eige.europa.eu/sites/default/files/documents/gender-equality-index-methodological-report.pdf
 
-### Autonomie sexuelle et reproductive : ce que mesure le chiffre UNFPA de 56 %
-- URL: https://isora.info/blog/2026-11-23-autonomie-sexuelle-reproductive-unfpa-indicateur-56-pour-cent/
-- Date: 2026-11-23
-- Related isora entries: femmes-contraception-besoins-non-couverts
-- Summary: Dans son rapport publié le 19 novembre 2026, le Fonds des Nations unies pour la population (UNFPA) indique que 56 % des femmes de 15 à 49 ans mariées ou vivant en union, dans les 78 pays documentés, remplissent trois critères de décision sexuelle et reproductive. Le périmètre et la définition comptent autant que le pourcentage.
-- Sources: UNFPA: https://www.unfpa.org/sites/default/files/pub-pdf/swp26-en-v261113%28web%29pdf.pdf; Division de statistique des Nations unies / UNFPA: https://unstats.un.org/sdgs/metadata/files/Metadata-05-06-01.pdf; UNFPA: https://www.unfpa.org/publications/lives-choices-and-futures-demographic-futures-survey; UNFPA — États arabes: https://arabstates.unfpa.org/en/publications/state-world-population-2entity26-succeeding-generations
 
+## Internal promotions: a lower rate for women in the INSEE sample
+- ID: femmes-promotions-internes-france-2012-2022
+- URL: https://isora.info/fiches/femmes-promotions-internes-france-2012-2022/
+- Interactive app URL: https://isora.info/#femmes-promotions-internes-france-2012-2022
+- Group: femmes
+- Angle: désavantage_subi
+- Domain: Travail
+- Zone: France
+- Period: 2012-2022
+- Status: actuel
+- Key measure: 3,6 % F / 4,1 % H
+- Summary: A promotion here means a change of occupation to a higher level in a hierarchy reconstructed for each enterprise. For the private-sector study population in metropolitan France, INSEE measures annual averages of 3.6% of women and 4.1% of men promoted over transitions in 2012–2022, excluding 2016. The denominator includes all employees of each sex in scope, not only applicants or employees staying with the same employer.
+- Nuance: Checked on 5 December 2026 against the INSEE report published on 3 December: figure 3 on page 4 and methods on pages 12–13 agree with the Excel tables. The unadjusted gap is 0.5 percentage points, or 12.2% relative to the male rate, not 12.2 percentage points. At fixed age and contract it is 10.6%; adding sector gives 3.3%; also holding enterprise and initial hierarchical level fixed gives 6.8%; also holding working-time fraction fixed gives 3.9%, with a published interval from −6.0 to −1.8%. These estimates do not identify causal discrimination: applications, aspirations and other characteristics are not all observed. Hierarchies assume most occupational moves are upward; promotions without an occupational change and progression through a change of employer are not identified. The 52,739 legal units selected represent 49.2% of ordinary private-sector contracts in 2011–2022 and overrepresent large organisations and skilled jobs. The findings cover neither all employees nor conditions in 2026.
+- Measured population: Employees aged 15–70 in metropolitan France, private enterprises with at least 10 employees each year and 10 internal moves in 2012–2022; ordinary contracts exceeding 120 hours a year, excluding apprentices, interns, subsidised contracts, agency workers and private-household employees; hourly pay between 0.8 and 2,000 times the minimum wage. All-employee databases 2011–2022, excluding 2016 transitions. Source sex categories do not measure chromosomes.
+- Sources: Insee (3 décembre 2026 ; bases 2011–2022, mobilités 2012–2022 hors 2016): https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf; Insee (3 décembre 2026): https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603; Insee (3 décembre 2026): https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx
 
 ## Financial dependence: more women affected under the INSEE indicator
 - ID: femmes-dependance-financiere-france-2023

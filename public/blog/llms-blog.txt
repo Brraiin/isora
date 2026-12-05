@@ -13,6 +13,14 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes
+- URL: https://isora.info/blog/2026-12-05-promotions-internes-femmes-hommes-insee/
+- Date: 2026-12-05
+- Sujet: Travail, revenus et conditions d'emploi
+- Fiches isora liees: femmes-promotions-internes-france-2012-2022
+- Resume: L’Insee publie le 3 décembre 2026 une étude sur les promotions au sein des entreprises privées. Dans l’échantillon retenu, 3,6 % des femmes et 4,1 % des hommes sont promus en moyenne chaque année. L’écart dépend beaucoup des caractéristiques comparées et ne suffit pas à identifier une discrimination. Les données portent sur 2011–2022, avec des transitions étudiées en 2012–2022 hors 2016.
+- Sources: Insee (3 décembre 2026 ; bases 2011–2022, mobilités 2012–2022 hors 2016): https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf; Insee (3 décembre 2026): https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603; Insee (3 décembre 2026): https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx
+
 ### Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee
 - URL: https://isora.info/blog/2026-12-04-dependance-financiere-femmes-hommes-france-2023/
 - Date: 2026-12-04

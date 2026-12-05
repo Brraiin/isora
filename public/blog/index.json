@@ -2,8 +2,54 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-04T19:28:24.965Z",
+  "generatedAt": "2026-12-05T22:24:07.946Z",
   "posts": [
+    {
+      "id": "2026-12-05-promotions-internes-femmes-hommes-insee",
+      "title": "Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes",
+      "url": "https://isora.info/blog/2026-12-05-promotions-internes-femmes-hommes-insee/",
+      "description": "Le dossier Insee du 3 décembre compare les promotions internes en 2012–2022. Écart brut, ajustements, champ et limites de cette nouvelle mesure.",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T22:22:00Z",
+      "updatedAt": "2026-12-05T22:22:00Z",
+      "topic": {
+        "id": "travail-revenus",
+        "label": "Travail, revenus et conditions d'emploi"
+      },
+      "keywords": [
+        "promotions internes femmes hommes Insee",
+        "carrières secteur privé France",
+        "écart ajusté promotion",
+        "France portrait social 2026"
+      ],
+      "relatedClaimIds": [
+        "femmes-promotions-internes-france-2012-2022"
+      ],
+      "readingMinutes": 4,
+      "sources": [
+        {
+          "title": "Promotions internes — figure 3 page 4, ajustements pages 5–8, champ et méthode pages 12–13",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf",
+          "date": "3 décembre 2026 ; bases 2011–2022, mobilités 2012–2022 hors 2016",
+          "type": "dossier statistique primaire"
+        },
+        {
+          "title": "Au sein des entreprises, les femmes sont surreprésentées au bas de la hiérarchie et sont moins souvent promues",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603",
+          "date": "3 décembre 2026",
+          "type": "page officielle de publication"
+        },
+        {
+          "title": "Données du dossier sur les promotions — Figure 3, B6:C6 ; Figure 4, B6:D6",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx",
+          "date": "3 décembre 2026",
+          "type": "tableaux officiels ; mêmes résultats que le dossier"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-dependance-financiere-femmes-hommes-france-2023",
       "title": "Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee",

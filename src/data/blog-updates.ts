@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "femmes-promotions-internes-france-2012-2022",
+    "side": "femmes",
+    "claimTitle": "Promotions internes : un taux féminin plus faible dans l’échantillon Insee",
+    "claimMetric": "3,6 % F / 4,1 % H",
+    "blogTitle": "Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes",
+    "blogUrl": "/blog/2026-12-05-promotions-internes-femmes-hommes-insee/",
+    "date": "2026-12-05",
+    "updatedAt": "2026-12-05T22:22:00Z"
+  },
+  {
     "claimId": "femmes-dependance-financiere-france-2023",
     "side": "femmes",
     "claimTitle": "Dépendance financière : davantage de femmes selon l’indicateur de l’Insee",

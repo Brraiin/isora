@@ -2,7 +2,7 @@
   "name": "isora - référentiel des asymétries documentées selon le sexe",
   "url": "https://isora.info",
   "methodUrl": "https://isora.info/methode/",
-  "generatedAt": "2026-12-04T19:28:24.795Z",
+  "generatedAt": "2026-12-05T22:24:07.777Z",
   "language": "fr",
   "sourceLanguage": "fr",
   "license": "Sources externes citees fiche par fiche; donnees editoriales isora consultables avec attribution.",
@@ -13,15 +13,15 @@
     "Les fiches sont corrigeables et datees par derniere verification."
   ],
   "counts": {
-    "total": 116,
+    "total": 117,
     "hommes": 50,
-    "femmes": 66,
-    "sources": 300
+    "femmes": 67,
+    "sources": 303
   },
   "domains": [
+    "Travail",
     "Revenus",
     "Santé",
-    "Travail",
     "Autonomie",
     "Religieux",
     "Éducation",
@@ -58,6 +58,7 @@
     "bourses",
     "Canada",
     "cancer",
+    "carrière",
     "cas signalés",
     "catholicisme",
     "christianisme",
@@ -164,6 +165,7 @@
     "mésothéliome",
     "métiers dangereux",
     "mobilité",
+    "mobilité interne",
     "monde",
     "Monde",
     "mortalité",
@@ -202,6 +204,7 @@
     "prison",
     "prix genrés",
     "procureurs",
+    "promotion",
     "questionnaire",
     "RCP",
     "récit",
@@ -724,6 +727,60 @@
     ]
   },
   "claims": [
+    {
+      "id": "femmes-promotions-internes-france-2012-2022",
+      "url": "https://isora.info/fiches/femmes-promotions-internes-france-2012-2022/",
+      "appUrl": "https://isora.info/#femmes-promotions-internes-france-2012-2022",
+      "title": "Promotions internes : un taux féminin plus faible dans l’échantillon Insee",
+      "side": "femmes",
+      "angle": "désavantage_subi",
+      "domain": "Travail",
+      "metric": "3,6 % F / 4,1 % H",
+      "summary": "Une promotion désigne ici un changement de profession vers un niveau supérieur dans une hiérarchie reconstituée pour chaque entreprise. Dans le champ privé étudié en France hexagonale, l’Insee mesure en moyenne annuelle 3,6 % de femmes promues et 4,1 % d’hommes sur les mobilités de 2012–2022, hors 2016. Le dénominateur est l’ensemble des salariés de chaque sexe du champ, pas seulement les candidats ou les personnes restant chez le même employeur.",
+      "nuance": "Vérifié le 5 décembre 2026 dans le dossier Insee paru le 3 décembre : figure 3 page 4 et méthode pages 12–13, concordantes avec le fichier Excel. L’écart brut est de 0,5 point, soit 12,2 % relativement au taux masculin ; il ne s’agit pas de 12,2 points. À âge et contrat donnés, il vaut 10,6 % ; avec le secteur fixé, 3,3 % ; avec entreprise et niveau initial également fixés, 6,8 % ; en tenant aussi compte de la quotité de travail (part d’un temps plein), 3,9 %, intervalle publié de −6,0 à −1,8 %. Ces estimations ne sont pas une mesure causale de discrimination : candidatures, aspirations et autres caractéristiques ne sont pas toutes observées. Les hiérarchies sont reconstituées en supposant les mobilités majoritairement ascendantes ; une promotion sans changement de profession et une progression par changement d’employeur ne sont pas identifiées. Les 52 739 unités légales retenues représentent 49,2 % des contrats ordinaires privés de 2011–2022 et surreprésentent les grandes structures et les emplois qualifiés. Le résultat ne décrit pas tous les salariés ni la situation de 2026.",
+      "tags": [
+        "travail",
+        "promotion",
+        "carrière",
+        "mobilité interne",
+        "France",
+        "Insee"
+      ],
+      "countryScope": "France",
+      "regionScope": "France",
+      "periodStart": "2012",
+      "periodEnd": "2022",
+      "currentStatus": "actuel",
+      "sourcePopulation": "Salariés de 15 à 70 ans en France hexagonale, entreprises privées d’au moins 10 salariés chaque année et au moins 10 mobilités internes en 2012–2022 ; contrats ordinaires de plus de 120 heures par an, hors apprentis, stagiaires, contrats aidés, intérim et particuliers employeurs ; salaire horaire entre 0,8 et 2 000 fois le minimum. Bases Tous salariés 2011–2022, mobilités de 2016 exclues. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
+      "libelle_source": "Salariés de 15 à 70 ans en France hexagonale, entreprises privées d’au moins 10 salariés chaque année et au moins 10 mobilités internes en 2012–2022 ; contrats ordinaires de plus de 120 heures par an, hors apprentis, stagiaires, contrats aidés, intérim et particuliers employeurs ; salaire horaire entre 0,8 et 2 000 fois le minimum. Bases Tous salariés 2011–2022, mobilités de 2016 exclues. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
+      "mesure_chromosomes": false,
+      "date_consultation": "5 décembre 2026",
+      "legalType": "taux annuel de promotion interne reconstituée par changement de profession ; échantillon sélectionné, 2016 exclue ; écarts ajustés associatifs, pas preuve causale de discrimination",
+      "translationStatus": "source-language",
+      "confidence": "moyenne",
+      "lastChecked": "5 décembre 2026",
+      "source": {
+        "label": "Promotions internes — figure 3 page 4, ajustements pages 5–8, champ et méthode pages 12–13",
+        "publisher": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf",
+        "date": "3 décembre 2026 ; bases 2011–2022, mobilités 2012–2022 hors 2016"
+      },
+      "additionalSources": [
+        {
+          "label": "Au sein des entreprises, les femmes sont surreprésentées au bas de la hiérarchie et sont moins souvent promues",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603",
+          "date": "3 décembre 2026"
+        },
+        {
+          "label": "Données du dossier sur les promotions — Figure 3, B6:C6 ; Figure 4, B6:D6",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx",
+          "date": "3 décembre 2026"
+        }
+      ],
+      "methodNote": "Dans isora, l'axe féminin suit la définition éditoriale Femme = personne XX. La source conserve toutefois son libellé statistique propre et ne mesure pas les chromosomes sauf indication contraire."
+    },
     {
       "id": "femmes-dependance-financiere-france-2023",
       "url": "https://isora.info/fiches/femmes-dependance-financiere-france-2023/",

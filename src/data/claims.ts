@@ -107,6 +107,62 @@ type RawClaim = Omit<
 
 const rawClaims: RawClaim[] = [
   {
+    "id": "femmes-promotions-internes-france-2012-2022",
+    "side": "femmes",
+    "angle": "désavantage_subi",
+    "domain": "Travail",
+    "title": "Promotions internes : un taux féminin plus faible dans l’échantillon Insee",
+    "metric": "3,6 % F / 4,1 % H",
+    "summary": "Une promotion désigne ici un changement de profession vers un niveau supérieur dans une hiérarchie reconstituée pour chaque entreprise. Dans le champ privé étudié en France hexagonale, l’Insee mesure en moyenne annuelle 3,6 % de femmes promues et 4,1 % d’hommes sur les mobilités de 2012–2022, hors 2016. Le dénominateur est l’ensemble des salariés de chaque sexe du champ, pas seulement les candidats ou les personnes restant chez le même employeur.",
+    "tags": [
+      "travail",
+      "promotion",
+      "carrière",
+      "mobilité interne",
+      "France",
+      "Insee"
+    ],
+    "source": {
+      "label": "Promotions internes — figure 3 page 4, ajustements pages 5–8, champ et méthode pages 12–13",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf",
+      "date": "3 décembre 2026 ; bases 2011–2022, mobilités 2012–2022 hors 2016"
+    },
+    "additionalSources": [
+      {
+        "label": "Au sein des entreprises, les femmes sont surreprésentées au bas de la hiérarchie et sont moins souvent promues",
+        "publisher": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603",
+        "date": "3 décembre 2026"
+      },
+      {
+        "label": "Données du dossier sur les promotions — Figure 3, B6:C6 ; Figure 4, B6:D6",
+        "publisher": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx",
+        "date": "3 décembre 2026"
+      }
+    ],
+    "confidence": "moyenne",
+    "lastChecked": "5 décembre 2026",
+    "nuance": "Vérifié le 5 décembre 2026 dans le dossier Insee paru le 3 décembre : figure 3 page 4 et méthode pages 12–13, concordantes avec le fichier Excel. L’écart brut est de 0,5 point, soit 12,2 % relativement au taux masculin ; il ne s’agit pas de 12,2 points. À âge et contrat donnés, il vaut 10,6 % ; avec le secteur fixé, 3,3 % ; avec entreprise et niveau initial également fixés, 6,8 % ; en tenant aussi compte de la quotité de travail (part d’un temps plein), 3,9 %, intervalle publié de −6,0 à −1,8 %. Ces estimations ne sont pas une mesure causale de discrimination : candidatures, aspirations et autres caractéristiques ne sont pas toutes observées. Les hiérarchies sont reconstituées en supposant les mobilités majoritairement ascendantes ; une promotion sans changement de profession et une progression par changement d’employeur ne sont pas identifiées. Les 52 739 unités légales retenues représentent 49,2 % des contrats ordinaires privés de 2011–2022 et surreprésentent les grandes structures et les emplois qualifiés. Le résultat ne décrit pas tous les salariés ni la situation de 2026.",
+    "translations": {
+      "en": {
+        "title": "Internal promotions: a lower rate for women in the INSEE sample",
+        "summary": "A promotion here means a change of occupation to a higher level in a hierarchy reconstructed for each enterprise. For the private-sector study population in metropolitan France, INSEE measures annual averages of 3.6% of women and 4.1% of men promoted over transitions in 2012–2022, excluding 2016. The denominator includes all employees of each sex in scope, not only applicants or employees staying with the same employer.",
+        "nuance": "Checked on 5 December 2026 against the INSEE report published on 3 December: figure 3 on page 4 and methods on pages 12–13 agree with the Excel tables. The unadjusted gap is 0.5 percentage points, or 12.2% relative to the male rate, not 12.2 percentage points. At fixed age and contract it is 10.6%; adding sector gives 3.3%; also holding enterprise and initial hierarchical level fixed gives 6.8%; also holding working-time fraction fixed gives 3.9%, with a published interval from −6.0 to −1.8%. These estimates do not identify causal discrimination: applications, aspirations and other characteristics are not all observed. Hierarchies assume most occupational moves are upward; promotions without an occupational change and progression through a change of employer are not identified. The 52,739 legal units selected represent 49.2% of ordinary private-sector contracts in 2011–2022 and overrepresent large organisations and skilled jobs. The findings cover neither all employees nor conditions in 2026.",
+        "sourcePopulation": "Employees aged 15–70 in metropolitan France, private enterprises with at least 10 employees each year and 10 internal moves in 2012–2022; ordinary contracts exceeding 120 hours a year, excluding apprentices, interns, subsidised contracts, agency workers and private-household employees; hourly pay between 0.8 and 2,000 times the minimum wage. All-employee databases 2011–2022, excluding 2016 transitions. Source sex categories do not measure chromosomes.",
+        "tags": [
+          "work",
+          "promotion",
+          "career",
+          "internal mobility",
+          "France",
+          "INSEE"
+        ]
+      }
+    }
+  },
+  {
     "id": "femmes-dependance-financiere-france-2023",
     "side": "femmes",
     "angle": "désavantage_subi",
@@ -4850,6 +4906,7 @@ const rawClaims: RawClaim[] = [
 ];
 
 const sourcePopulationLabels: Record<string, string> = {
+  "femmes-promotions-internes-france-2012-2022": "Salariés de 15 à 70 ans en France hexagonale, entreprises privées d’au moins 10 salariés chaque année et au moins 10 mobilités internes en 2012–2022 ; contrats ordinaires de plus de 120 heures par an, hors apprentis, stagiaires, contrats aidés, intérim et particuliers employeurs ; salaire horaire entre 0,8 et 2 000 fois le minimum. Bases Tous salariés 2011–2022, mobilités de 2016 exclues. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
   "femmes-dependance-financiere-france-2023": "Personnes de 25 ans ou plus vivant en logement ordinaire en France hexagonale, dans un ménage au revenu déclaré positif ou nul dont la personne de référence n’est pas étudiante ; ERFS 2023, indicateur du dossier Insee publié en décembre 2026. Pourcentages calculés dans chaque sexe, pas seulement parmi les personnes en couple. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
   "hommes-vih-couverture-traitement-monde-2025":
     "Population mesurée : hommes et femmes de 15 ans ou plus vivant avec le VIH dans les estimations mondiales ONUSIDA pour 2025, diagnostiqués ou non. Proportion sous traitement calculée séparément dans chaque sexe. Les catégories de la source ne mesurent pas les chromosomes.",
@@ -5093,6 +5150,15 @@ type ClaimMeta = {
 };
 
 const claimMetadata: Record<string, ClaimMeta> = {
+  "femmes-promotions-internes-france-2012-2022": {
+    "pays_ou_zone": "France",
+    "regionScope": "France",
+    "periode_debut": "2012",
+    "periode_fin": "2022",
+    "statut_temporel": "actuel",
+    "intensite_contextuelle": "modérée",
+    "legalType": "taux annuel de promotion interne reconstituée par changement de profession ; échantillon sélectionné, 2016 exclue ; écarts ajustés associatifs, pas preuve causale de discrimination"
+  },
   "femmes-dependance-financiere-france-2023": {
     "pays_ou_zone": "France",
     "regionScope": "France",

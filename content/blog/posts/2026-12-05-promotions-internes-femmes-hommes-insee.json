@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-05-promotions-internes-femmes-hommes-insee",
+  "slug": "2026-12-05-promotions-internes-femmes-hommes-insee",
+  "status": "published",
+  "language": "fr",
+  "title": "Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes",
+  "description": "Le dossier Insee du 3 décembre compare les promotions internes en 2012–2022. Écart brut, ajustements, champ et limites de cette nouvelle mesure.",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-05T22:22:00Z",
+  "updatedAt": "2026-12-05T22:22:00Z",
+  "topic": {
+    "id": "travail-revenus",
+    "label": "Travail, revenus et conditions d'emploi"
+  },
+  "keywords": [
+    "promotions internes femmes hommes Insee",
+    "carrières secteur privé France",
+    "écart ajusté promotion",
+    "France portrait social 2026"
+  ],
+  "relatedClaimIds": [
+    "femmes-promotions-internes-france-2012-2022"
+  ],
+  "readingMinutes": 4,
+  "summary": "L’Insee publie le 3 décembre 2026 une étude sur les promotions au sein des entreprises privées. Dans l’échantillon retenu, 3,6 % des femmes et 4,1 % des hommes sont promus en moyenne chaque année. L’écart dépend beaucoup des caractéristiques comparées et ne suffit pas à identifier une discrimination. Les données portent sur 2011–2022, avec des transitions étudiées en 2012–2022 hors 2016.",
+  "keyPoints": [
+    "Les taux annuels de 3,6 % et 4,1 % représentent un écart brut de 0,5 point ; les 12,2 % cités par l’Insee sont un écart relatif au taux masculin.",
+    "À entreprise, niveau hiérarchique initial, âge, contrat et quotité de travail comparables, l’écart relatif estimé est de 3,9 %, sans identifier à lui seul une cause.",
+    "La méthode ne repère que les promotions accompagnées d’un changement de profession ; le champ retenu représente 49,2 % des contrats ordinaires privés sur la période."
+  ],
+  "sections": [
+    {
+      "heading": "Une promotion définie par les changements de profession",
+      "paragraphs": [
+        "Les auteurs, Claire Alais et Mathieu Chabaud, utilisent les bases administratives Tous salariés de 2011 à 2022. Ils reconstituent une hiérarchie propre à chaque entreprise à partir des passages entre professions, en supposant que ces mouvements sont majoritairement ascendants. Les professions de rang proche sont regroupées en niveaux.",
+        "Une promotion est alors un changement de profession vers un niveau supérieur dans cette hiérarchie. Une hausse de salaire ou de responsabilités dans la même profession peut échapper à la mesure. La méthode ne permet pas non plus de dire si un changement d’employeur constitue une promotion. Elle ne compte donc pas toutes les progressions professionnelles."
+      ]
+    },
+    {
+      "heading": "Comparer les deux taux sans changer le dénominateur",
+      "paragraphs": [
+        "La figure 3 donne 3,6 % pour les femmes et 4,1 % pour les hommes en moyenne annuelle. Ces parts sont calculées parmi les salariés de chaque sexe du champ, pas parmi les seuls candidats à une promotion ni uniquement parmi ceux qui restent dans l’entreprise. Les mobilités externes et sorties d’emploi figurent séparément dans le tableau.",
+        "La différence est de 0,5 point de pourcentage. Rapportée aux 4,1 % masculins, elle correspond aux 12,2 % d’écart relatif présentés par l’Insee. Ces deux façons de décrire le même écart ne sont pas interchangeables : il ne s’agit pas de 12,2 points."
+      ]
+    },
+    {
+      "heading": "Les ajustements modifient fortement le résultat",
+      "paragraphs": [
+        "À âge et type de contrat comparables, l’écart relatif estimé est de 10,6 %. En tenant également compte du secteur, il passe à 3,3 %. Les femmes travaillent plus souvent dans certains secteurs où les promotions internes identifiées sont moins fréquentes. Cela ne permet pas de dire si cette répartition résulte de préférences, de contraintes ou des deux.",
+        "Lorsque les auteurs comparent aussi le niveau hiérarchique initial au sein d’une même entreprise, l’écart remonte à 6,8 %. Les ajustements ne réduisent donc pas mécaniquement chaque estimation. Ajouter la quotité de travail, c’est-à-dire la part d’un temps plein prévue au contrat, conduit ensuite à un taux féminin inférieur de 3,9 % au taux masculin. L’intervalle publié pour cet écart va de −6,0 % à −1,8 %. Ce ne sont pas des points de pourcentage.",
+        "Les résultats selon l’âge ou la position hiérarchique sont présentés sans fixer la quotité de travail : dans cette spécification, les écarts sont significatifs à partir de 25 ans et dans la moitié inférieure de la hiérarchie. On ne peut pas attribuer automatiquement ces mêmes résultats à la spécification comprenant le temps de travail."
+      ]
+    },
+    {
+      "heading": "Un champ sélectionné, des causes non isolées",
+      "paragraphs": [
+        "L’étude porte sur la France hexagonale et les salariés de 15 à 70 ans en contrat ordinaire de plus de 120 heures par an. Les entreprises doivent avoir au moins dix salariés chaque année et dix mobilités internes sur 2012–2022. Apprentis, stagiaires, contrats aidés, intérimaires et salariés de particuliers employeurs sont exclus. Le salaire horaire doit être compris entre 0,8 et 2 000 fois le salaire minimum ; en cas de plusieurs employeurs, seul le contrat au salaire net le plus élevé est retenu.",
+        "Les mobilités de 2016 sont écartées à cause d’un changement de codage des professions. Des entreprises dont les recodages pourraient fausser les mouvements sont aussi exclues. Les 52 739 unités légales retenues représentent 49,2 % des contrats ordinaires du privé sur 2011–2022 ; les grandes structures, cadres et professions intermédiaires y sont surreprésentés. Le mot entreprise désigne ici une unité juridique, pas nécessairement un groupe économique.",
+        "Le dossier décrit des associations, même après ajustement. Les mobilités résultent à la fois des possibilités offertes par les entreprises et des aspirations des salariés ; les candidatures et toutes les caractéristiques des parcours ne sont pas observées. L’écart résiduel ne doit donc être assimilé ni à une preuve de discrimination ni à une mesure de choix entièrement libres. Les catégories femmes et hommes de ces données administratives ne mesurent pas les chromosomes."
+      ]
+    },
+    {
+      "heading": "Une contribution aux carrières, pas une explication complète des salaires",
+      "paragraphs": [
+        "Dans une analyse distincte des jeunes entrés en 2011–2013 dans des entreprises recrutant les deux sexes, les auteurs constatent que les écarts salariaux se creusent aussi parmi les personnes restant dans la même entreprise sans promotion identifiée. Ils concluent que les différences de promotion ne semblent expliquer qu’une petite partie de ce creusement sur ce sous-champ. Ce résultat ne s’étend pas automatiquement à toute la carrière ou à tous les salariés.",
+        "Cette publication apporte une mesure nouvelle des promotions internes sur une période ancienne ; elle ne décrit pas directement la situation de décembre 2026. La fiche créée conserve ce périmètre. La fiche sur l’encadrement mondial reste distincte : une part de femmes parmi les responsables et un taux de promotion dans un échantillon français ne mesurent pas le même indicateur.",
+        "Les trois références ci-dessous sont le dossier, sa page officielle et ses tableaux. Elles permettent de contrôler une même production statistique ; elles ne constituent pas trois études indépendantes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’écart ajusté de 3,9 % signifie-t-il 3,9 points ?",
+      "answer": "Non. Il s’agit d’un écart relatif estimé par rapport au taux masculin à caractéristiques observées comparables. L’écart brut entre 3,6 % et 4,1 % vaut 0,5 point."
+    },
+    {
+      "question": "L’étude démontre-t-elle une discrimination ?",
+      "answer": "Elle documente un écart de promotions identifiées, y compris après plusieurs ajustements. Elle n’isole pas toutes les candidatures, aspirations, contraintes et caractéristiques des parcours, et ne suffit donc pas à établir une cause."
+    },
+    {
+      "question": "Ces chiffres portent-ils sur tous les salariés en 2026 ?",
+      "answer": "Non. L’étude publiée en décembre 2026 utilise les bases 2011–2022, avec des mobilités 2012–2022 hors 2016, dans un champ sélectionné du secteur privé en France hexagonale."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Promotions internes — figure 3 page 4, ajustements pages 5–8, champ et méthode pages 12–13",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf",
+      "date": "3 décembre 2026 ; bases 2011–2022, mobilités 2012–2022 hors 2016",
+      "type": "dossier statistique primaire"
+    },
+    {
+      "title": "Au sein des entreprises, les femmes sont surreprésentées au bas de la hiérarchie et sont moins souvent promues",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603",
+      "date": "3 décembre 2026",
+      "type": "page officielle de publication"
+    },
+    {
+      "title": "Données du dossier sur les promotions — Figure 3, B6:C6 ; Figure 4, B6:D6",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx",
+      "date": "3 décembre 2026",
+      "type": "tableaux officiels ; mêmes résultats que le dossier"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-05T22:22:00Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-05T22:22:00Z",
+    "reviewNote": "Dossier Insee du 3 décembre vérifié HTTP 200, sujet inédit parmi 72 articles et 116 fiches. PDF figure 3 page 4 inspectée visuellement, texte et méthodes pages 1–13 lus ; Excel Figure 3 B6:C6 (3.6/4.1), Figure 4 B6:D6 (−3.9/−6/−1.8) et notes concordants. Bases 2011–2022 distinguées des transitions 2012–2022 hors 2016 ; champ sélectionné, dénominateurs, ajustements non monotones, spécifications par âge/rang sans quotité et absence de causalité conservés. Trois supports d’une même étude explicitement signalés. Nouvelle fiche FR/EN avec métadonnées et population complètes. Aucune fiche ancienne modifiée. Rang féminin 34, global 68, justification datée ; autres priorités internes préservées, entrelacement recomposé. Worktree initial propre."
+  }
+}
