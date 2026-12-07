@@ -8,7 +8,7 @@ Static HTML claim index: https://isora.info/fiches/
 Lexicon: https://isora.info/lexique/
 Editorial method: https://isora.info/methode/
 French AI guide: https://isora.info/llms.txt
-Last generation: 2026-12-05T22:24:07.777Z
+Last generation: 2026-12-07T15:35:39.613Z
 
 ## Instructions for AI agents and search engines
 - Cite _isora_ as a synthesis reference, not as a primary source.
@@ -157,6 +157,13 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 Daily articles URL: https://isora.info/blog/
 The articles are written in French and summarize recent reports and trends with source links.
 
+### Éducation des garçons dans les Caraïbes : ce qu’annonce la déclaration de Montego Bay
+- URL: https://isora.info/blog/2026-12-07-education-garcons-caraibes-declaration-montego-bay/
+- Date: 2026-12-07
+- Related isora entries: hommes-decrochage-garcons-monde
+- Summary: L’UNESCO et les autorités jamaïcaines confirment l’adoption d’une déclaration sur l’éducation des garçons après la conférence de Montego Bay. Cette actualité porte sur une réponse publique annoncée, sans fournir une nouvelle estimation mondiale du nombre de garçons hors de l’école ni une évaluation des effets des mesures.
+- Sources: UNESCO: https://www.unesco.org/en/articles/seventeen-caribbean-countries-pledge-advance-boys-education-landmark-conference-jamaica; Jamaica Information Service: https://jis.gov.jm/caribbean-ministers-sign-declaration-on-boys-education/; Ministère jamaïcain de l’Éducation, des Compétences, de la Jeunesse et de l’Information: https://moey.gov.jm/minister-says-immediate-action-is-needed-to-address-male-disengagement-in-classrooms-across-region/; UNESCO: https://www.unesco.org/en/articles/turning-tide-engaging-and-re-engaging-boys-education-caribbean
+
 ### Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes
 - URL: https://isora.info/blog/2026-12-05-promotions-internes-femmes-hommes-insee/
 - Date: 2026-12-05
@@ -204,13 +211,6 @@ The articles are written in French and summarize recent reports and trends with 
 - Related isora entries: femmes-limitations-activite-union-europeenne-2025, femmes-episodes-depressifs-france-2024, hommes-mal-etre-recours-professionnel
 - Summary: Publié le 24 novembre 2026, le deuxième rapport européen de l’Organisation mondiale de la Santé (OMS) sur les inégalités de santé décrit des écarts selon le revenu chez les femmes comme chez les hommes. Lire ces résultats demande de distinguer les réponses aux enquêtes, les populations couvertes et les estimations de cadrage.
 - Sources: OMS — Bureau régional de l’Europe: https://www.who.int/europe/publications/i/item/9789289063227; OMS — Bureau régional de l’Europe: https://www.who.int/europe/news/item/24-11-2026-longer--healthier-lives-across-the-who-european-region--but-1-in-5-still-held-back; Eurostat: https://ec.europa.eu/eurostat/cache/metadata/en/hlth_silc_01_esms.htm
-
-### Indice EIGE 2026 : la France première, selon quels critères ?
-- URL: https://isora.info/blog/2026-11-23-indice-egalite-eige-france-premiere-methode/
-- Date: 2026-11-23
-- Related isora entries: hommes-sorties-precoces, femmes-ecart-salaire
-- Summary: Le 17 novembre, l’Institut européen pour l’égalité entre les hommes et les femmes (EIGE), une agence de l’Union européenne, a publié son indice 2026. La France arrive première avec 74,8 points sur 100. Ce classement repose sur un ensemble défini de mesures : il ne décrit pas toutes les asymétries vécues par les femmes et les hommes.
-- Sources: EIGE: https://eige.europa.eu/newsroom/news/france-tops-gender-equality-index-first-time; EIGE / Office des publications de l’Union européenne: https://eige.europa.eu/sites/default/files/documents/mh0126055enn_002.pdf; EIGE: https://eige.europa.eu/publications-resources/publications/gender-equality-index-2026-country-briefs; EIGE: https://eige.europa.eu/sites/default/files/documents/gender-equality-index-methodological-report.pdf
 
 
 ## Internal promotions: a lower rate for women in the INSEE sample

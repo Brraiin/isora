@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "hommes-decrochage-garcons-monde",
+    "side": "hommes",
+    "claimTitle": "Garçons plus nombreux hors de l'école dans l'estimation mondiale récente",
+    "claimMetric": "140 M vs 133 M",
+    "blogTitle": "Éducation des garçons dans les Caraïbes : ce qu’annonce la déclaration de Montego Bay",
+    "blogUrl": "/blog/2026-12-07-education-garcons-caraibes-declaration-montego-bay/",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T15:35:00Z"
+  },
+  {
     "claimId": "femmes-promotions-internes-france-2012-2022",
     "side": "femmes",
     "claimTitle": "Promotions internes : un taux féminin plus faible dans l’échantillon Insee",
@@ -166,16 +176,6 @@ export const homeBlogUpdates = [
     "side": "femmes",
     "claimTitle": "Femmes moins présentes dans l'ingénierie malgré une réussite scolaire élevée",
     "claimMetric": "24 %",
-    "blogTitle": "Quatrième en 2026 : les filles devant en français, les garçons en mathématiques",
-    "blogUrl": "/blog/2026-11-18-evaluations-quatrieme-francais-mathematiques-filles-garcons/",
-    "date": "2026-11-18",
-    "updatedAt": "2026-11-18T20:13:11Z"
-  },
-  {
-    "claimId": "hommes-decrochage-garcons-monde",
-    "side": "hommes",
-    "claimTitle": "Garçons plus nombreux hors de l'école dans l'estimation mondiale récente",
-    "claimMetric": "140 M vs 133 M",
     "blogTitle": "Quatrième en 2026 : les filles devant en français, les garçons en mathématiques",
     "blogUrl": "/blog/2026-11-18-evaluations-quatrieme-francais-mathematiques-filles-garcons/",
     "date": "2026-11-18",

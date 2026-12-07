@@ -13,6 +13,14 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### Éducation des garçons dans les Caraïbes : ce qu’annonce la déclaration de Montego Bay
+- URL: https://isora.info/blog/2026-12-07-education-garcons-caraibes-declaration-montego-bay/
+- Date: 2026-12-07
+- Sujet: Éducation, orientation et formation
+- Fiches isora liees: hommes-decrochage-garcons-monde
+- Resume: L’UNESCO et les autorités jamaïcaines confirment l’adoption d’une déclaration sur l’éducation des garçons après la conférence de Montego Bay. Cette actualité porte sur une réponse publique annoncée, sans fournir une nouvelle estimation mondiale du nombre de garçons hors de l’école ni une évaluation des effets des mesures.
+- Sources: UNESCO (3 décembre 2026 ; actualisé le 7 décembre): https://www.unesco.org/en/articles/seventeen-caribbean-countries-pledge-advance-boys-education-landmark-conference-jamaica; Jamaica Information Service (4 décembre 2026 ; actualisé le 5 décembre): https://jis.gov.jm/caribbean-ministers-sign-declaration-on-boys-education/; Ministère jamaïcain de l’Éducation, des Compétences, de la Jeunesse et de l’Information (4 décembre 2026): https://moey.gov.jm/minister-says-immediate-action-is-needed-to-address-male-disengagement-in-classrooms-across-region/; UNESCO (27 novembre 2026): https://www.unesco.org/en/articles/turning-tide-engaging-and-re-engaging-boys-education-caribbean
+
 ### Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes
 - URL: https://isora.info/blog/2026-12-05-promotions-internes-femmes-hommes-insee/
 - Date: 2026-12-05

@@ -2,8 +2,61 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-05T22:24:07.946Z",
+  "generatedAt": "2026-12-07T15:35:39.791Z",
   "posts": [
+    {
+      "id": "2026-12-07-education-garcons-caraibes-declaration-montego-bay",
+      "title": "Éducation des garçons dans les Caraïbes : ce qu’annonce la déclaration de Montego Bay",
+      "url": "https://isora.info/blog/2026-12-07-education-garcons-caraibes-declaration-montego-bay/",
+      "description": "Les comptes rendus UNESCO et jamaïcains confirment un engagement régional pour les garçons. Participants, priorités et limites des annonces.",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T15:35:00Z",
+      "updatedAt": "2026-12-07T15:35:00Z",
+      "topic": {
+        "id": "education-orientation",
+        "label": "Éducation, orientation et formation"
+      },
+      "keywords": [
+        "éducation garçons Caraïbes",
+        "déclaration Montego Bay 2026",
+        "désengagement scolaire",
+        "UNESCO Jamaïque"
+      ],
+      "relatedClaimIds": [
+        "hommes-decrochage-garcons-monde"
+      ],
+      "readingMinutes": 3,
+      "sources": [
+        {
+          "title": "Seventeen Caribbean countries pledge to advance boys' education at landmark conference in Jamaica",
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/articles/seventeen-caribbean-countries-pledge-advance-boys-education-landmark-conference-jamaica",
+          "date": "3 décembre 2026 ; actualisé le 7 décembre",
+          "type": "compte rendu officiel de l’organisateur ; participation, approbation et priorités"
+        },
+        {
+          "title": "Caribbean Ministers Sign Declaration on Boys’ Education",
+          "publisher": "Jamaica Information Service",
+          "url": "https://jis.gov.jm/caribbean-ministers-sign-declaration-on-boys-education/",
+          "date": "4 décembre 2026 ; actualisé le 5 décembre",
+          "type": "compte rendu officiel ; séance de signature du 1er décembre"
+        },
+        {
+          "title": "Minister Says Immediate Action is Needed to Address Male Disengagement in Classrooms Across Region",
+          "publisher": "Ministère jamaïcain de l’Éducation, des Compétences, de la Jeunesse et de l’Information",
+          "url": "https://moey.gov.jm/minister-says-immediate-action-is-needed-to-address-male-disengagement-in-classrooms-across-region/",
+          "date": "4 décembre 2026",
+          "type": "communication ministérielle ; positions et initiatives jamaïcaines annoncées"
+        },
+        {
+          "title": "Turning the tide: Engaging and re-engaging boys in education in the Caribbean",
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/articles/turning-tide-engaging-and-re-engaging-boys-education-caribbean",
+          "date": "27 novembre 2026",
+          "type": "présentation préparatoire ; stéréotypes, accompagnement et articulation avec l’éducation des filles"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-promotions-internes-femmes-hommes-insee",
       "title": "Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes",
