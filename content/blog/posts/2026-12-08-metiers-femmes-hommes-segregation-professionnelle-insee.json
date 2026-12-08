@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-08-metiers-femmes-hommes-segregation-professionnelle-insee",
+  "slug": "2026-12-08-metiers-femmes-hommes-segregation-professionnelle-insee",
+  "status": "published",
+  "language": "fr",
+  "title": "Métiers des femmes et des hommes : une répartition moins séparée qu’en 2010 selon l’Insee",
+  "description": "Le dossier Insee du 3 décembre mesure un recul de la ségrégation professionnelle. Définition de l’indice, périmètre et distinction avec les écarts salariaux.",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T19:35:00Z",
+  "updatedAt": "2026-12-08T19:35:00Z",
+  "topic": {
+    "id": "travail-revenus",
+    "label": "Travail, revenus et conditions d'emploi"
+  },
+  "keywords": [
+    "ségrégation professionnelle femmes hommes",
+    "indice de Duncan 2024",
+    "mixité des métiers Insee",
+    "répartition professions 2010 2024"
+  ],
+  "relatedClaimIds": [
+    "femmes-ecart-salaire"
+  ],
+  "readingMinutes": 4,
+  "summary": "La ségrégation professionnelle désigne la différence de répartition des femmes et des hommes entre métiers. Un dossier Insee et Dares publié le 3 décembre 2026 mesure son recul dans l’emploi salarié privé en France hors Mayotte : l’indice retenu passe de 54,9 % en 2010 à 48,9 % en 2024. Ce résultat décrit une répartition des emplois, sans mesurer la proportion de personnes discriminées ni les causes individuelles des parcours.",
+  "keyPoints": [
+    "L’indice de Duncan recule de 54,9 % à 48,9 % entre 2010 et 2024, soit 6 points. Ce n’est ni un taux de discrimination ni la part des métiers interdits à un sexe.",
+    "Dans la décomposition publiée, 3,5 points de baisse viennent d’un rapprochement de la composition femmes-hommes des métiers et 2,3 points de l’évolution de leur poids dans l’emploi ; le reliquat est de 0,2 point.",
+    "La mesure utilise des postes pondérés en équivalents temps plein et dépend du classement des professions. Elle ne s’étend pas à la fonction publique ou aux indépendants."
+  ],
+  "sections": [
+    {
+      "heading": "Ce que signifie l’indice de Duncan",
+      "paragraphs": [
+        "Le dossier de Jules Bricaud, Mathilde Gerardin et Benjamin Pipaud compare le poids de chaque profession dans l’emploi féminin à son poids dans l’emploi masculin. L’indice de Duncan résume ces écarts de distribution. Il est symétrique : échanger les deux groupes ne change pas sa valeur.",
+        "Son niveau de 48,9 % en 2024 s’interprète comme une redistribution théorique de cette proportion de l’emploi d’un des sexes entre métiers, en laissant la distribution de l’autre inchangée, pour rendre les deux répartitions identiques. Ce n’est pas un nombre de changements d’emploi réellement observés ou prescrits. Ce n’est pas non plus une proportion de femmes victimes de discrimination.",
+        "Une valeur nulle signifierait que chaque profession pèse autant dans l’emploi féminin que dans l’emploi masculin. Cela ne suppose pas une répartition 50/50 dans chaque métier : la référence est la composition de l’emploi total étudié. Dans ce champ, les femmes représentent 41,9 % du volume d’emploi en 2024."
+      ]
+    },
+    {
+      "heading": "Un recul de six points, par plusieurs mécanismes",
+      "paragraphs": [
+        "La figure 2 donne 54,9 % en 2010 et 48,9 % en 2024 au niveau détaillé du classement des professions. Le recul de 6 points est une tendance de long terme, pas une baisse chaque année : le tableau indique par exemple 51,0 % en 2019 puis 51,3 % en 2020.",
+        "La figure 5 distingue trois composantes. La composition des métiers se rapproche de celle de l’emploi total et contribue à la baisse pour 3,5 points. Le changement de poids des métiers dans l’emploi contribue pour 2,3 points ; la composante liée à l’évolution simultanée de ces deux dimensions représente 0,2 point supplémentaire.",
+        "Ces composantes sont descriptives. Un indice peut diminuer parce qu’un métier très masculin ou très féminin perd des emplois, même si sa composition ne se rapproche pas de celle de l’ensemble. La baisse ne signifie donc pas que tous les métiers deviennent plus mixtes ni que chaque personne voit ses possibilités professionnelles s’élargir."
+      ]
+    },
+    {
+      "heading": "Le champ et le classement changent la lecture",
+      "paragraphs": [
+        "Le dossier couvre les postes salariés du privé en France hors Mayotte, y compris les entreprises publiques et les bénéficiaires de contrats aidés ou de professionnalisation. Il exclut les salariés agricoles, ceux des particuliers employeurs, les apprentis et les stagiaires. La fonction publique et les indépendants ne sont pas inclus.",
+        "Les postes sont pondérés en équivalents temps plein, ou EQTP : un emploi à mi-temps toute l’année compte pour 0,5, comme un temps plein sur une demi-année. Une personne employée dans deux établissements peut représenter deux postes distincts. L’indice porte ainsi sur des volumes d’emploi, sans dénombrer simplement des personnes différentes.",
+        "Le niveau de détail des professions compte aussi. L’indice vaut 48,9 % en 2024 avec la nomenclature détaillée à quatre positions, contre 45,0 % avec les catégories plus regroupées à deux positions. La différence entre ces niveaux ne représente pas une évolution dans le temps.",
+        "La série de la figure 2 combine le panel Tous salariés jusqu’en 2022 et les bases annuelles à partir de 2022. Le fichier Excel distingue les deux séries : pour l’année de chevauchement, l’indice détaillé vaut 50,1 % dans le panel et 50,0 % dans la base. Il faut conserver cette articulation des sources, sans présenter la courbe comme le suivi d’une population fixe pendant quatorze ans."
+      ]
+    },
+    {
+      "heading": "Répartition des métiers et salaires : des indicateurs distincts",
+      "paragraphs": [
+        "Une répartition professionnelle plus proche ne suffit pas à rendre les salaires identiques. Le dossier distingue les différences entre professions des différences au sein d’une même profession. Cette dernière catégorie peut encore réunir des employeurs, des responsabilités, des anciennetés et des postes différents. Sa décomposition salariale est descriptive, sans calculer ce qui se passerait effectivement si toutes les répartitions changeaient.",
+        "L’Insee Focus de février 2026, cité pour contexte, donne une autre comparaison : un écart de salaire net en EQTP de 3,6 % pour le même emploi dans le même établissement. Ce niveau de comparaison est plus précis qu’une profession commune. Les deux approches ne sont donc pas interchangeables et ne permettent pas, à elles seules, d’isoler une discrimination.",
+        "La fiche salariale liée conserve ses données et sa date de vérification. L’indice de répartition ne remplace ni ses écarts à emploi ou profil comparable, ni les autres indicateurs qu’elle rassemble. Aucune nouvelle fiche de désavantage n’est créée à partir d’un indice qui décrit symétriquement les femmes et les hommes.",
+        "La publication est récente, mais les résultats principaux s’arrêtent en 2024. Ils n’observent pas directement décembre 2026 et n’établissent pas une cause unique entre formations, préférences, contraintes ou discriminations. Les catégories femmes et hommes restent celles des déclarations statistiques, sans mesure des chromosomes. La page, le PDF et les tableaux sont trois supports d’une même étude ; le Focus apporte un autre cadrage issu du même système statistique, pas une confirmation indépendante."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "48,9 % signifie-t-il que près de la moitié des femmes sont discriminées ?",
+      "answer": "Non. L’indice compare les distributions des emplois féminins et masculins entre professions. Sa valeur est symétrique et ne mesure pas la fréquence des discriminations."
+    },
+    {
+      "question": "Un indice nul imposerait-il 50 % de femmes dans chaque profession ?",
+      "answer": "Non. Il correspondrait à la même composition femmes-hommes dans chaque métier que dans l’emploi total du champ. Ce n’est pas nécessairement 50/50."
+    },
+    {
+      "question": "Peut-on comparer directement cet indice à un écart salarial ?",
+      "answer": "Non. Une répartition entre professions, un salaire moyen en équivalent temps plein et un écart à même emploi dans le même établissement sont des indicateurs différents."
+    }
+  ],
+  "sources": [
+    {
+      "title": "La ségrégation professionnelle entre femmes et hommes est en baisse depuis quinze ans, en particulier chez les salariés des générations les plus récentes",
+      "publisher": "Insee / Dares",
+      "url": "https://www.insee.fr/fr/statistiques/9092583?sommaire=9092603",
+      "date": "3 décembre 2026",
+      "type": "page officielle du nouveau dossier"
+    },
+    {
+      "title": "Dossier sur la ségrégation professionnelle — définition page 2, évolution page 4, décomposition page 7, méthodes pages 11–12",
+      "publisher": "Insee / Dares",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.pdf",
+      "date": "3 décembre 2026 ; données jusqu’en 2024",
+      "type": "étude statistique primaire"
+    },
+    {
+      "title": "Tableaux du dossier — Figure 2, B12 et D26 ; Figure 5, B18:E18",
+      "publisher": "Insee / Dares",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.xlsx",
+      "date": "3 décembre 2026",
+      "type": "données officielles ; séries panel/base distinctes et composantes de la baisse"
+    },
+    {
+      "title": "Écart de salaire entre femmes et hommes en 2024 — Insee Focus n° 377",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/8743657",
+      "date": "26 février 2026 ; données 2024",
+      "type": "contexte méthodologique ; comparaison à même emploi dans le même établissement, distincte du dossier"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-08T19:35:00Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-08T19:35:00Z",
+    "reviewNote": "Dossier primaire publié le 3 décembre, thème absent des 74 articles : les promotions et la dépendance financière ont déjà leurs articles, tandis que le temps parental reprend des données déjà traitées en juillet et n’est pas republié. HTML/PDF/XLSX téléchargés HTTP 200. Douze pages du PDF lues ; figure 2 page 4 inspectée visuellement. Excel Figure 2 B12=54.9, D26=48.9, E26=45 ; chevauchement 2022 B24=50.1 et D24=50 ; Figure 5 B18:E18=−6/−2.3/−3.5/−0.2. Définition symétrique et niveau de nomenclature page 2, postes EQTP et exclusions page 11 conservés, aucune cible 50/50 inventée ni taux de discrimination déduit. Focus 377 consulté, 3.6 % à même emploi/établissement distingué d’un écart au sein des PCS ; aucune substitution des 13.2 % du dossier aux 14.0 % du Focus, unités et champs distincts non fusionnés. Fiche femmes-ecart-salaire examinée puis liée pour contexte seulement, aucune modification de faits, métadonnées ou date. Quatre références, dont trois supports de la même étude, sans indépendance prétendue. Classement vérifié, conservé : portée inchangée des 117 fiches, mortalité et violences en tête, hommes-esperance-vie première, mpox dernier parmi les hommes et accessible par recherche. Aucun changement préexistant."
+  }
+}

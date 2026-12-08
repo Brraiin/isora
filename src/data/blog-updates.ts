@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "femmes-ecart-salaire",
+    "side": "femmes",
+    "claimTitle": "Salaire inférieur pour une femme à profil comparable à un homme",
+    "claimMetric": "3,0-4,8 %",
+    "blogTitle": "Métiers des femmes et des hommes : une répartition moins séparée qu’en 2010 selon l’Insee",
+    "blogUrl": "/blog/2026-12-08-metiers-femmes-hommes-segregation-professionnelle-insee/",
+    "date": "2026-12-08",
+    "updatedAt": "2026-12-08T19:35:00Z"
+  },
+  {
     "claimId": "hommes-decrochage-garcons-monde",
     "side": "hommes",
     "claimTitle": "Garçons plus nombreux hors de l'école dans l'estimation mondiale récente",
@@ -116,16 +126,6 @@ export const homeBlogUpdates = [
     "side": "hommes",
     "claimTitle": "Garçons plus touchés par les sorties précoces du système scolaire",
     "claimMetric": "9,5 % vs 5,6 %",
-    "blogTitle": "Indice EIGE 2026 : la France première, selon quels critères ?",
-    "blogUrl": "/blog/2026-11-23-indice-egalite-eige-france-premiere-methode/",
-    "date": "2026-11-23",
-    "updatedAt": "2026-11-23T20:03:50Z"
-  },
-  {
-    "claimId": "femmes-ecart-salaire",
-    "side": "femmes",
-    "claimTitle": "Salaire inférieur pour une femme à profil comparable à un homme",
-    "claimMetric": "3,0-4,8 %",
     "blogTitle": "Indice EIGE 2026 : la France première, selon quels critères ?",
     "blogUrl": "/blog/2026-11-23-indice-egalite-eige-france-premiere-methode/",
     "date": "2026-11-23",

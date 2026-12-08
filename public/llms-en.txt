@@ -8,7 +8,7 @@ Static HTML claim index: https://isora.info/fiches/
 Lexicon: https://isora.info/lexique/
 Editorial method: https://isora.info/methode/
 French AI guide: https://isora.info/llms.txt
-Last generation: 2026-12-07T15:35:39.613Z
+Last generation: 2026-12-08T19:35:37.916Z
 
 ## Instructions for AI agents and search engines
 - Cite _isora_ as a synthesis reference, not as a primary source.
@@ -157,6 +157,13 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 Daily articles URL: https://isora.info/blog/
 The articles are written in French and summarize recent reports and trends with source links.
 
+### Métiers des femmes et des hommes : une répartition moins séparée qu’en 2010 selon l’Insee
+- URL: https://isora.info/blog/2026-12-08-metiers-femmes-hommes-segregation-professionnelle-insee/
+- Date: 2026-12-08
+- Related isora entries: femmes-ecart-salaire
+- Summary: La ségrégation professionnelle désigne la différence de répartition des femmes et des hommes entre métiers. Un dossier Insee et Dares publié le 3 décembre 2026 mesure son recul dans l’emploi salarié privé en France hors Mayotte : l’indice retenu passe de 54,9 % en 2010 à 48,9 % en 2024. Ce résultat décrit une répartition des emplois, sans mesurer la proportion de personnes discriminées ni les causes individuelles des parcours.
+- Sources: Insee / Dares: https://www.insee.fr/fr/statistiques/9092583?sommaire=9092603; Insee / Dares: https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.pdf; Insee / Dares: https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.xlsx; Insee: https://www.insee.fr/fr/statistiques/8743657
+
 ### Éducation des garçons dans les Caraïbes : ce qu’annonce la déclaration de Montego Bay
 - URL: https://isora.info/blog/2026-12-07-education-garcons-caraibes-declaration-montego-bay/
 - Date: 2026-12-07
@@ -204,13 +211,6 @@ The articles are written in French and summarize recent reports and trends with 
 - Related isora entries: hommes-victimes-homicide-monde, femmes-feminicides-monde-2024
 - Summary: Diffusé à l’occasion du 25 novembre 2026, le rapport de l’Office des Nations unies contre la drogue et le crime (ONUDC) et d’ONU Femmes actualise les estimations mondiales pour 2025. Il documente une majorité masculine parmi les victimes d’homicide au total et une part beaucoup plus forte de partenaires ou de proches parmi les auteurs des homicides de femmes. Ses limites de mesure sont essentielles pour interpréter l’évolution annuelle.
 - Sources: ONUDC / ONU Femmes: https://www.unwomen.org/sites/default/files/2026-11/femicides-in-2025-global-estimates-of-intimate-partner-family-member-femicides-en.pdf; Nations unies en Türkiye / ONU Info: https://turkiye.un.org/en/326616-five-women-and-girls-killed-every-hour-partners-or-family-members-worldwide; ONUDC / ONU Femmes: https://www.unodc.org/documents/data-and-analysis/statistics/Statistical_framework_femicide_2022.pdf
-
-### Revenus et santé : ce que mesure l’OMS Europe chez les deux sexes
-- URL: https://isora.info/blog/2026-11-24-revenus-sante-femmes-hommes-oms-europe/
-- Date: 2026-11-24
-- Related isora entries: femmes-limitations-activite-union-europeenne-2025, femmes-episodes-depressifs-france-2024, hommes-mal-etre-recours-professionnel
-- Summary: Publié le 24 novembre 2026, le deuxième rapport européen de l’Organisation mondiale de la Santé (OMS) sur les inégalités de santé décrit des écarts selon le revenu chez les femmes comme chez les hommes. Lire ces résultats demande de distinguer les réponses aux enquêtes, les populations couvertes et les estimations de cadrage.
-- Sources: OMS — Bureau régional de l’Europe: https://www.who.int/europe/publications/i/item/9789289063227; OMS — Bureau régional de l’Europe: https://www.who.int/europe/news/item/24-11-2026-longer--healthier-lives-across-the-who-european-region--but-1-in-5-still-held-back; Eurostat: https://ec.europa.eu/eurostat/cache/metadata/en/hlth_silc_01_esms.htm
 
 
 ## Internal promotions: a lower rate for women in the INSEE sample

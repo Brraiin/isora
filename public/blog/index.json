@@ -2,8 +2,61 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-07T15:35:39.791Z",
+  "generatedAt": "2026-12-08T19:35:38.091Z",
   "posts": [
+    {
+      "id": "2026-12-08-metiers-femmes-hommes-segregation-professionnelle-insee",
+      "title": "Métiers des femmes et des hommes : une répartition moins séparée qu’en 2010 selon l’Insee",
+      "url": "https://isora.info/blog/2026-12-08-metiers-femmes-hommes-segregation-professionnelle-insee/",
+      "description": "Le dossier Insee du 3 décembre mesure un recul de la ségrégation professionnelle. Définition de l’indice, périmètre et distinction avec les écarts salariaux.",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T19:35:00Z",
+      "updatedAt": "2026-12-08T19:35:00Z",
+      "topic": {
+        "id": "travail-revenus",
+        "label": "Travail, revenus et conditions d'emploi"
+      },
+      "keywords": [
+        "ségrégation professionnelle femmes hommes",
+        "indice de Duncan 2024",
+        "mixité des métiers Insee",
+        "répartition professions 2010 2024"
+      ],
+      "relatedClaimIds": [
+        "femmes-ecart-salaire"
+      ],
+      "readingMinutes": 4,
+      "sources": [
+        {
+          "title": "La ségrégation professionnelle entre femmes et hommes est en baisse depuis quinze ans, en particulier chez les salariés des générations les plus récentes",
+          "publisher": "Insee / Dares",
+          "url": "https://www.insee.fr/fr/statistiques/9092583?sommaire=9092603",
+          "date": "3 décembre 2026",
+          "type": "page officielle du nouveau dossier"
+        },
+        {
+          "title": "Dossier sur la ségrégation professionnelle — définition page 2, évolution page 4, décomposition page 7, méthodes pages 11–12",
+          "publisher": "Insee / Dares",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.pdf",
+          "date": "3 décembre 2026 ; données jusqu’en 2024",
+          "type": "étude statistique primaire"
+        },
+        {
+          "title": "Tableaux du dossier — Figure 2, B12 et D26 ; Figure 5, B18:E18",
+          "publisher": "Insee / Dares",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.xlsx",
+          "date": "3 décembre 2026",
+          "type": "données officielles ; séries panel/base distinctes et composantes de la baisse"
+        },
+        {
+          "title": "Écart de salaire entre femmes et hommes en 2024 — Insee Focus n° 377",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/8743657",
+          "date": "26 février 2026 ; données 2024",
+          "type": "contexte méthodologique ; comparaison à même emploi dans le même établissement, distincte du dossier"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-education-garcons-caraibes-declaration-montego-bay",
       "title": "Éducation des garçons dans les Caraïbes : ce qu’annonce la déclaration de Montego Bay",

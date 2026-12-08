@@ -13,6 +13,14 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### Métiers des femmes et des hommes : une répartition moins séparée qu’en 2010 selon l’Insee
+- URL: https://isora.info/blog/2026-12-08-metiers-femmes-hommes-segregation-professionnelle-insee/
+- Date: 2026-12-08
+- Sujet: Travail, revenus et conditions d'emploi
+- Fiches isora liees: femmes-ecart-salaire
+- Resume: La ségrégation professionnelle désigne la différence de répartition des femmes et des hommes entre métiers. Un dossier Insee et Dares publié le 3 décembre 2026 mesure son recul dans l’emploi salarié privé en France hors Mayotte : l’indice retenu passe de 54,9 % en 2010 à 48,9 % en 2024. Ce résultat décrit une répartition des emplois, sans mesurer la proportion de personnes discriminées ni les causes individuelles des parcours.
+- Sources: Insee / Dares (3 décembre 2026): https://www.insee.fr/fr/statistiques/9092583?sommaire=9092603; Insee / Dares (3 décembre 2026 ; données jusqu’en 2024): https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.pdf; Insee / Dares (3 décembre 2026): https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.xlsx; Insee (26 février 2026 ; données 2024): https://www.insee.fr/fr/statistiques/8743657
+
 ### Éducation des garçons dans les Caraïbes : ce qu’annonce la déclaration de Montego Bay
 - URL: https://isora.info/blog/2026-12-07-education-garcons-caraibes-declaration-montego-bay/
 - Date: 2026-12-07
