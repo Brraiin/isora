@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-09-cesariennes-union-europeenne-ecarts-pays-eurostat",
+  "slug": "2026-12-09-cesariennes-union-europeenne-ecarts-pays-eurostat",
+  "status": "published",
+  "language": "fr",
+  "title": "Césariennes dans l’UE : lire les écarts entre pays sans confondre recours et nécessité médicale",
+  "description": "Eurostat publie le 9 décembre des taux de césariennes pour 2024. Unités, écarts entre pays et limites : ces chiffres ne mesurent pas les interventions injustifiées.",
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T19:58:00Z",
+  "updatedAt": "2026-12-09T19:58:00Z",
+  "topic": { "id": "sante-mortalite", "label": "Santé, mortalité et parcours de soin" },
+  "keywords": ["césariennes Union européenne 2024", "Eurostat naissances vivantes", "écarts recours césarienne pays", "césarienne nécessité médicale OMS"],
+  "relatedClaimIds": ["femmes-sequelles-durables-accouchement"],
+  "readingMinutes": 3,
+  "summary": "Le 9 décembre 2026, Eurostat met en avant les écarts de recours à la césarienne, un accouchement par intervention chirurgicale. Dans l’Union européenne, 1,07 million d’interventions sont recensées en 2024, soit 301,6 pour 1 000 naissances vivantes. Ces données décrivent une activité de soins ; elles ne permettent pas de compter les opérations médicalement injustifiées ni les complications.",
+  "keyPoints": [
+    "En 2024, Eurostat rapporte 628,9 césariennes pour 1 000 naissances vivantes à Chypre et 159,6 aux Pays-Bas, les deux extrêmes parmi les pays de l’UE.",
+    "La base compte des interventions et les rapporte aux naissances vivantes. Le taux ne désigne pas la proportion de toutes les femmes opérées ni celle des accouchements compliqués.",
+    "Un taux national ne suffit pas à juger une décision clinique. L’OMS ne fixe pas de taux unique à atteindre pour chaque pays ou hôpital."
+  ],
+  "sections": [
+    {
+      "heading": "Des interventions en 2024, une publication en décembre 2026",
+      "paragraphs": [
+        "L’actualité Eurostat du 9 décembre repose sur le jeu de données hlth_co_ces. Sa mise à jour est datée du 20 novembre 2026. La publication du jour ne doit donc pas être présentée comme une enquête menée en décembre ni comme une mesure de la situation en 2026.",
+        "Pour 2024, la base donne précisément 1 071 622 interventions dans l’UE. Le taux de 301,62 pour 1 000 naissances vivantes est arrondi à 301,6 dans l’actualité. La série retenue porte sur le total des patients, avec des sous-séries séparées pour les hospitalisations avec nuitée et les prises en charge à la journée."
+      ]
+    },
+    {
+      "heading": "Des écarts importants, avec le même indicateur",
+      "paragraphs": [
+        "Après Chypre, les taux les plus élevés de l’UE sont ceux de la Roumanie, 571,5 pour 1 000 naissances vivantes, et de la Grèce, 513,8. Après les Pays-Bas, les taux les plus faibles sont ceux de la Suède, 190,2, et de la Finlande, 201,1. Dans la même base et pour la même année, la France compte 142 889 interventions, soit 216,09 pour 1 000 naissances vivantes.",
+        "Le numérateur compte des actes et le dénominateur des naissances vivantes. Nous conservons cette unité, sans la convertir en part de l’ensemble des femmes ou en risque individuel. Aucune répartition femmes-hommes ne peut être tirée de ce tableau, qui n’en fournit pas."
+      ]
+    },
+    {
+      "heading": "La comparabilité a des limites",
+      "paragraphs": [
+        "Les métadonnées Eurostat précisent que ces statistiques reposent largement sur des sources administratives nationales. Les organisations des soins, la couverture des établissements et les classifications peuvent différer. Pour Malte, l’actualité signale expressément l’exclusion d’un petit hôpital privé de soins aigus ; la base marque cette différence de définition.",
+        "Une comparaison sur dix ans demande des précautions supplémentaires : Eurostat mentionne des ruptures de série en Irlande et aux Pays-Bas en 2014 et 2020, en Espagne en 2016, au Danemark en 2019 et 2020. Les niveaux de 2024 présentés ici ne constituent donc pas, à eux seuls, une série historique homogène."
+      ]
+    },
+    {
+      "heading": "Le recours ne mesure pas la qualité ou la justification des soins",
+      "paragraphs": [
+        "Dans sa FAQ datée du 9 juin 2021, l’OMS rappelle qu’une césarienne médicalement justifiée peut prévenir des décès et des complications chez la mère et l’enfant. Comme toute chirurgie, elle comporte aussi des risques. L’enjeu est de répondre aux besoins médicaux ; l’organisation ne recommande pas un taux national ou hospitalier unique.",
+        "Les établissements peuvent notamment accueillir des grossesses de complexité différente. Un classement des taux bruts ne suffit donc pas à classer la qualité des soins. Pour interpréter un écart, il faudrait des informations sur les situations obstétricales, les indications et les résultats de santé, absentes du tableau utilisé ici.",
+        "La fiche liée sur les problèmes de santé durables après l’accouchement apporte un contexte distinct. Les chiffres Eurostat ne mesurent ni ces séquelles ni leur fréquence selon le mode d’accouchement : ils ne permettent pas de recalculer l’estimation de la fiche ou d’attribuer ses troubles aux césariennes. Ses données et sa date de vérification sont conservées. Les références Eurostat décrivent une même collecte, et ne sont pas trois études indépendantes."
+      ]
+    }
+  ],
+  "faq": [
+    { "question": "301,6 pour 1 000 signifie-t-il que 30,16 % de toutes les femmes ont eu une césarienne ?", "answer": "Non. Le dénominateur est le nombre de naissances vivantes en 2024, pas la population féminine. Le numérateur compte des interventions." },
+    { "question": "Un taux plus élevé prouve-t-il que des opérations sont inutiles ?", "answer": "Non. Le tableau ne renseigne pas les indications médicales individuelles. L’OMS ne recommande pas de taux unique à appliquer à tous les pays ou hôpitaux." },
+    { "question": "Ces données permettent-elles d’actualiser les séquelles de l’accouchement ?", "answer": "Non. Elles comptent le recours à une intervention, sans mesurer la fréquence des problèmes de santé à long terme. La fiche liée reste un repère de contexte." }
+  ],
+  "sources": [
+    { "title": "Highest caesarean section rates in Cyprus and Romania", "publisher": "Eurostat", "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261209-3", "date": "9 décembre 2026 ; données 2024", "type": "actualité statistique institutionnelle" },
+    { "title": "Caesarean sections — hlth_co_ces, total des patients, année 2024", "publisher": "Eurostat", "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_co_ces?lang=EN&time=2024&icha_hc=TOT_PAT", "date": "mise à jour du 20 novembre 2026 ; consulté le 9 décembre", "type": "données primaires JSON ; nombres et taux pour 1 000 naissances vivantes" },
+    { "title": "Healthcare non-expenditure statistics — métadonnées", "publisher": "Eurostat", "url": "https://ec.europa.eu/eurostat/cache/metadata/en/hlth_res_esms.htm", "date": "consulté le 9 décembre 2026", "type": "méthodologie officielle ; sources administratives, couverture et comparabilité" },
+    { "title": "WHO Statement on Caesarean Section Rates — questions and answers", "publisher": "Organisation mondiale de la Santé", "url": "https://www.who.int/news-room/questions-and-answers/item/who-statement-on-caesarean-section-rates-frequently-asked-questions", "date": "9 juin 2021", "type": "contexte médical institutionnel ; pas une nouvelle recommandation de 2026" }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-09T19:58:00Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-09T19:58:00Z",
+    "reviewNote": "Actualité Eurostat publiée aujourd’hui à 10 h UTC, thème absent des 75 articles existants. Page officielle HTTP 200 et texte lu, jeu JSON primaire téléchargé et valeurs vérifiées pour TOT_PAT, NR et P_TLBRTH, métadonnées hlth_res HTTP 200 lues sur les sources, la couverture et la comparabilité, FAQ OMS consultée. Année 2024 distinguée de la mise à jour du 20 novembre et de l’actualité du 9 décembre. France 142889 et 216.09 ; UE 1071622 et 301.62 ; extrêmes 628.92 et 159.56 vérifiés, arrondis cohérents avec l’actualité. Pas de pourcentage de femmes déduit, de comparaison sexuée inventée, de surmédicalisation quantifiée, de hiérarchie de qualité des soins ni d’attribution causale des séquelles. Limites de définition à Malte et ruptures de séries explicites. Trois références Eurostat sur une même collecte, non présentées comme confirmations indépendantes ; OMS 2021 utilisée pour contexte. Fiche femmes-sequelles-durables-accouchement examinée et liée pour contexte seulement : indicateur distinct, aucune nouvelle fiche ni modification de données, métadonnées, traductions ou lastChecked. Classement vérifié, conservé : portée inchangée des 117 fiches, mortalité et violences prioritaires, hommes-esperance-vie première, mpox dernier parmi les hommes et accessible par recherche. Aucun changement préexistant."
+  }
+}

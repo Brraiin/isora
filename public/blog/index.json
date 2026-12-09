@@ -2,8 +2,61 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-08T19:35:38.091Z",
+  "generatedAt": "2026-12-09T19:59:05.105Z",
   "posts": [
+    {
+      "id": "2026-12-09-cesariennes-union-europeenne-ecarts-pays-eurostat",
+      "title": "Césariennes dans l’UE : lire les écarts entre pays sans confondre recours et nécessité médicale",
+      "url": "https://isora.info/blog/2026-12-09-cesariennes-union-europeenne-ecarts-pays-eurostat/",
+      "description": "Eurostat publie le 9 décembre des taux de césariennes pour 2024. Unités, écarts entre pays et limites : ces chiffres ne mesurent pas les interventions injustifiées.",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T19:58:00Z",
+      "updatedAt": "2026-12-09T19:58:00Z",
+      "topic": {
+        "id": "sante-mortalite",
+        "label": "Santé, mortalité et parcours de soin"
+      },
+      "keywords": [
+        "césariennes Union européenne 2024",
+        "Eurostat naissances vivantes",
+        "écarts recours césarienne pays",
+        "césarienne nécessité médicale OMS"
+      ],
+      "relatedClaimIds": [
+        "femmes-sequelles-durables-accouchement"
+      ],
+      "readingMinutes": 3,
+      "sources": [
+        {
+          "title": "Highest caesarean section rates in Cyprus and Romania",
+          "publisher": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261209-3",
+          "date": "9 décembre 2026 ; données 2024",
+          "type": "actualité statistique institutionnelle"
+        },
+        {
+          "title": "Caesarean sections — hlth_co_ces, total des patients, année 2024",
+          "publisher": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_co_ces?lang=EN&time=2024&icha_hc=TOT_PAT",
+          "date": "mise à jour du 20 novembre 2026 ; consulté le 9 décembre",
+          "type": "données primaires JSON ; nombres et taux pour 1 000 naissances vivantes"
+        },
+        {
+          "title": "Healthcare non-expenditure statistics — métadonnées",
+          "publisher": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/cache/metadata/en/hlth_res_esms.htm",
+          "date": "consulté le 9 décembre 2026",
+          "type": "méthodologie officielle ; sources administratives, couverture et comparabilité"
+        },
+        {
+          "title": "WHO Statement on Caesarean Section Rates — questions and answers",
+          "publisher": "Organisation mondiale de la Santé",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/who-statement-on-caesarean-section-rates-frequently-asked-questions",
+          "date": "9 juin 2021",
+          "type": "contexte médical institutionnel ; pas une nouvelle recommandation de 2026"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-metiers-femmes-hommes-segregation-professionnelle-insee",
       "title": "Métiers des femmes et des hommes : une répartition moins séparée qu’en 2010 selon l’Insee",

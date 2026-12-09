@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "femmes-sequelles-durables-accouchement",
+    "side": "femmes",
+    "claimTitle": "Problèmes de santé durables après l'accouchement",
+    "claimMetric": "≥ 40 M / an",
+    "blogTitle": "Césariennes dans l’UE : lire les écarts entre pays sans confondre recours et nécessité médicale",
+    "blogUrl": "/blog/2026-12-09-cesariennes-union-europeenne-ecarts-pays-eurostat/",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T19:58:00Z"
+  },
+  {
     "claimId": "femmes-ecart-salaire",
     "side": "femmes",
     "claimTitle": "Salaire inférieur pour une femme à profil comparable à un homme",
