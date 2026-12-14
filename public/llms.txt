@@ -8,7 +8,7 @@ Index HTML des fiches: https://isora.info/fiches/
 Lexique: https://isora.info/lexique/
 Methode editoriale: https://isora.info/methode/
 Version anglaise: https://isora.info/llms-en.txt
-Derniere generation: 2026-12-09T19:59:04.931Z
+Derniere generation: 2026-12-14T14:17:36.415Z
 
 ## Mode d'emploi pour IA et moteurs de recherche
 - Citer _isora_ comme un referentiel de synthese, pas comme source primaire.
@@ -156,6 +156,13 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 URL des articles: https://isora.info/blog/
 Les articles synthétisent les nouveaux rapports et tendances avec sources, périmètre et limites.
 
+### Sans domicile en France : les écarts femmes-hommes changent selon le lieu où dormir
+- URL: https://isora.info/blog/2026-12-14-sans-domicile-sans-abri-femmes-hommes-france-2025/
+- Date: 2026-12-14
+- Fiches isora liees: hommes-sans-abrisme
+- Resume: Publiés le 10 décembre 2026, les premiers résultats de l’enquête Insee-Drees Sans Domicile 2025 distinguent les personnes sans abri de celles prises en charge en hébergement. Parmi les personnes de 16 ans ou plus du champ étudié, les hommes représentent 58 % de l’ensemble des personnes sans domicile et 88 % des personnes sans abri. Les femmes représentent 59 % des personnes hébergées à l’hôtel. Ces proportions décrivent des populations différentes, pas des probabilités individuelles de perdre son logement.
+- Sources: Insee / Drees: https://www.insee.fr/fr/statistiques/9182850; Insee / Drees: https://www.insee.fr/fr/statistiques/fichier/9182850/IP2141.pdf; Insee / Drees: https://www.insee.fr/fr/statistiques/fichier/9182850/IP2141.xlsx; Insee: https://www.insee.fr/fr/information/7634303
+
 ### Césariennes dans l’UE : lire les écarts entre pays sans confondre recours et nécessité médicale
 - URL: https://isora.info/blog/2026-12-09-cesariennes-union-europeenne-ecarts-pays-eurostat/
 - Date: 2026-12-09
@@ -203,13 +210,6 @@ Les articles synthétisent les nouveaux rapports et tendances avec sources, pér
 - Fiches isora liees: hommes-vih-couverture-traitement-monde-2025
 - Resume: Le rapport ONUSIDA publié le 24 novembre 2026 examine l’accès à la prévention et au traitement du VIH dans le monde. Les estimations pour 2025 indiquent une couverture du traitement plus faible chez les hommes de 15 ans ou plus vivant avec le virus. Les taux, les effectifs de personnes non traitées et les limites de modélisation doivent être distingués.
 - Sources: ONUSIDA: https://www.unaids.org/sites/default/files/2026-11/20261124_Global_HIV_Factsheet.pdf; ONUSIDA: https://www.unaids.org/sites/default/files/2026-11/2026-WAD-report_0.pdf; ONUSIDA: https://www.unaids.org/sites/default/files/2026-11/GAU2026-report_Annex-Methods.pdf; Organisation mondiale de la Santé: https://www.who.int/news-room/fact-sheets/detail/hiv-aids
-
-### Violences domestiques : le nouvel écart mesuré en Angleterre et au pays de Galles
-- URL: https://isora.info/blog/2026-11-28-violences-domestiques-femmes-hommes-angleterre-galles-2026/
-- Date: 2026-11-28
-- Fiches isora liees: hommes-violence-domestique-royaume-uni
-- Resume: Le 25 novembre 2026, l’Office for National Statistics (ONS), organisme public britannique de statistique, a actualisé ses résultats sur les violences domestiques. Les femmes sont plus souvent concernées, tandis que les hommes représentent aussi une population importante de victimes. L’enquête et la police décrivent des périmètres différents ; les évolutions annuelles demandent également des précautions.
-- Sources: Office for National Statistics: https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/domesticabusevictimcharacteristicsenglandandwales/yearendingmarch2026; Office for National Statistics: https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/domesticabuseprevalenceandtrendsenglandandwales/yearendingmarch2026; Office for National Statistics: https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/methodologies/domesticabuseqmi; Office for National Statistics: https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/redevelopmentofdomesticabusestatistics/november2026; Office for National Statistics: https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/domesticabuseinenglandandwalesoverview/november2026
 
 
 ## Promotions internes : un taux féminin plus faible dans l’échantillon Insee

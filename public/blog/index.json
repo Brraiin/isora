@@ -2,8 +2,61 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-09T19:59:05.105Z",
+  "generatedAt": "2026-12-14T14:17:36.590Z",
   "posts": [
+    {
+      "id": "2026-12-14-sans-domicile-sans-abri-femmes-hommes-france-2025",
+      "title": "Sans domicile en France : les écarts femmes-hommes changent selon le lieu où dormir",
+      "url": "https://isora.info/blog/2026-12-14-sans-domicile-sans-abri-femmes-hommes-france-2025/",
+      "description": "L’enquête Insee-Drees publiée le 10 décembre distingue 58 % d’hommes parmi les sans-domicile de 16 ans ou plus et 88 % parmi les sans-abri du champ étudié.",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T14:17:16Z",
+      "updatedAt": "2026-12-14T14:17:16Z",
+      "topic": {
+        "id": "droits-autonomie",
+        "label": "Droits, autonomie et accès aux services"
+      },
+      "keywords": [
+        "sans domicile femmes hommes France 2025",
+        "Insee Drees sans abri 88 pour cent hommes",
+        "hébergement hôtel femmes",
+        "enquête sans domicile périmètre"
+      ],
+      "relatedClaimIds": [
+        "hommes-sans-abrisme"
+      ],
+      "readingMinutes": 4,
+      "sources": [
+        {
+          "title": "En centre d’hébergement, à l’hôtel ou sans abri : 343 000 personnes sans domicile au printemps 2025 — Insee Première n° 2141",
+          "publisher": "Insee / Drees",
+          "url": "https://www.insee.fr/fr/statistiques/9182850",
+          "date": "10 décembre 2026 ; enquête 2025",
+          "type": "résultats statistiques primaires et définitions"
+        },
+        {
+          "title": "Insee Première n° 2141 — figure 1 page 2 et limites de comparaison page 4",
+          "publisher": "Insee / Drees",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9182850/IP2141.pdf",
+          "date": "décembre 2026",
+          "type": "publication primaire, quatre pages"
+        },
+        {
+          "title": "Données de l’Insee Première n° 2141 — Figure 1, B7:F7 et B16:F17",
+          "publisher": "Insee / Drees",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9182850/IP2141.xlsx",
+          "date": "10 décembre 2026",
+          "type": "tableaux officiels ; effectifs, âges et parts par sexe"
+        },
+        {
+          "title": "Enquête Sans Domicile — présentation du dispositif et de son extension",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/information/7634303",
+          "date": "mise à jour du 16 février 2026",
+          "type": "contexte méthodologique antérieur ; calendrier et taille prévisionnels distincts des résultats finaux"
+        }
+      ]
+    },
     {
       "id": "2026-12-09-cesariennes-union-europeenne-ecarts-pays-eurostat",
       "title": "Césariennes dans l’UE : lire les écarts entre pays sans confondre recours et nécessité médicale",

@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "hommes-sans-abrisme",
+    "side": "hommes",
+    "claimTitle": "Hommes majoritaires dans 31 des 33 pays renseignés par l'OCDE",
+    "claimMetric": "31 pays sur 33",
+    "blogTitle": "Sans domicile en France : les écarts femmes-hommes changent selon le lieu où dormir",
+    "blogUrl": "/blog/2026-12-14-sans-domicile-sans-abri-femmes-hommes-france-2025/",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T14:17:16Z"
+  },
+  {
     "claimId": "femmes-sequelles-durables-accouchement",
     "side": "femmes",
     "claimTitle": "Problèmes de santé durables après l'accouchement",
@@ -490,16 +500,6 @@ export const homeBlogUpdates = [
     "blogUrl": "/blog/2026-09-11-transports-violences-enregistrees-femmes-hommes-france-2025/",
     "date": "2026-09-11",
     "updatedAt": "2026-09-11T18:45:55.316Z"
-  },
-  {
-    "claimId": "hommes-sans-abrisme",
-    "side": "hommes",
-    "claimTitle": "Hommes majoritaires dans 31 des 33 pays renseignés par l'OCDE",
-    "claimMetric": "31 pays sur 33",
-    "blogTitle": "Sans-abrisme en Angleterre : les hommes dominent les comptes de rue, mais l'asymétrie dépend du périmètre mesuré",
-    "blogUrl": "/blog/2026-07-19-sans-abrisme-angleterre-rue-hommes-majoritaires-perimetre/",
-    "date": "2026-07-19",
-    "updatedAt": "2026-09-10T18:41:12.021Z"
   },
   {
     "claimId": "hommes-suicide-monde",
