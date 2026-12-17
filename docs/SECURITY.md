@@ -1,5 +1,15 @@
 # Sécurité Isora
 
+## Correctif du serveur de développement Vite — 17 décembre 2026
+
+L’installation verrouillée a signalé l’avis critique
+[GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7)
+avec Vite 8.1.6. Il concerne le serveur de développement lorsqu’il est
+exposé au réseau ; la production Isora sert les fichiers issus du build.
+Vite est passé à 8.1.7, la version corrective de la branche 8.1, et le
+verrouillage résout Rolldown 1.1.8. L’installation verrouillée et `npm audit`
+passent sans alerte. Aucune exception d’audit n’a été ajoutée.
+
 ## Reprise de publication — 18 novembre 2026
 
 GitHub a retiré le 18 novembre l’avis

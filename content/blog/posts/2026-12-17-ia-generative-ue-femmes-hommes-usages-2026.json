@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-17-ia-generative-ue-femmes-hommes-usages-2026",
+  "slug": "2026-12-17-ia-generative-ue-femmes-hommes-usages-2026",
+  "status": "published",
+  "language": "fr",
+  "title": "IA générative dans l’UE : les écarts femmes-hommes varient selon l’usage",
+  "description": "Les données Eurostat du 17 décembre 2026 distinguent usage privé, travail et formation, ainsi que les taux dans la population et parmi les utilisateurs.",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T16:55:59Z",
+  "updatedAt": "2026-12-17T16:55:59Z",
+  "topic": {
+    "id": "droits-autonomie",
+    "label": "Droits, autonomie et accès aux services"
+  },
+  "keywords": [
+    "IA générative femmes hommes Union européenne 2026",
+    "Eurostat usage professionnel formation",
+    "IA générative 16 à 74 ans",
+    "isoc_ai_iaiu"
+  ],
+  "relatedClaimIds": [],
+  "readingMinutes": 4,
+  "summary": "Dans l’Union européenne en 2026, 46,74 % des femmes et 48,97 % des hommes de 16 à 74 ans déclarent avoir utilisé l’intelligence artificielle générative dans les trois mois précédant l’enquête. Ces outils produisent du texte, des images ou d’autres contenus à partir d’une demande. Les tableaux Eurostat publiés le 17 décembre montrent des taux masculins plus élevés pour les usages privés et professionnels, et un taux féminin plus élevé pour la formation dans un cadre formel. Le dénominateur compte autant que le motif d’usage pour lire ces écarts.",
+  "keyPoints": [
+    "Dans l’UE, les taux d’usage tous motifs passent de 30,45 % à 46,74 % chez les femmes et de 34,91 % à 48,97 % chez les hommes entre les enquêtes 2025 et 2026.",
+    "En 2026, 21,22 % des femmes et 24,06 % des hommes de 16 à 74 ans déclarent un usage professionnel. Parmi les seuls utilisateurs de l’IA, ces taux sont respectivement de 45,39 % et 49,13 %.",
+    "Pour la formation dans un cadre formel, les taux dans la population de 16 à 74 ans sont de 12,03 % chez les femmes et 11,16 % chez les hommes. Chez les 16 à 24 ans, ils sont de 48,32 % et 41,43 %."
+  ],
+  "sections": [
+    {
+      "heading": "Les taux d’usage progressent chez les deux sexes",
+      "paragraphs": [
+        "Eurostat annonce 47,9 % d’usage dans l’UE en 2026, contre 32,7 % en 2025, tous motifs confondus. L’enquête couvre les personnes de 16 à 74 ans vivant dans des ménages privés. La question porte sur les trois mois précédant la réponse ; les résultats publiés en décembre ne décrivent pas les usages au jour de leur diffusion.",
+        "La base indique une progression de 16,29 points chez les femmes et de 14,06 points chez les hommes entre les deux éditions. L’écart brut entre les taux publiés passe ainsi de 4,46 à 2,23 points. Ces écarts s’appuient sur les estimations de deux enquêtes ; ils ne retracent pas l’évolution des pratiques des mêmes personnes."
+      ]
+    },
+    {
+      "heading": "Travail, usage privé, formation : des répartitions différentes",
+      "paragraphs": [
+        "En 2026, rapportées à la population de 16 à 74 ans de chaque sexe, les proportions sont de 39,24 % chez les femmes et de 42,74 % chez les hommes pour l’usage privé, de 21,22 % et 24,06 % pour l’usage professionnel, et de 12,03 % et 11,16 % pour la formation dans un cadre formel, par exemple dans un établissement d’enseignement.",
+        "Le taux de formation est plus élevé dans la tranche de 16 à 24 ans : 48,32 % chez les femmes et 41,43 % chez les hommes. Le dénominateur reste l’ensemble des personnes de chaque sexe et de cet âge dans le champ, y compris celles qui ne sont pas en formation. Une même personne peut déclarer plusieurs motifs : les trois taux ne s’additionnent pas pour retrouver le taux d’usage total."
+      ]
+    },
+    {
+      "heading": "Deux dénominateurs, deux questions",
+      "paragraphs": [
+        "Les 21,22 % et 24,06 % d’usage professionnel répondent à la question : sur 100 femmes ou 100 hommes de 16 à 74 ans, combien déclarent avoir utilisé l’outil pour le travail ? Eurostat publie aussi des taux calculés parmi les personnes qui ont utilisé ces outils durant ces trois mois : dans ce groupe, 45,39 % des femmes et 49,13 % des hommes indiquent un usage professionnel.",
+        "Le second calcul renseigne les motifs des utilisateurs, sans mesurer la part des salariés qui utilisent l’IA au travail ni la répartition des utilisateurs professionnels entre femmes et hommes. Les deux séries figurent dans la base Eurostat ; aucun résultat par sexe n’a été reconstitué à partir d’un total."
+      ]
+    },
+    {
+      "heading": "Ce que l’on peut comparer",
+      "paragraphs": [
+        "Les taux sont des déclarations d’usage. Ils ne mesurent ni la fréquence des pratiques, ni la qualité du travail produit, ni les possibilités d’accès à outil comparable. Les différences de diplôme, de situation d’emploi ou d’inscription en formation ne sont pas neutralisées dans ces comparaisons. Les cellules utilisées ne donnent pas d’intervalle d’incertitude : les écarts sont décrits à partir des valeurs publiées, sans test de significativité.",
+        "L’article consacré à l’Insee le 2 décembre portait sur la France hors Mayotte et les 15 ans ou plus. Le présent article porte sur l’agrégat européen des 16 à 74 ans et distingue les motifs d’usage. La comparaison directe avec les chiffres français de cet autre champ mêlerait pays et âges. Les catégories femmes et hommes sont celles de la source, qui ne mesure pas les chromosomes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi trouve-t-on deux taux d’usage professionnel pour chaque sexe ?",
+      "answer": "L’un est calculé dans la population de 16 à 74 ans du sexe considéré, l’autre uniquement parmi les personnes de ce sexe qui ont utilisé l’IA générative. Ils répondent à deux questions différentes."
+    },
+    {
+      "question": "Peut-on additionner les taux pour le travail, le privé et la formation ?",
+      "answer": "Non. Une personne peut avoir utilisé l’IA générative pour plusieurs motifs pendant les trois mois couverts."
+    },
+    {
+      "question": "Ces différences mesurent-elles un écart de compétences ou d’accès ?",
+      "answer": "Non. L’enquête mesure des usages déclarés ; ces tableaux ne testent pas la maîtrise des outils et ne déterminent pas les raisons de chaque différence."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nearly half of the people in the EU use generative AI",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3",
+      "date": "17 décembre 2026",
+      "type": "nouvelle publication statistique ; résultats tous motifs et champ"
+    },
+    {
+      "title": "Use of artificial intelligence by individuals — édition actualisée",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_by_individuals",
+      "date": "données extraites en décembre 2026",
+      "type": "analyse officielle ; figures 2 à 4, motifs parmi les utilisateurs et calendrier de collecte"
+    },
+    {
+      "title": "Use of generative artificial intelligence tools — isoc_ai_iaiu",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en",
+      "date": "mise à jour le 17 décembre 2026",
+      "type": "données primaires ; UE-27, 2025–2026, unités PC_IND et PC_IND_IUAI, groupes F/M 16–74 et 16–24"
+    },
+    {
+      "title": "ICT usage in households and by individuals — métadonnées",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm",
+      "date": "consultées le 17 décembre 2026",
+      "type": "méthodologie officielle ; ménages privés, champ et collecte"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-17T16:55:59Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-17T16:55:59Z",
+    "reviewNote": "Actualité Eurostat du 17 décembre vérifiée dans le communiqué et la page Statistics Explained réellement actualisée (décembre 2026, malgré ancien cache de recherche). API officielle isoc_ai_iaiu HTTP 200, mise à jour 11 h CET. Cellules PC_IND par motif, âge, sexe, UE-27 et année contrôlées directement : 2026 F/M 46,74/48,97 tous usages, 39,24/42,74 privé, 21,22/24,06 travail, 12,03/11,16 formation ; 16–24 ans formation 48,32/41,43. Série PC_IND_IUAI travail 45,39/49,13 vérifiée séparément, sans déduire une ventilation d’un total. Valeurs 2025 30,45/34,91 ; écarts et différences calculés sur les valeurs publiées. Aucune causalité, significativité, compétence ou inégalité d’accès inférée. Sujet distinct de l’article Insee du 2 décembre (population France hors Mayotte 15+, mêmes motifs non détaillés) et de l’exposition professionnelle étudiée en juillet. Quatre références Eurostat sur une même enquête, pas des confirmations indépendantes. Pas de fiche existante du même indicateur et pas de désavantage établi par ces usages ; relatedClaimIds vide. Classement vérifié, conservé : mêmes 117 fiches, portée inchangée, mortalité et violences prioritaires, hommes-esperance-vie en tête, mpox dernier homme accessible en recherche. Aucun changement préexistant."
+  }
+}

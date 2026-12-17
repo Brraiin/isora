@@ -13,6 +13,13 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### IA générative dans l’UE : les écarts femmes-hommes varient selon l’usage
+- URL: https://isora.info/blog/2026-12-17-ia-generative-ue-femmes-hommes-usages-2026/
+- Date: 2026-12-17
+- Sujet: Droits, autonomie et accès aux services
+- Resume: Dans l’Union européenne en 2026, 46,74 % des femmes et 48,97 % des hommes de 16 à 74 ans déclarent avoir utilisé l’intelligence artificielle générative dans les trois mois précédant l’enquête. Ces outils produisent du texte, des images ou d’autres contenus à partir d’une demande. Les tableaux Eurostat publiés le 17 décembre montrent des taux masculins plus élevés pour les usages privés et professionnels, et un taux féminin plus élevé pour la formation dans un cadre formel. Le dénominateur compte autant que le motif d’usage pour lire ces écarts.
+- Sources: Eurostat (17 décembre 2026): https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3; Eurostat (données extraites en décembre 2026): https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_by_individuals; Eurostat (mise à jour le 17 décembre 2026): https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en; Eurostat (consultées le 17 décembre 2026): https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm
+
 ### Sans domicile en France : les écarts femmes-hommes changent selon le lieu où dormir
 - URL: https://isora.info/blog/2026-12-14-sans-domicile-sans-abri-femmes-hommes-france-2025/
 - Date: 2026-12-14
