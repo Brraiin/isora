@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-18-demandes-asile-ue-femmes-hommes-age",
+  "slug": "2026-12-18-demandes-asile-ue-femmes-hommes-age",
+  "status": "published",
+  "language": "fr",
+  "title": "Demandes d’asile dans l’UE : la part des femmes et des hommes varie avec l’âge",
+  "description": "Les données Eurostat de septembre 2026 et une note du Parlement européen sur 2025 distinguent le sexe, l’âge et le type de demande d’asile.",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-18T19:30:49Z",
+  "updatedAt": "2026-12-18T19:30:49Z",
+  "topic": {
+    "id": "droits-autonomie",
+    "label": "Droits, autonomie et accès aux services"
+  },
+  "keywords": [
+    "demandes d’asile femmes hommes Union européenne",
+    "Eurostat septembre 2026",
+    "primo-demandeurs âge sexe",
+    "mineurs non accompagnés"
+  ],
+  "relatedClaimIds": [],
+  "readingMinutes": 4,
+  "summary": "En septembre 2026, dans l’Union européenne, les hommes de 18 à 34 ans représentent 44,2 % des personnes enregistrées comme primo-demandeuses d’asile. Parmi ces primo-demandeurs, les garçons représentent 71,5 % des 14 à 17 ans, tandis que les filles représentent 51,2 % des moins de 14 ans. Eurostat a publié ces données le 16 décembre. Elles décrivent les personnes comptées à l’étape de la demande et ne renseignent pas sur leurs chances d’obtenir une protection.",
+  "keyPoints": [
+    "Eurostat compte 37 035 primo-demandeurs d’asile dans l’UE en septembre 2026. La part de 44,2 % rapporte les hommes de 18 à 34 ans à l’ensemble de ces primo-demandeurs, tous âges et sexes confondus.",
+    "Les 71,5 % de garçons parmi les 14 à 17 ans et les 51,2 % de filles parmi les moins de 14 ans sont calculés séparément dans chaque tranche d’âge, qu’il s’agisse de mineurs accompagnés ou non.",
+    "Pour 2025, le service de recherche du Parlement européen rapporte 64 % de personnes de sexe masculin et 36 % de sexe féminin parmi les demandeurs d’asile de l’UE. Cette ventilation annuelle inclut aussi les demandes ultérieures. Depuis juillet 2026, Eurostat compte les demandes enregistrées là où il comptait auparavant les demandes déposées."
+  ],
+  "sections": [
+    {
+      "heading": "En septembre 2026, la répartition change selon la tranche d’âge",
+      "paragraphs": [
+        "Le tableau mensuel d’Eurostat dénombre les personnes ressortissantes de pays hors de l’UE, y compris les apatrides, qui demandent pour la première fois une protection internationale dans le pays déclarant. Une personne peut être comptée si elle figure dans la demande d’un membre de sa famille. L’agrégat de l’UE additionne les chiffres des États membres : une même personne peut y être comptée plusieurs fois si elle fait une demande dans plusieurs pays.",
+        "Les hommes de 18 à 34 ans constituent 44,2 % de l’ensemble des primo-demandeurs du mois. Pour les deux pourcentages concernant les mineurs, Eurostat change de dénominateur : il rapporte les garçons à l’ensemble des 14 à 17 ans, puis les filles à l’ensemble des moins de 14 ans. Ces parts ne décrivent pas la répartition par sexe parmi les seuls mineurs non accompagnés."
+      ]
+    },
+    {
+      "heading": "En 2025, le profil d’âge différait aussi entre les deux sexes",
+      "paragraphs": [
+        "Dans sa note mise à jour le 17 décembre 2026, le service de recherche du Parlement européen utilise la série annuelle d’Eurostat. Pour 2025, il rapporte environ 514 000 demandeurs de sexe masculin et 286 000 de sexe féminin dans l’UE, soit environ 64 % et 36 %. Le champ comprend les premières demandes et les demandes ultérieures, adultes et enfants. Le sexe n’est pas renseigné dans certains enregistrements.",
+        "Parmi les demandeurs de sexe masculin, plus de 54 % ont entre 18 et 34 ans, contre 37 % parmi ceux de sexe féminin. À l’inverse, les moins de 18 ans représentent 21 % des demandeurs de sexe masculin et 33 % des demandeurs de sexe féminin. Ces pourcentages décrivent les âges à l’intérieur de chaque sexe : par exemple, les 37 % ne désignent pas la part des femmes parmi les 18 à 34 ans."
+      ]
+    },
+    {
+      "heading": "Une rupture de méthode à prendre en compte",
+      "paragraphs": [
+        "L’édition annuelle d’Eurostat sur les migrations et l’asile, publiée le 18 décembre, fournit des repères sur 2025 et renvoie à la série mensuelle. Les résultats annuels de 2025 et ceux de septembre 2026 éclairent des populations différentes. Ils ne permettent pas de mesurer une évolution à champ constant de la part de chaque sexe.",
+        "Depuis juillet 2026, à la suite de modifications de la procédure d’asile, Eurostat compte les demandes enregistrées ; auparavant, les statistiques portaient sur les demandes déposées. L’institut signale notamment une rupture de série pour l’Italie et la Slovénie et des données provisoires pour plusieurs pays. Les nombres sont arrondis au multiple de cinq le plus proche."
+      ]
+    },
+    {
+      "heading": "Ce que les demandes ne disent pas",
+      "paragraphs": [
+        "Ces statistiques administratives décrivent qui figure dans les demandes comptabilisées. Elles ne couvrent pas les personnes qui auraient besoin d’une protection mais n’ont pas déposé ou enregistré de demande. Elles ne mesurent ni les raisons de la différence de composition, ni les conditions d’accueil, ni les décisions prises à l’issue de la procédure. La protection temporaire, évoquée dans un article précédent sur les personnes ayant fui l’Ukraine, relève d’une autre série statistique. Les catégories de sexe sont celles des enregistrements administratifs.",
+        "Une comparaison des chances d’obtenir une protection devrait suivre des demandes comparables, tenir compte notamment des pays de traitement, des nationalités, des âges et des motifs, et relier chaque demande à sa décision. Les pourcentages ci-dessus ne permettent pas ce calcul."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Les hommes de 18 à 34 ans représentent-ils 44,2 % des demandeurs âgés de 18 à 34 ans ?",
+      "answer": "Non. En septembre 2026, ils représentent 44,2 % de l’ensemble des primo-demandeurs d’asile de l’UE, tous âges et sexes confondus."
+    },
+    {
+      "question": "Les 71,5 % de garçons concernent-ils les mineurs non accompagnés ?",
+      "answer": "Non. La proportion concerne tous les primo-demandeurs de 14 à 17 ans en septembre 2026. Eurostat publie séparément les données sur les mineurs considérés comme non accompagnés."
+    },
+    {
+      "question": "Ces parts indiquent-elles qui obtient plus souvent l’asile ?",
+      "answer": "Non. Elles portent sur les demandeurs. Il faut des données sur les décisions et des populations comparables pour étudier les suites des demandes."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Asylum applications in September 2026",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261216-3",
+      "date": "16 décembre 2026",
+      "type": "publication statistique ; effectif, champ et notes de méthode"
+    },
+    {
+      "title": "Asylum applications – monthly statistics",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Asylum_applications_-_monthly_statistics",
+      "date": "16 décembre 2026",
+      "type": "analyse des données primaires ; figure 2, ventilations par âge et sexe"
+    },
+    {
+      "title": "Asylum in the EU: Facts and figures",
+      "publisher": "Service de recherche du Parlement européen (EPRS)",
+      "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)799355",
+      "date": "17 décembre 2026",
+      "type": "analyse institutionnelle des données annuelles Eurostat ; figures 5 et 7"
+    },
+    {
+      "title": "Migration and asylum in Europe – 2026 edition",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/interactive-publications/migration-2026",
+      "date": "18 décembre 2026",
+      "type": "nouvelle édition ; contexte annuel, protection internationale et protection temporaire"
+    },
+    {
+      "title": "Applications (migr_asyapp) — métadonnées",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/en/migr_asyapp_esms.htm",
+      "date": "consultées le 18 décembre 2026",
+      "type": "méthodologie ; définitions, doubles comptes possibles et ruptures de série"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-18T19:30:49Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-18T19:30:49Z",
+    "reviewNote": "Eurostat 16 décembre : 37 035, ventilation publiée figure 2 (44,2 % des primo-demandeurs tous âges ; 71,5 % des 14–17 ans ; 51,2 % des moins de 14 ans), sans reconstitution ni complément supposé. EPRS 17 décembre : données Eurostat 2025, demandes initiales et ultérieures, chiffres arrondis et dénominateurs par sexe contrôlés. Les publications analysent les données administratives Eurostat ; elles ne constituent pas des observations indépendantes. Pas de comparaison temporelle directe ni d’inférence d’un accès inégal au statut. Distinct des articles sur la protection temporaire ukrainienne et l’emploi des personnes immigrées. Aucune fiche du même indicateur ni désavantage établi par ces données de composition ; aucun changement de portée. Classement vérifié, conservé : mêmes 117 fiches, hommes-esperance-vie en tête et mpox dernier parmi les hommes. Aucun changement préexistant."
+  }
+}
