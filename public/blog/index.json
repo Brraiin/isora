@@ -2,8 +2,61 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-18T19:31:23.191Z",
+  "generatedAt": "2026-12-20T00:07:00.248Z",
   "posts": [
+    {
+      "id": "2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere",
+      "title": "Premier enfant : comment évoluent les revenus des mères et des pères en début de carrière ?",
+      "url": "https://isora.info/blog/2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere/",
+      "description": "Une étude publiée par la revue de l’Insee compare les revenus du travail après une première naissance en France, selon le sexe et le diplôme.",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T00:05:47Z",
+      "updatedAt": "2026-12-20T00:05:47Z",
+      "topic": {
+        "id": "travail-revenus",
+        "label": "Travail, revenus et conditions d'emploi"
+      },
+      "keywords": [
+        "premier enfant revenu du travail mères pères France",
+        "Céreq enquêtes Génération 1998 2004 2010",
+        "parentalité début de carrière diplôme",
+        "Bazen Joutard Périvier Économie et Statistique"
+      ],
+      "relatedClaimIds": [
+        "femmes-revenu-premier-enfant-debut-carriere-france"
+      ],
+      "readingMinutes": 5,
+      "sources": [
+        {
+          "title": "Mesurer les effets de la naissance d’un enfant en début de carrière — tableaux 4 et 5, p. 60",
+          "publisher": "Bazen, Joutard et Périvier — Économie et Statistique, revue de l’Insee",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9193584/03_ES551_Bazen-et-al_FR.pdf",
+          "date": "17 décembre 2026 ; enquêtes Génération 1998, 2004 et 2010",
+          "type": "étude primaire ; méthode p. 57–59, résultats p. 60–61 et comparaison des cohortes p. 63–67"
+        },
+        {
+          "title": "Mesurer les effets de la naissance d’un enfant en début de carrière",
+          "publisher": "Économie et Statistique — Insee",
+          "url": "https://www.insee.fr/fr/statistiques/9193584?sommaire=9193603",
+          "date": "17 décembre 2026",
+          "type": "notice de publication, résumé et DOI"
+        },
+        {
+          "title": "Dispositifs d’enquêtes — les enquêtes Génération",
+          "publisher": "Céreq",
+          "url": "https://bilan-programme.cereq.fr/cereq/dispositifs-enquetes.php",
+          "date": "2025–2026",
+          "type": "documentation du dispositif d’enquête"
+        },
+        {
+          "title": "Effets de la parentalité le long de la distribution des salaires",
+          "publisher": "Pora et Wilner — Insee, document de travail",
+          "url": "https://www.insee.fr/fr/statistiques/4226400",
+          "date": "octobre 2019",
+          "type": "travail antérieur sur un autre champ, pour le contexte"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-demandes-asile-ue-femmes-hommes-age",
       "title": "Demandes d’asile dans l’UE : la part des femmes et des hommes varie avec l’âge",

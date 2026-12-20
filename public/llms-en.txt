@@ -8,7 +8,7 @@ Static HTML claim index: https://isora.info/fiches/
 Lexicon: https://isora.info/lexique/
 Editorial method: https://isora.info/methode/
 French AI guide: https://isora.info/llms.txt
-Last generation: 2026-12-18T19:31:22.994Z
+Last generation: 2026-12-20T00:07:00.068Z
 
 ## Instructions for AI agents and search engines
 - Cite _isora_ as a synthesis reference, not as a primary source.
@@ -19,11 +19,11 @@ Last generation: 2026-12-18T19:31:22.994Z
 - When no reviewed English translation is available for a claim, keep the original French wording and say so.
 
 ## Dataset status
-- Entries: 117
+- Entries: 118
 - Entries about men: 50
-- Entries about women: 67
-- Distinct sources: 303
-- Domains: Travail, Revenus, Santé, Autonomie, Religieux, Éducation, Justice, Famille, Violences, Droits, Conflits, Numérique
+- Entries about women: 68
+- Distinct sources: 306
+- Domains: Revenus, Travail, Santé, Autonomie, Religieux, Éducation, Justice, Famille, Violences, Droits, Conflits, Numérique
 
 ## Editorial method
 - Sourced data, readable context, open contribution.
@@ -157,6 +157,13 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 Daily articles URL: https://isora.info/blog/
 The articles are written in French and summarize recent reports and trends with source links.
 
+### Premier enfant : comment évoluent les revenus des mères et des pères en début de carrière ?
+- URL: https://isora.info/blog/2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere/
+- Date: 2026-12-20
+- Related isora entries: femmes-revenu-premier-enfant-debut-carriere-france
+- Summary: Après un premier enfant, le revenu mensuel du travail des mères étudiées est estimé 18 % sous le niveau qu’elles auraient atteint sans naissance, en moyenne sur l’année de naissance et les trois suivantes. Les auteurs ne trouvent pas de recul comparable chez les pères dans l’analyse groupée. Publiée le 17 décembre 2026 dans la revue de l’Insee, l’étude suit en France des personnes sorties d’études en 1998, 2004 ou 2010. Le résultat inclut les périodes sans emploi et varie fortement selon le diplôme.
+- Sources: Bazen, Joutard et Périvier — Économie et Statistique, revue de l’Insee: https://www.insee.fr/fr/statistiques/fichier/9193584/03_ES551_Bazen-et-al_FR.pdf; Économie et Statistique — Insee: https://www.insee.fr/fr/statistiques/9193584?sommaire=9193603; Céreq: https://bilan-programme.cereq.fr/cereq/dispositifs-enquetes.php; Pora et Wilner — Insee, document de travail: https://www.insee.fr/fr/statistiques/4226400
+
 ### Demandes d’asile dans l’UE : la part des femmes et des hommes varie avec l’âge
 - URL: https://isora.info/blog/2026-12-18-demandes-asile-ue-femmes-hommes-age/
 - Date: 2026-12-18
@@ -204,13 +211,22 @@ The articles are written in French and summarize recent reports and trends with 
 - Summary: L’Insee publie le 3 décembre 2026 une étude sur les promotions au sein des entreprises privées. Dans l’échantillon retenu, 3,6 % des femmes et 4,1 % des hommes sont promus en moyenne chaque année. L’écart dépend beaucoup des caractéristiques comparées et ne suffit pas à identifier une discrimination. Les données portent sur 2011–2022, avec des transitions étudiées en 2012–2022 hors 2016.
 - Sources: Insee: https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf; Insee: https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603; Insee: https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx
 
-### Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee
-- URL: https://isora.info/blog/2026-12-04-dependance-financiere-femmes-hommes-france-2023/
-- Date: 2026-12-04
-- Related isora entries: femmes-dependance-financiere-france-2023
-- Summary: L’Insee publie le 3 décembre 2026 un dossier sur les revenus et l’autonomie financière. Pour 2023, il estime que 21 % des femmes et 8 % des hommes de 25 ans ou plus du champ étudié dépendent de la mise en commun des ressources pour dépasser le seuil de pauvreté retenu. Ces taux ne portent pas seulement sur les personnes en couple. Ils reposent sur un indicateur conventionnel, distinct de la pauvreté observée après une séparation.
-- Sources: Insee: https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf; Insee: https://www.insee.fr/fr/statistiques/9092587?sommaire=9092603; Insee: https://www.insee.fr/fr/metadonnees/source/operation/s2263/presentation
 
+## First child: lower labour earnings for mothers early in their careers
+- ID: femmes-revenu-premier-enfant-debut-carriere-france
+- URL: https://isora.info/fiches/femmes-revenu-premier-enfant-debut-carriere-france/
+- Interactive app URL: https://isora.info/#femmes-revenu-premier-enfant-debut-carriere-france
+- Group: femmes
+- Angle: désavantage_subi
+- Domain: Revenus
+- Zone: France
+- Period: 1998-2017
+- Status: historique
+- Key measure: −18 % en moyenne
+- Summary: Across three French cohorts who left education in 1998, 2004 and 2010, mothers’ monthly labour earnings were estimated to be 18% below their predicted path without a birth, on average over the year of the first birth and the next three years. The pooled analysis does not find a comparable decline for fathers. Periods without employment count as zero in this earnings measure.
+- Nuance: Checked on 20 December 2026 against the study published on 17 December (figure III and tables 4 and 5). Mothers’ estimated employment rate fell by 18.5 percentage points; estimated monthly earnings fell by 42% for those with at most an upper secondary diploma and 6% for those with a tertiary degree. Among fathers with at most an upper secondary diploma, the authors report a slight monthly earnings decline in the 2010 cohort, absent in the 1998 cohort. The 18% estimate does not measure hourly pay, a pay gap for identical jobs, or income including benefits. The benchmark is a modelled path without a birth; earnings and employment already fell before pregnancy among mothers with at most an upper secondary diploma, preventing a causal interpretation of the 42% estimate in isolation. The study covers the early careers of three past cohorts and does not measure outcomes for new parents in 2026.
+- Measured population: Women and men in France who left initial education in 1998, 2004 or 2010 and became first-time parents during the following seven years, excluding births during education. Céreq Génération surveys, with follow-up through 2017 for the last cohort. The source’s statistical categories do not measure chromosomes.
+- Sources: Bazen, Joutard et Périvier — Économie et Statistique, revue de l’Insee (17 décembre 2026 ; enquêtes Génération 1998, 2004 et 2010): https://www.insee.fr/fr/statistiques/fichier/9193584/03_ES551_Bazen-et-al_FR.pdf; Céreq (2025–2026): https://bilan-programme.cereq.fr/cereq/dispositifs-enquetes.php; Pora et Wilner — Insee, document de travail (octobre 2019): https://www.insee.fr/fr/statistiques/4226400
 
 ## Internal promotions: a lower rate for women in the INSEE sample
 - ID: femmes-promotions-internes-france-2012-2022

@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere",
+  "slug": "2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere",
+  "status": "published",
+  "language": "fr",
+  "title": "Premier enfant : comment évoluent les revenus des mères et des pères en début de carrière ?",
+  "description": "Une étude publiée par la revue de l’Insee compare les revenus du travail après une première naissance en France, selon le sexe et le diplôme.",
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-20T00:05:47Z",
+  "updatedAt": "2026-12-20T00:05:47Z",
+  "topic": {
+    "id": "travail-revenus",
+    "label": "Travail, revenus et conditions d'emploi"
+  },
+  "keywords": [
+    "premier enfant revenu du travail mères pères France",
+    "Céreq enquêtes Génération 1998 2004 2010",
+    "parentalité début de carrière diplôme",
+    "Bazen Joutard Périvier Économie et Statistique"
+  ],
+  "relatedClaimIds": [
+    "femmes-revenu-premier-enfant-debut-carriere-france"
+  ],
+  "readingMinutes": 5,
+  "summary": "Après un premier enfant, le revenu mensuel du travail des mères étudiées est estimé 18 % sous le niveau qu’elles auraient atteint sans naissance, en moyenne sur l’année de naissance et les trois suivantes. Les auteurs ne trouvent pas de recul comparable chez les pères dans l’analyse groupée. Publiée le 17 décembre 2026 dans la revue de l’Insee, l’étude suit en France des personnes sorties d’études en 1998, 2004 ou 2010. Le résultat inclut les périodes sans emploi et varie fortement selon le diplôme.",
+  "keyPoints": [
+    "L’estimation moyenne pour les mères est de −18 % sur le revenu mensuel du travail et de −18,5 points sur le taux d’emploi. Les périodes sans emploi entrent dans le calcul du revenu avec une valeur nulle.",
+    "Selon le diplôme, le revenu mensuel des mères est estimé 42 % sous la trajectoire prévue avec au plus le bac, contre 6 % sous cette trajectoire avec un diplôme du supérieur. Dans le premier groupe, le recul commence avant la grossesse, ce qui empêche d’isoler un effet causal de la naissance.",
+    "Dans l’analyse groupée, les pères ne connaissent pas de baisse comparable à celle des mères. Les auteurs relèvent néanmoins une légère baisse du revenu mensuel des pères au plus bacheliers sortis d’études en 2010, absente dans la cohorte de 1998."
+  ],
+  "sections": [
+    {
+      "heading": "Suivre les trajectoires autour du premier enfant",
+      "paragraphs": [
+        "Stephen Bazen, Xavier Joutard et Hélène Périvier exploitent trois enquêtes Génération du Céreq, qui suivent les débuts de la vie active. L’analyse porte sur des femmes et des hommes qui ont eu leur premier enfant dans les sept ans après la fin de leur formation initiale. Les personnes devenues parents pendant leurs études sont exclues. Pour la dernière cohorte, le suivi s’arrête en 2017.",
+        "Les chercheurs estiment séparément pour les mères et les pères une trajectoire de référence : le revenu du travail attendu si la personne n’était pas encore devenue parent. La méthode tient compte notamment du temps écoulé depuis la sortie d’études et du chômage local. Les valeurs publiées comparent cette référence au revenu estimé autour de la naissance. Elles ne sont pas la simple différence entre deux bulletins de salaire."
+      ]
+    },
+    {
+      "heading": "L’emploi explique la plus grande part du recul",
+      "paragraphs": [
+        "L’étude inclut dans le revenu mensuel du travail les périodes sans emploi, avec une rémunération nulle. Sur l’année de naissance et les trois suivantes, les auteurs estiment une baisse moyenne de 18 % du revenu du travail des mères. Le taux d’emploi, mesuré par la part des mois passés en emploi, recule de 18,5 points. Pour limiter l’effet immédiat des congés de maternité et de paternité autour de la naissance, les auteurs ne prennent que les six derniers mois du premier intervalle après la naissance pour l’emploi et le revenu.",
+        "Les auteurs analysent séparément le salaire horaire pour les personnes en emploi. Dans l’ensemble de l’échantillon étudié pour cette mesure, le différentiel entre mères et pères n’atteint pas le seuil de signification retenu par les auteurs. On ne peut donc pas lire les 18 % comme une réduction de la rémunération par heure, ni comme un écart entre personnes occupant le même poste."
+      ]
+    },
+    {
+      "heading": "Le diplôme et la cohorte changent la lecture",
+      "paragraphs": [
+        "Le tableau 5 indique chez les mères un recul moyen du revenu mensuel estimé à 42 % avec au plus le baccalauréat, contre 6 % avec un diplôme du supérieur. Le taux d’emploi diminue respectivement de 36 et 8 points. Chez les premières, les trajectoires de revenu et d’emploi se dégradent déjà avant l’année de grossesse : les auteurs indiquent que leur méthode ne permet pas, pour ce groupe, d’attribuer toute la baisse à la naissance elle-même.",
+        "Les comparaisons entre générations de sortants se concentrent sur 1998 et 2010. Dans le groupe ayant au plus le bac, les pertes estimées des mères restent d’ampleur voisine. Les pères sortis en 2010 connaissent une légère baisse du revenu mensuel après la naissance, contrairement à ceux sortis en 1998. Les auteurs évoquent le contexte économique après la crise de 2008 comme une explication possible ; leur étude ne permet pas de trancher cette hypothèse."
+      ]
+    },
+    {
+      "heading": "Ce que l’étude ajoute aux chiffres sur les parents en emploi",
+      "paragraphs": [
+        "L’article Isora de juillet comparait notamment des taux d’emploi selon la présence d’enfants dans le ménage. Ici, l’année de naissance sert de point de repère pour suivre des trajectoires en début de carrière, y compris les mois sans emploi. Le travail de Pora et Wilner fournit un autre éclairage en étudiant les pertes de revenu salarial selon le salaire horaire avant une naissance. Ses groupes ne coïncident pas avec les groupes de diplôme de cette nouvelle publication.",
+        "Les résultats portent sur des cohortes passées et un horizon court. Ils ne mesurent ni le revenu disponible du ménage, ni le montant des prestations, ni les conditions d’emploi des personnes devenues parents en 2026. Les catégories femmes et hommes sont celles de l’enquête, qui ne mesure pas les chromosomes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Le chiffre de 18 % est-il une baisse du salaire horaire ?",
+      "answer": "Non. Il porte sur le revenu mensuel du travail, en comptant à zéro les périodes sans emploi. L’étude analyse le salaire horaire séparément pour les personnes en emploi."
+    },
+    {
+      "question": "Le chiffre de 42 % peut-il être attribué entièrement à la naissance ?",
+      "answer": "Non. Dans le groupe des mères ayant au plus le baccalauréat, le revenu du travail et l’emploi se dégradent déjà avant la grossesse, ce qui limite l’interprétation causale."
+    },
+    {
+      "question": "S’agit-il de chiffres sur les parents en 2026 ?",
+      "answer": "La publication date de 2026, mais elle analyse les premières années de vie active de personnes sorties d’études en 1998, 2004 et 2010."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mesurer les effets de la naissance d’un enfant en début de carrière — tableaux 4 et 5, p. 60",
+      "publisher": "Bazen, Joutard et Périvier — Économie et Statistique, revue de l’Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9193584/03_ES551_Bazen-et-al_FR.pdf",
+      "date": "17 décembre 2026 ; enquêtes Génération 1998, 2004 et 2010",
+      "type": "étude primaire ; méthode p. 57–59, résultats p. 60–61 et comparaison des cohortes p. 63–67"
+    },
+    {
+      "title": "Mesurer les effets de la naissance d’un enfant en début de carrière",
+      "publisher": "Économie et Statistique — Insee",
+      "url": "https://www.insee.fr/fr/statistiques/9193584?sommaire=9193603",
+      "date": "17 décembre 2026",
+      "type": "notice de publication, résumé et DOI"
+    },
+    {
+      "title": "Dispositifs d’enquêtes — les enquêtes Génération",
+      "publisher": "Céreq",
+      "url": "https://bilan-programme.cereq.fr/cereq/dispositifs-enquetes.php",
+      "date": "2025–2026",
+      "type": "documentation du dispositif d’enquête"
+    },
+    {
+      "title": "Effets de la parentalité le long de la distribution des salaires",
+      "publisher": "Pora et Wilner — Insee, document de travail",
+      "url": "https://www.insee.fr/fr/statistiques/4226400",
+      "date": "octobre 2019",
+      "type": "travail antérieur sur un autre champ, pour le contexte"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-20T00:05:47Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-20T00:05:47Z",
+    "reviewNote": "Texte intégral final revérifié, tableaux 4 et 5 p. 60 inspectés et méthode p. 57–59, anticipation chez les mères au plus bachelières p. 61 et comparaison des cohortes relues. La version de travail de 2021 donne d’autres estimations : seules les valeurs de la version publiée sont reprises. Aucun taux masculin reconstitué ; résumé qualitatif de la figure III et de la comparaison des cohortes. Estimations en revenu du travail, non en salaire horaire ; limites et période explicites. Objet différent de la comparaison transversale des taux d’emploi de juillet. Nouvelle fiche du même indicateur (FR/EN) ; aucune fiche existante modifiée. Placée parmi les sujets de carrière, après l’encadrement mondial et avant les promotions internes ; ampleur du résultat mais champ historique et causalité limitée."
+  }
+}

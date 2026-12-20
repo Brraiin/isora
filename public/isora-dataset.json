@@ -2,7 +2,7 @@
   "name": "isora - référentiel des asymétries documentées selon le sexe",
   "url": "https://isora.info",
   "methodUrl": "https://isora.info/methode/",
-  "generatedAt": "2026-12-18T19:31:22.994Z",
+  "generatedAt": "2026-12-20T00:07:00.068Z",
   "language": "fr",
   "sourceLanguage": "fr",
   "license": "Sources externes citees fiche par fiche; donnees editoriales isora consultables avec attribution.",
@@ -13,14 +13,14 @@
     "Les fiches sont corrigeables et datees par derniere verification."
   ],
   "counts": {
-    "total": 117,
+    "total": 118,
     "hommes": 50,
-    "femmes": 67,
-    "sources": 303
+    "femmes": 68,
+    "sources": 306
   },
   "domains": [
-    "Travail",
     "Revenus",
+    "Travail",
     "Santé",
     "Autonomie",
     "Religieux",
@@ -87,6 +87,7 @@
     "devoirs civiques",
     "diagnostic",
     "dictionnaires",
+    "diplôme",
     "direction",
     "direction d'école",
     "discrimination",
@@ -198,6 +199,7 @@
     "pouvoir",
     "précarité",
     "préjudice psychologique",
+    "premier enfant",
     "présomption d'innocence",
     "prévalence",
     "prévention",
@@ -727,6 +729,61 @@
     ]
   },
   "claims": [
+    {
+      "id": "femmes-revenu-premier-enfant-debut-carriere-france",
+      "url": "https://isora.info/fiches/femmes-revenu-premier-enfant-debut-carriere-france/",
+      "appUrl": "https://isora.info/#femmes-revenu-premier-enfant-debut-carriere-france",
+      "title": "Premier enfant : recul du revenu du travail des mères en début de carrière",
+      "side": "femmes",
+      "angle": "désavantage_subi",
+      "domain": "Revenus",
+      "metric": "−18 % en moyenne",
+      "summary": "Dans trois cohortes françaises sorties d’études en 1998, 2004 et 2010, le revenu mensuel du travail des mères est estimé en moyenne 18 % sous leur trajectoire prévue sans naissance, sur l’année de naissance du premier enfant et les trois suivantes. L’analyse groupée ne met pas en évidence de baisse comparable chez les pères. Les périodes sans emploi comptent pour zéro dans ce revenu du travail.",
+      "nuance": "Vérifié le 20 décembre 2026 dans l’étude publiée le 17 décembre (figure III et tableaux 4 et 5). Pour les mères, la baisse estimée du taux d’emploi est de 18,5 points ; celle du revenu mensuel est de 42 % avec au plus le bac et de 6 % avec un diplôme du supérieur. Chez les pères au plus bacheliers sortis en 2010, les auteurs relèvent une légère baisse du revenu mensuel, absente chez ceux sortis en 1998. Les 18 % ne mesurent ni le taux horaire, ni une différence de salaire à poste égal, ni le revenu incluant les prestations. La comparaison repose sur une trajectoire sans naissance estimée ; le recul du revenu et de l’emploi avant la grossesse chez les mères au plus bachelières empêche d’interpréter l’estimation de 42 % comme un effet causal isolé. Le suivi concerne le début de carrière de trois cohortes passées et ne mesure pas la situation des nouveaux parents en 2026.",
+      "tags": [
+        "revenus",
+        "emploi",
+        "premier enfant",
+        "maternité",
+        "paternité",
+        "France",
+        "diplôme"
+      ],
+      "countryScope": "France",
+      "regionScope": "France",
+      "periodStart": "1998",
+      "periodEnd": "2017",
+      "currentStatus": "historique",
+      "sourcePopulation": "Femmes et hommes en France sortis de formation initiale en 1998, 2004 ou 2010 et devenus parents pour la première fois au cours des sept années suivantes, hors naissances pendant les études. Enquêtes Génération du Céreq, suivi jusqu’en 2017 pour la dernière cohorte. Catégories statistiques de la source, sans mesure des chromosomes.",
+      "libelle_source": "Femmes et hommes en France sortis de formation initiale en 1998, 2004 ou 2010 et devenus parents pour la première fois au cours des sept années suivantes, hors naissances pendant les études. Enquêtes Génération du Céreq, suivi jusqu’en 2017 pour la dernière cohorte. Catégories statistiques de la source, sans mesure des chromosomes.",
+      "mesure_chromosomes": false,
+      "date_consultation": "20 décembre 2026",
+      "legalType": "écart estimé de revenu mensuel du travail à la trajectoire sans naissance après le premier enfant, dont les périodes sans emploi ; cohortes de sortie d’études 1998, 2004 et 2010 ; limite causale liée aux tendances avant naissance",
+      "translationStatus": "source-language",
+      "confidence": "moyenne",
+      "lastChecked": "20 décembre 2026",
+      "source": {
+        "label": "Mesurer les effets de la naissance d’un enfant en début de carrière — tableaux 4 et 5, p. 60",
+        "publisher": "Bazen, Joutard et Périvier — Économie et Statistique, revue de l’Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/9193584/03_ES551_Bazen-et-al_FR.pdf",
+        "date": "17 décembre 2026 ; enquêtes Génération 1998, 2004 et 2010"
+      },
+      "additionalSources": [
+        {
+          "label": "Dispositifs d’enquêtes — les enquêtes Génération",
+          "publisher": "Céreq",
+          "url": "https://bilan-programme.cereq.fr/cereq/dispositifs-enquetes.php",
+          "date": "2025–2026"
+        },
+        {
+          "label": "Effets de la parentalité le long de la distribution des salaires",
+          "publisher": "Pora et Wilner — Insee, document de travail",
+          "url": "https://www.insee.fr/fr/statistiques/4226400",
+          "date": "octobre 2019"
+        }
+      ],
+      "methodNote": "Dans isora, l'axe féminin suit la définition éditoriale Femme = personne XX. La source conserve toutefois son libellé statistique propre et ne mesure pas les chromosomes sauf indication contraire."
+    },
     {
       "id": "femmes-promotions-internes-france-2012-2022",
       "url": "https://isora.info/fiches/femmes-promotions-internes-france-2012-2022/",

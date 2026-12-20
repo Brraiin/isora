@@ -149,3 +149,8 @@ indiquer « classement vérifié, conservé » dans son compte rendu.
 
 - `femmes-promotions-internes-france-2012-2022` : rang féminin 34, position globale 68, après l’encadrement mondial et avant les perceptions HCE. Les perspectives de carrière concernent une large population salariée et peuvent avoir des effets durables ; toutefois le champ français sélectionné (49,2 % des contrats ordinaires privés), la période 2012–2022, l’écart ajusté modeste et la hiérarchie reconstituée justifient de conserver devant elle les enjeux de mortalité, violences, santé, droits et revenus de plus grande portée, ainsi que l’encadrement mondial.
 - Priorités internes des 116 fiches existantes conservées ; entrelacement recomposé, hommes-esperance-vie première, mpox dernier parmi les hommes. Aucune autre fiche redatée.
+
+## 20 décembre 2026 — Revenu du travail après un premier enfant
+
+- `femmes-revenu-premier-enfant-debut-carriere-france` : rang féminin 34, position globale 68, après l’encadrement mondial et avant les promotions internes. Le recul durable de l’emploi et du revenu sur quatre ans justifie une place parmi les sujets de carrière. Les cohortes anciennes, les premières naissances en début de vie active et la baisse observée avant la grossesse chez les mères au plus bachelières limitent la généralisation : les enjeux de mortalité, violences, droits, santé et les indicateurs actuels plus larges de revenus et d’emploi restent prioritaires.
+- Priorités internes des 117 fiches existantes conservées et alternance recomposée ; `hommes-esperance-vie` reste première et le mpox dernier parmi les hommes.

@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "femmes-revenu-premier-enfant-debut-carriere-france",
+    "side": "femmes",
+    "claimTitle": "Premier enfant : recul du revenu du travail des mères en début de carrière",
+    "claimMetric": "−18 % en moyenne",
+    "blogTitle": "Premier enfant : comment évoluent les revenus des mères et des pères en début de carrière ?",
+    "blogUrl": "/blog/2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere/",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T00:05:47Z"
+  },
+  {
     "claimId": "hommes-sans-abrisme",
     "side": "hommes",
     "claimTitle": "Hommes majoritaires dans 31 des 33 pays renseignés par l'OCDE",

@@ -107,6 +107,64 @@ type RawClaim = Omit<
 
 const rawClaims: RawClaim[] = [
   {
+    "id": "femmes-revenu-premier-enfant-debut-carriere-france",
+    "side": "femmes",
+    "angle": "désavantage_subi",
+    "domain": "Revenus",
+    "title": "Premier enfant : recul du revenu du travail des mères en début de carrière",
+    "metric": "−18 % en moyenne",
+    "summary": "Dans trois cohortes françaises sorties d’études en 1998, 2004 et 2010, le revenu mensuel du travail des mères est estimé en moyenne 18 % sous leur trajectoire prévue sans naissance, sur l’année de naissance du premier enfant et les trois suivantes. L’analyse groupée ne met pas en évidence de baisse comparable chez les pères. Les périodes sans emploi comptent pour zéro dans ce revenu du travail.",
+    "tags": [
+      "revenus",
+      "emploi",
+      "premier enfant",
+      "maternité",
+      "paternité",
+      "France",
+      "diplôme"
+    ],
+    "source": {
+      "label": "Mesurer les effets de la naissance d’un enfant en début de carrière — tableaux 4 et 5, p. 60",
+      "publisher": "Bazen, Joutard et Périvier — Économie et Statistique, revue de l’Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9193584/03_ES551_Bazen-et-al_FR.pdf",
+      "date": "17 décembre 2026 ; enquêtes Génération 1998, 2004 et 2010"
+    },
+    "additionalSources": [
+      {
+        "label": "Dispositifs d’enquêtes — les enquêtes Génération",
+        "publisher": "Céreq",
+        "url": "https://bilan-programme.cereq.fr/cereq/dispositifs-enquetes.php",
+        "date": "2025–2026"
+      },
+      {
+        "label": "Effets de la parentalité le long de la distribution des salaires",
+        "publisher": "Pora et Wilner — Insee, document de travail",
+        "url": "https://www.insee.fr/fr/statistiques/4226400",
+        "date": "octobre 2019"
+      }
+    ],
+    "confidence": "moyenne",
+    "lastChecked": "20 décembre 2026",
+    "nuance": "Vérifié le 20 décembre 2026 dans l’étude publiée le 17 décembre (figure III et tableaux 4 et 5). Pour les mères, la baisse estimée du taux d’emploi est de 18,5 points ; celle du revenu mensuel est de 42 % avec au plus le bac et de 6 % avec un diplôme du supérieur. Chez les pères au plus bacheliers sortis en 2010, les auteurs relèvent une légère baisse du revenu mensuel, absente chez ceux sortis en 1998. Les 18 % ne mesurent ni le taux horaire, ni une différence de salaire à poste égal, ni le revenu incluant les prestations. La comparaison repose sur une trajectoire sans naissance estimée ; le recul du revenu et de l’emploi avant la grossesse chez les mères au plus bachelières empêche d’interpréter l’estimation de 42 % comme un effet causal isolé. Le suivi concerne le début de carrière de trois cohortes passées et ne mesure pas la situation des nouveaux parents en 2026.",
+    "translations": {
+      "en": {
+        "title": "First child: lower labour earnings for mothers early in their careers",
+        "summary": "Across three French cohorts who left education in 1998, 2004 and 2010, mothers’ monthly labour earnings were estimated to be 18% below their predicted path without a birth, on average over the year of the first birth and the next three years. The pooled analysis does not find a comparable decline for fathers. Periods without employment count as zero in this earnings measure.",
+        "nuance": "Checked on 20 December 2026 against the study published on 17 December (figure III and tables 4 and 5). Mothers’ estimated employment rate fell by 18.5 percentage points; estimated monthly earnings fell by 42% for those with at most an upper secondary diploma and 6% for those with a tertiary degree. Among fathers with at most an upper secondary diploma, the authors report a slight monthly earnings decline in the 2010 cohort, absent in the 1998 cohort. The 18% estimate does not measure hourly pay, a pay gap for identical jobs, or income including benefits. The benchmark is a modelled path without a birth; earnings and employment already fell before pregnancy among mothers with at most an upper secondary diploma, preventing a causal interpretation of the 42% estimate in isolation. The study covers the early careers of three past cohorts and does not measure outcomes for new parents in 2026.",
+        "sourcePopulation": "Women and men in France who left initial education in 1998, 2004 or 2010 and became first-time parents during the following seven years, excluding births during education. Céreq Génération surveys, with follow-up through 2017 for the last cohort. The source’s statistical categories do not measure chromosomes.",
+        "tags": [
+          "income",
+          "employment",
+          "first child",
+          "motherhood",
+          "fatherhood",
+          "France",
+          "education level"
+        ]
+      }
+    }
+  },
+  {
     "id": "femmes-promotions-internes-france-2012-2022",
     "side": "femmes",
     "angle": "désavantage_subi",
@@ -4906,6 +4964,7 @@ const rawClaims: RawClaim[] = [
 ];
 
 const sourcePopulationLabels: Record<string, string> = {
+  "femmes-revenu-premier-enfant-debut-carriere-france": "Femmes et hommes en France sortis de formation initiale en 1998, 2004 ou 2010 et devenus parents pour la première fois au cours des sept années suivantes, hors naissances pendant les études. Enquêtes Génération du Céreq, suivi jusqu’en 2017 pour la dernière cohorte. Catégories statistiques de la source, sans mesure des chromosomes.",
   "femmes-promotions-internes-france-2012-2022": "Salariés de 15 à 70 ans en France hexagonale, entreprises privées d’au moins 10 salariés chaque année et au moins 10 mobilités internes en 2012–2022 ; contrats ordinaires de plus de 120 heures par an, hors apprentis, stagiaires, contrats aidés, intérim et particuliers employeurs ; salaire horaire entre 0,8 et 2 000 fois le minimum. Bases Tous salariés 2011–2022, mobilités de 2016 exclues. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
   "femmes-dependance-financiere-france-2023": "Personnes de 25 ans ou plus vivant en logement ordinaire en France hexagonale, dans un ménage au revenu déclaré positif ou nul dont la personne de référence n’est pas étudiante ; ERFS 2023, indicateur du dossier Insee publié en décembre 2026. Pourcentages calculés dans chaque sexe, pas seulement parmi les personnes en couple. Catégories femmes/hommes de la source, sans mesure des chromosomes.",
   "hommes-vih-couverture-traitement-monde-2025":
@@ -5150,6 +5209,15 @@ type ClaimMeta = {
 };
 
 const claimMetadata: Record<string, ClaimMeta> = {
+  "femmes-revenu-premier-enfant-debut-carriere-france": {
+    "pays_ou_zone": "France",
+    "regionScope": "France",
+    "periode_debut": "1998",
+    "periode_fin": "2017",
+    "statut_temporel": "historique",
+    "intensite_contextuelle": "forte",
+    "legalType": "écart estimé de revenu mensuel du travail à la trajectoire sans naissance après le premier enfant, dont les périodes sans emploi ; cohortes de sortie d’études 1998, 2004 et 2010 ; limite causale liée aux tendances avant naissance"
+  },
   "femmes-promotions-internes-france-2012-2022": {
     "pays_ou_zone": "France",
     "regionScope": "France",

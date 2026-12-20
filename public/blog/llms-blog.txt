@@ -13,6 +13,14 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### Premier enfant : comment évoluent les revenus des mères et des pères en début de carrière ?
+- URL: https://isora.info/blog/2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere/
+- Date: 2026-12-20
+- Sujet: Travail, revenus et conditions d'emploi
+- Fiches isora liees: femmes-revenu-premier-enfant-debut-carriere-france
+- Resume: Après un premier enfant, le revenu mensuel du travail des mères étudiées est estimé 18 % sous le niveau qu’elles auraient atteint sans naissance, en moyenne sur l’année de naissance et les trois suivantes. Les auteurs ne trouvent pas de recul comparable chez les pères dans l’analyse groupée. Publiée le 17 décembre 2026 dans la revue de l’Insee, l’étude suit en France des personnes sorties d’études en 1998, 2004 ou 2010. Le résultat inclut les périodes sans emploi et varie fortement selon le diplôme.
+- Sources: Bazen, Joutard et Périvier — Économie et Statistique, revue de l’Insee (17 décembre 2026 ; enquêtes Génération 1998, 2004 et 2010): https://www.insee.fr/fr/statistiques/fichier/9193584/03_ES551_Bazen-et-al_FR.pdf; Économie et Statistique — Insee (17 décembre 2026): https://www.insee.fr/fr/statistiques/9193584?sommaire=9193603; Céreq (2025–2026): https://bilan-programme.cereq.fr/cereq/dispositifs-enquetes.php; Pora et Wilner — Insee, document de travail (octobre 2019): https://www.insee.fr/fr/statistiques/4226400
+
 ### Demandes d’asile dans l’UE : la part des femmes et des hommes varie avec l’âge
 - URL: https://isora.info/blog/2026-12-18-demandes-asile-ue-femmes-hommes-age/
 - Date: 2026-12-18
