@@ -2,8 +2,66 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-20T00:07:00.248Z",
+  "generatedAt": "2026-12-21T12:21:01.341Z",
   "posts": [
+    {
+      "id": "2026-12-21-contrats-temporaires-interim-femmes-hommes-union-europeenne",
+      "title": "Contrats temporaires et intérim dans l’UE : deux écarts femmes-hommes de sens opposé",
+      "url": "https://isora.info/blog/2026-12-21-contrats-temporaires-interim-femmes-hommes-union-europeenne/",
+      "description": "Un rapport d’Eurofound sur les parcours professionnels et deux séries Eurostat permettent de distinguer contrat à durée limitée, intérim et accès à un emploi permanent.",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T12:20:55Z",
+      "updatedAt": "2026-12-21T12:20:55Z",
+      "topic": {
+        "id": "travail-revenus",
+        "label": "Travail, revenus et conditions d'emploi"
+      },
+      "keywords": [
+        "contrat temporaire femmes hommes UE 2025",
+        "intérim agence emploi Eurostat",
+        "emploi permanent parcours Eurofound",
+        "emploi des jeunes durée du contrat"
+      ],
+      "relatedClaimIds": [],
+      "readingMinutes": 4,
+      "sources": [
+        {
+          "title": "Non-standard employment in the EU: Trends, types and working conditions",
+          "publisher": "Eurofound",
+          "url": "https://www.eurofound.europa.eu/en/publications/all/non-standard-employment-in-the-eu-trends-types-and-working-conditions",
+          "date": "15 décembre 2026",
+          "type": "rapport EF26016 ; résultats de suivi des contrats dans le résumé officiel"
+        },
+        {
+          "title": "Part-time employment and temporary contracts – annual data",
+          "publisher": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_a/default/table?lang=en",
+          "date": "mise à jour le 10 décembre 2026",
+          "type": "série lfsi_pt_a ; UE-27, EMP_TEMP, sexes F/M, âges 15–64 et 15–29, unités PC_EMP et PC_SAL"
+        },
+        {
+          "title": "Temporary employment agency workers by NACE Rev. 2 activity",
+          "publisher": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_qoe_4a6r2/default/table?lang=en",
+          "date": "mise à jour le 10 décembre 2026",
+          "type": "série lfsa_qoe_4a6r2 ; emploi des 15–64 ans de chaque sexe, UE-27, toutes activités"
+        },
+        {
+          "title": "Temporary and permanent employment – statistics",
+          "publisher": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_and_permanent_employment_-_statistics",
+          "date": "consulté le 21 décembre 2026",
+          "type": "définitions et méthodologie ; les résultats de 2025 sont tirés des séries actualisées ci-dessus"
+        },
+        {
+          "title": "Examining temporary employment in EU member states: A longitudinal perspective",
+          "publisher": "Anil Duman — Eurofound",
+          "url": "https://www.eurofound.europa.eu/en/publications/all/examining-temporary-employment-in-eu-member-states-a-longitudinal-perspective",
+          "date": "18 mai 2026",
+          "type": "document de travail WPEF26005 ; suivi EU-SILC 2004–2023, analyse distincte de l’enquête Eurostat sur les forces de travail"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere",
       "title": "Premier enfant : comment évoluent les revenus des mères et des pères en début de carrière ?",

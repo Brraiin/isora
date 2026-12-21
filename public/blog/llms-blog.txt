@@ -13,6 +13,13 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### Contrats temporaires et intérim dans l’UE : deux écarts femmes-hommes de sens opposé
+- URL: https://isora.info/blog/2026-12-21-contrats-temporaires-interim-femmes-hommes-union-europeenne/
+- Date: 2026-12-21
+- Sujet: Travail, revenus et conditions d'emploi
+- Resume: En 2025 dans l’Union européenne, 12,1 % des femmes et 9,9 % des hommes en emploi de 15 à 64 ans ont un contrat temporaire dans leur emploi principal. Pour le travail via une agence d’intérim, les proportions sont de 1,7 % et 2,4 %. Les deux indicateurs ne classent pas les emplois de la même façon : l’un décrit la durée du contrat, l’autre la relation avec l’agence. Un rapport d’Eurofound publié le 15 décembre 2026 aide à distinguer ces situations et à lire ce que deviennent les personnes en contrat temporaire l’année suivante.
+- Sources: Eurofound (15 décembre 2026): https://www.eurofound.europa.eu/en/publications/all/non-standard-employment-in-the-eu-trends-types-and-working-conditions; Eurostat (mise à jour le 10 décembre 2026): https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_a/default/table?lang=en; Eurostat (mise à jour le 10 décembre 2026): https://ec.europa.eu/eurostat/databrowser/view/lfsa_qoe_4a6r2/default/table?lang=en; Eurostat (consulté le 21 décembre 2026): https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_and_permanent_employment_-_statistics; Anil Duman — Eurofound (18 mai 2026): https://www.eurofound.europa.eu/en/publications/all/examining-temporary-employment-in-eu-member-states-a-longitudinal-perspective
+
 ### Premier enfant : comment évoluent les revenus des mères et des pères en début de carrière ?
 - URL: https://isora.info/blog/2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere/
 - Date: 2026-12-20

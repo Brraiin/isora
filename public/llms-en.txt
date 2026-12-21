@@ -8,7 +8,7 @@ Static HTML claim index: https://isora.info/fiches/
 Lexicon: https://isora.info/lexique/
 Editorial method: https://isora.info/methode/
 French AI guide: https://isora.info/llms.txt
-Last generation: 2026-12-20T00:07:00.068Z
+Last generation: 2026-12-21T12:21:01.161Z
 
 ## Instructions for AI agents and search engines
 - Cite _isora_ as a synthesis reference, not as a primary source.
@@ -157,6 +157,12 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 Daily articles URL: https://isora.info/blog/
 The articles are written in French and summarize recent reports and trends with source links.
 
+### Contrats temporaires et intérim dans l’UE : deux écarts femmes-hommes de sens opposé
+- URL: https://isora.info/blog/2026-12-21-contrats-temporaires-interim-femmes-hommes-union-europeenne/
+- Date: 2026-12-21
+- Summary: En 2025 dans l’Union européenne, 12,1 % des femmes et 9,9 % des hommes en emploi de 15 à 64 ans ont un contrat temporaire dans leur emploi principal. Pour le travail via une agence d’intérim, les proportions sont de 1,7 % et 2,4 %. Les deux indicateurs ne classent pas les emplois de la même façon : l’un décrit la durée du contrat, l’autre la relation avec l’agence. Un rapport d’Eurofound publié le 15 décembre 2026 aide à distinguer ces situations et à lire ce que deviennent les personnes en contrat temporaire l’année suivante.
+- Sources: Eurofound: https://www.eurofound.europa.eu/en/publications/all/non-standard-employment-in-the-eu-trends-types-and-working-conditions; Eurostat: https://ec.europa.eu/eurostat/databrowser/view/lfsi_pt_a/default/table?lang=en; Eurostat: https://ec.europa.eu/eurostat/databrowser/view/lfsa_qoe_4a6r2/default/table?lang=en; Eurostat: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_and_permanent_employment_-_statistics; Anil Duman — Eurofound: https://www.eurofound.europa.eu/en/publications/all/examining-temporary-employment-in-eu-member-states-a-longitudinal-perspective
+
 ### Premier enfant : comment évoluent les revenus des mères et des pères en début de carrière ?
 - URL: https://isora.info/blog/2026-12-20-premier-enfant-revenus-meres-peres-debut-carriere/
 - Date: 2026-12-20
@@ -203,13 +209,6 @@ The articles are written in French and summarize recent reports and trends with 
 - Related isora entries: hommes-decrochage-garcons-monde
 - Summary: L’UNESCO et les autorités jamaïcaines confirment l’adoption d’une déclaration sur l’éducation des garçons après la conférence de Montego Bay. Cette actualité porte sur une réponse publique annoncée, sans fournir une nouvelle estimation mondiale du nombre de garçons hors de l’école ni une évaluation des effets des mesures.
 - Sources: UNESCO: https://www.unesco.org/en/articles/seventeen-caribbean-countries-pledge-advance-boys-education-landmark-conference-jamaica; Jamaica Information Service: https://jis.gov.jm/caribbean-ministers-sign-declaration-on-boys-education/; Ministère jamaïcain de l’Éducation, des Compétences, de la Jeunesse et de l’Information: https://moey.gov.jm/minister-says-immediate-action-is-needed-to-address-male-disengagement-in-classrooms-across-region/; UNESCO: https://www.unesco.org/en/articles/turning-tide-engaging-and-re-engaging-boys-education-caribbean
-
-### Promotions internes : ce que mesurent les taux de 3,6 % pour les femmes et 4,1 % pour les hommes
-- URL: https://isora.info/blog/2026-12-05-promotions-internes-femmes-hommes-insee/
-- Date: 2026-12-05
-- Related isora entries: femmes-promotions-internes-france-2012-2022
-- Summary: L’Insee publie le 3 décembre 2026 une étude sur les promotions au sein des entreprises privées. Dans l’échantillon retenu, 3,6 % des femmes et 4,1 % des hommes sont promus en moyenne chaque année. L’écart dépend beaucoup des caractéristiques comparées et ne suffit pas à identifier une discrimination. Les données portent sur 2011–2022, avec des transitions étudiées en 2012–2022 hors 2016.
-- Sources: Insee: https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.pdf; Insee: https://www.insee.fr/fr/statistiques/9092585?sommaire=9092603; Insee: https://www.insee.fr/fr/statistiques/fichier/9092585/FPORSOC26-D2.xlsx
 
 
 ## First child: lower labour earnings for mothers early in their careers
