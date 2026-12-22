@@ -2,8 +2,61 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-21T12:21:01.341Z",
+  "generatedAt": "2026-12-22T19:36:42.714Z",
   "posts": [
+    {
+      "id": "2026-12-22-ukraine-protection-temporaire-nouvelles-decisions-sexe-age",
+      "title": "Protection temporaire des déplacés d’Ukraine : qui bénéficie des nouvelles décisions ?",
+      "url": "https://isora.info/blog/2026-12-22-ukraine-protection-temporaire-nouvelles-decisions-sexe-age/",
+      "description": "Eurostat distingue les décisions d’octobre 2026 des personnes déjà protégées à la fin du mois. Leur répartition par âge et sexe diffère.",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T19:36:36Z",
+      "updatedAt": "2026-12-22T19:36:36Z",
+      "topic": {
+        "id": "droits-autonomie",
+        "label": "Droits, autonomie et accès aux services"
+      },
+      "keywords": [
+        "Ukraine protection temporaire octobre 2026",
+        "Eurostat nouvelles décisions femmes hommes mineurs",
+        "migr_asytpfm migr_asytpsm",
+        "protection temporaire Union européenne mars 2028"
+      ],
+      "relatedClaimIds": [
+        "hommes-ukraine-restrictions-sortie-2022-2025"
+      ],
+      "readingMinutes": 4,
+      "sources": [
+        {
+          "title": "Temporary protection for 4.38 million in October 2026",
+          "publisher": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261222-3",
+          "date": "22 décembre 2026",
+          "type": "publication statistique ; bénéficiaires de fin de mois et notes par pays"
+        },
+        {
+          "title": "Temporary protection for persons fleeing Ukraine – monthly statistics",
+          "publisher": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_protection_for_persons_fleeing_Ukraine_-_monthly_statistics",
+          "date": "données d’octobre extraites le 18 décembre 2026",
+          "type": "analyse des données primaires ; figures 2 et 3, tableau 1, champ et limites"
+        },
+        {
+          "title": "Décision d’exécution (UE) 2026/1912 du Conseil du 30 juillet 2026",
+          "publisher": "Conseil de l’Union européenne — EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/dec_impl/2026/1912/2026-08-04/fra",
+          "date": "30 juillet 2026 ; texte consolidé",
+          "type": "articles 1 à 3 ; prolongation et condition relative aux obligations militaires"
+        },
+        {
+          "title": "Orientations opérationnelles révisées relatives à la protection temporaire — C(2026) 8871 final",
+          "publisher": "Commission européenne — registre du Conseil",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-17451-2026-INIT/en/pdf",
+          "date": "transmis au Conseil le 17 décembre 2026",
+          "type": "orientations de la Commission ; modalités et entrée en application"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-contrats-temporaires-interim-femmes-hommes-union-europeenne",
       "title": "Contrats temporaires et intérim dans l’UE : deux écarts femmes-hommes de sens opposé",

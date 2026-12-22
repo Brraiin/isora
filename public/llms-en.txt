@@ -8,7 +8,7 @@ Static HTML claim index: https://isora.info/fiches/
 Lexicon: https://isora.info/lexique/
 Editorial method: https://isora.info/methode/
 French AI guide: https://isora.info/llms.txt
-Last generation: 2026-12-21T12:21:01.161Z
+Last generation: 2026-12-22T19:36:42.540Z
 
 ## Instructions for AI agents and search engines
 - Cite _isora_ as a synthesis reference, not as a primary source.
@@ -157,6 +157,13 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 Daily articles URL: https://isora.info/blog/
 The articles are written in French and summarize recent reports and trends with source links.
 
+### Protection temporaire des déplacés d’Ukraine : qui bénéficie des nouvelles décisions ?
+- URL: https://isora.info/blog/2026-12-22-ukraine-protection-temporaire-nouvelles-decisions-sexe-age/
+- Date: 2026-12-22
+- Related isora entries: hommes-ukraine-restrictions-sortie-2022-2025
+- Summary: En octobre 2026, les décisions accordant une protection temporaire aux personnes déplacées d’Ukraine se répartissent entre 42,3 % de femmes adultes, 34,8 % d’hommes adultes et 22,9 % de mineurs, dans les données ventilées par Eurostat. Parmi les personnes enregistrées sous le statut à la fin du mois, les parts sont de 44,1 %, 28,0 % et 27,9 %. Cette différence de composition ne compare ni les taux d’acceptation, ni les arrivées aux frontières.
+- Sources: Eurostat: https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261222-3; Eurostat: https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_protection_for_persons_fleeing_Ukraine_-_monthly_statistics; Conseil de l’Union européenne — EUR-Lex: https://eur-lex.europa.eu/eli/dec_impl/2026/1912/2026-08-04/fra; Commission européenne — registre du Conseil: https://data.consilium.europa.eu/doc/document/ST-17451-2026-INIT/en/pdf
+
 ### Contrats temporaires et intérim dans l’UE : deux écarts femmes-hommes de sens opposé
 - URL: https://isora.info/blog/2026-12-21-contrats-temporaires-interim-femmes-hommes-union-europeenne/
 - Date: 2026-12-21
@@ -202,13 +209,6 @@ The articles are written in French and summarize recent reports and trends with 
 - Related isora entries: femmes-ecart-salaire
 - Summary: La ségrégation professionnelle désigne la différence de répartition des femmes et des hommes entre métiers. Un dossier Insee et Dares publié le 3 décembre 2026 mesure son recul dans l’emploi salarié privé en France hors Mayotte : l’indice retenu passe de 54,9 % en 2010 à 48,9 % en 2024. Ce résultat décrit une répartition des emplois, sans mesurer la proportion de personnes discriminées ni les causes individuelles des parcours.
 - Sources: Insee / Dares: https://www.insee.fr/fr/statistiques/9092583?sommaire=9092603; Insee / Dares: https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.pdf; Insee / Dares: https://www.insee.fr/fr/statistiques/fichier/9092583/FPORSOC26-D1.xlsx; Insee: https://www.insee.fr/fr/statistiques/8743657
-
-### Éducation des garçons dans les Caraïbes : ce qu’annonce la déclaration de Montego Bay
-- URL: https://isora.info/blog/2026-12-07-education-garcons-caraibes-declaration-montego-bay/
-- Date: 2026-12-07
-- Related isora entries: hommes-decrochage-garcons-monde
-- Summary: L’UNESCO et les autorités jamaïcaines confirment l’adoption d’une déclaration sur l’éducation des garçons après la conférence de Montego Bay. Cette actualité porte sur une réponse publique annoncée, sans fournir une nouvelle estimation mondiale du nombre de garçons hors de l’école ni une évaluation des effets des mesures.
-- Sources: UNESCO: https://www.unesco.org/en/articles/seventeen-caribbean-countries-pledge-advance-boys-education-landmark-conference-jamaica; Jamaica Information Service: https://jis.gov.jm/caribbean-ministers-sign-declaration-on-boys-education/; Ministère jamaïcain de l’Éducation, des Compétences, de la Jeunesse et de l’Information: https://moey.gov.jm/minister-says-immediate-action-is-needed-to-address-male-disengagement-in-classrooms-across-region/; UNESCO: https://www.unesco.org/en/articles/turning-tide-engaging-and-re-engaging-boys-education-caribbean
 
 
 ## First child: lower labour earnings for mothers early in their careers

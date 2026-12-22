@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "hommes-ukraine-restrictions-sortie-2022-2025",
+    "side": "hommes",
+    "claimTitle": "Hommes ukrainiens d'âge militaire limités à la frontière",
+    "claimMetric": "18-60 ans",
+    "blogTitle": "Protection temporaire des déplacés d’Ukraine : qui bénéficie des nouvelles décisions ?",
+    "blogUrl": "/blog/2026-12-22-ukraine-protection-temporaire-nouvelles-decisions-sexe-age/",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T19:36:36Z"
+  },
+  {
     "claimId": "femmes-revenu-premier-enfant-debut-carriere-france",
     "side": "femmes",
     "claimTitle": "Premier enfant : recul du revenu du travail des mères en début de carrière",
@@ -650,16 +660,6 @@ export const homeBlogUpdates = [
     "blogUrl": "/blog/2026-07-15-monoparentalite-europe-femmes-precarite-france/",
     "date": "2026-07-15",
     "updatedAt": "2026-07-15T06:30:00.000Z"
-  },
-  {
-    "claimId": "hommes-ukraine-restrictions-sortie-2022-2025",
-    "side": "hommes",
-    "claimTitle": "Hommes ukrainiens d'âge militaire limités à la frontière",
-    "claimMetric": "18-60 ans",
-    "blogTitle": "Protection temporaire des déplacés d'Ukraine : femmes et enfants restent majoritaires dans l'UE",
-    "blogUrl": "/blog/2026-07-13-protection-temporaire-ukraine-femmes-enfants-hommes-ue/",
-    "date": "2026-07-13",
-    "updatedAt": "2026-07-13T06:30:00.000Z"
   },
   {
     "claimId": "femmes-menopause-soins",

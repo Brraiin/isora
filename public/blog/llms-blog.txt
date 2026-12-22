@@ -13,6 +13,14 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### Protection temporaire des déplacés d’Ukraine : qui bénéficie des nouvelles décisions ?
+- URL: https://isora.info/blog/2026-12-22-ukraine-protection-temporaire-nouvelles-decisions-sexe-age/
+- Date: 2026-12-22
+- Sujet: Droits, autonomie et accès aux services
+- Fiches isora liees: hommes-ukraine-restrictions-sortie-2022-2025
+- Resume: En octobre 2026, les décisions accordant une protection temporaire aux personnes déplacées d’Ukraine se répartissent entre 42,3 % de femmes adultes, 34,8 % d’hommes adultes et 22,9 % de mineurs, dans les données ventilées par Eurostat. Parmi les personnes enregistrées sous le statut à la fin du mois, les parts sont de 44,1 %, 28,0 % et 27,9 %. Cette différence de composition ne compare ni les taux d’acceptation, ni les arrivées aux frontières.
+- Sources: Eurostat (22 décembre 2026): https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261222-3; Eurostat (données d’octobre extraites le 18 décembre 2026): https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Temporary_protection_for_persons_fleeing_Ukraine_-_monthly_statistics; Conseil de l’Union européenne — EUR-Lex (30 juillet 2026 ; texte consolidé): https://eur-lex.europa.eu/eli/dec_impl/2026/1912/2026-08-04/fra; Commission européenne — registre du Conseil (transmis au Conseil le 17 décembre 2026): https://data.consilium.europa.eu/doc/document/ST-17451-2026-INIT/en/pdf
+
 ### Contrats temporaires et intérim dans l’UE : deux écarts femmes-hommes de sens opposé
 - URL: https://isora.info/blog/2026-12-21-contrats-temporaires-interim-femmes-hommes-union-europeenne/
 - Date: 2026-12-21
