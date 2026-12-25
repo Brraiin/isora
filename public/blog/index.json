@@ -2,8 +2,61 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-22T19:36:42.714Z",
+  "generatedAt": "2026-12-25T13:08:43.075Z",
   "posts": [
+    {
+      "id": "2026-12-25-surendettement-femmes-hommes-dossiers-remboursement",
+      "title": "Surendettement : ce que mesure l’écart femmes-hommes dans les dossiers",
+      "url": "https://isora.info/blog/2026-12-25-surendettement-femmes-hommes-dossiers-remboursement/",
+      "description": "La Banque de France analyse les dossiers de surendettement de 2025. Populations, remboursement et limites des comparaisons.",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T13:07:29Z",
+      "updatedAt": "2026-12-25T13:07:29Z",
+      "topic": {
+        "id": "travail-revenus",
+        "label": "Travail, revenus et conditions d'emploi"
+      },
+      "keywords": [
+        "surendettement femmes hommes Banque de France 2025",
+        "capacité de remboursement écart ajusté",
+        "débiteurs codébiteurs",
+        "dépendance financière et surendettement"
+      ],
+      "relatedClaimIds": [
+        "femmes-dependance-financiere-france-2023"
+      ],
+      "readingMinutes": 3,
+      "sources": [
+        {
+          "title": "Surendettement : pourquoi les femmes sont-elles surreprésentées ?",
+          "publisher": "Banque de France",
+          "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/surendettement-pourquoi-les-femmes-sont-elles-surrepresentees",
+          "date": "23 décembre 2026",
+          "type": "page officielle de publication du Bulletin 267/5"
+        },
+        {
+          "title": "Bulletin 267/5 — analyse et modèle de capacité de remboursement",
+          "publisher": "Banque de France",
+          "url": "https://www.banque-france.fr/system/files/2026-12/BDF267-5_Surendettement_web.pdf",
+          "date": "novembre–décembre 2026 ; mis en ligne le 23 décembre",
+          "type": "étude primaire ; note 2 page 2, pages 5–6, encadré 2 et annexe 2"
+        },
+        {
+          "title": "Typologie du surendettement des ménages — 2025",
+          "publisher": "Banque de France",
+          "url": "https://www.banque-france.fr/system/files/2026-04/Typologie-surendettement-2025.pdf",
+          "date": "édition 2026 ; données 2025",
+          "type": "statistiques administratives et méthode ; repères et annexe A5, page imprimée 51"
+        },
+        {
+          "title": "Dossier sur la dépendance financière — définition et méthodes",
+          "publisher": "Insee",
+          "url": "https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf",
+          "date": "3 décembre 2026 ; données 2023",
+          "type": "étude primaire distincte ; figure 6 et méthodes du niveau de vie autonome"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-ukraine-protection-temporaire-nouvelles-decisions-sexe-age",
       "title": "Protection temporaire des déplacés d’Ukraine : qui bénéficie des nouvelles décisions ?",

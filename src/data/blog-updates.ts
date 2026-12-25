@@ -12,6 +12,16 @@ export type HomeBlogUpdate = {
 
 export const homeBlogUpdates = [
   {
+    "claimId": "femmes-dependance-financiere-france-2023",
+    "side": "femmes",
+    "claimTitle": "Dépendance financière : davantage de femmes selon l’indicateur de l’Insee",
+    "claimMetric": "21 % F / 8 % H",
+    "blogTitle": "Surendettement : ce que mesure l’écart femmes-hommes dans les dossiers",
+    "blogUrl": "/blog/2026-12-25-surendettement-femmes-hommes-dossiers-remboursement/",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T13:07:29Z"
+  },
+  {
     "claimId": "hommes-ukraine-restrictions-sortie-2022-2025",
     "side": "hommes",
     "claimTitle": "Hommes ukrainiens d'âge militaire limités à la frontière",
@@ -80,16 +90,6 @@ export const homeBlogUpdates = [
     "blogUrl": "/blog/2026-12-05-promotions-internes-femmes-hommes-insee/",
     "date": "2026-12-05",
     "updatedAt": "2026-12-05T22:22:00Z"
-  },
-  {
-    "claimId": "femmes-dependance-financiere-france-2023",
-    "side": "femmes",
-    "claimTitle": "Dépendance financière : davantage de femmes selon l’indicateur de l’Insee",
-    "claimMetric": "21 % F / 8 % H",
-    "blogTitle": "Dépendance financière : ce que mesurent les 21 % de femmes et 8 % d’hommes estimés par l’Insee",
-    "blogUrl": "/blog/2026-12-04-dependance-financiere-femmes-hommes-france-2023/",
-    "date": "2026-12-04",
-    "updatedAt": "2026-12-04T12:20:09Z"
   },
   {
     "claimId": "hommes-vih-couverture-traitement-monde-2025",

@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-25-surendettement-femmes-hommes-dossiers-remboursement",
+  "slug": "2026-12-25-surendettement-femmes-hommes-dossiers-remboursement",
+  "status": "published",
+  "language": "fr",
+  "title": "Surendettement : ce que mesure l’écart femmes-hommes dans les dossiers",
+  "description": "La Banque de France analyse les dossiers de surendettement de 2025. Populations, remboursement et limites des comparaisons.",
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T13:07:29Z",
+  "updatedAt": "2026-12-25T13:07:29Z",
+  "topic": {
+    "id": "travail-revenus",
+    "label": "Travail, revenus et conditions d'emploi"
+  },
+  "keywords": [
+    "surendettement femmes hommes Banque de France 2025",
+    "capacité de remboursement écart ajusté",
+    "débiteurs codébiteurs",
+    "dépendance financière et surendettement"
+  ],
+  "relatedClaimIds": [
+    "femmes-dependance-financiere-france-2023"
+  ],
+  "readingMinutes": 3,
+  "summary": "La publication du 23 décembre 2026 invite à distinguer la composition des dossiers et l’analyse statistique du remboursement.",
+  "keyPoints": [
+    "Les femmes représentent près de 55 % des débiteurs et codébiteurs du champ étudié : une part parmi les personnes recensées, pas un taux parmi toutes les femmes.",
+    "Un écart de capacité de remboursement se réduit après ajustement ; une association statistique ne suffit pas à identifier une cause.",
+    "Le surendettement administratif et la dépendance financière au sens de l’Insee correspondent à des indicateurs distincts."
+  ],
+  "sections": [
+    {
+      "heading": "Dossiers déposés et personnes recensées : deux unités différentes",
+      "paragraphs": [
+        "La typologie annuelle de la Banque de France recense 148 013 dépôts en 2025 en France hexagonale, soit 9,8 % de plus qu’en 2024. Ce flux comprend des premiers dépôts et des nouveaux dépôts de personnes déjà passées par la procédure.",
+        "La répartition par sexe repose sur des dossiers traités et compte les débiteurs et codébiteurs, les deux personnes inscrites lorsqu’un dossier est commun. L’annexe A5 distingue explicitement ce champ de celui des dépôts. On ne peut donc pas appliquer la proportion féminine au total annuel des dossiers pour calculer un nombre de femmes.",
+        "Ces données administratives décrivent le recours à une procédure, sans recenser toutes les difficultés financières qui restent hors de celle-ci. Une part dans les dossiers n’est ni la proportion de chaque sexe en difficulté dans la population, ni une mesure de la gravité individuelle des dettes. Les catégories femmes et hommes sont celles de la source, sans mesure des chromosomes."
+      ]
+    },
+    {
+      "heading": "Une comparaison de remboursement sur un champ restreint",
+      "paragraphs": [
+        "Le Bulletin relève des dettes plus élevées chez les hommes seuls, mais des ressources plus faibles chez les femmes seules. Son modèle porte sur les déposants sans codébiteur, dans les dossiers recevables ayant reçu une solution en 2025.",
+        "La capacité de remboursement — les ressources après les dépenses nécessaires — est estimée inférieure de 53 euros mensuels chez les femmes, à département comparable. L’écart passe à 6 euros après ajustement sur l’âge et les situations familiale, professionnelle, patrimoniale et d’endettement. Il n’est plus statistiquement significatif : on ne peut le distinguer de zéro avec le degré de certitude retenu. Cela ne démontre ni l’identité des situations vécues ni l’absence de toute inégalité."
+      ]
+    },
+    {
+      "heading": "Pourquoi la fiche sur l’autonomie financière reste distincte",
+      "paragraphs": [
+        "Le dossier Insee publié le 3 décembre utilise un niveau de vie autonome : une estimation des ressources attribuées à chacun sans leur mise en commun, avec des conventions sur les charges et les enfants. Il classe comme financièrement dépendante une personne sous le seuil retenu dans cette estimation, alors que le niveau de vie de son ménage est au-dessus.",
+        "Ce calcul porte sur les personnes de 25 ans ou plus du champ en France hexagonale, et non sur les seuls usagers d’une procédure de traitement des dettes. Il n’exige pas le dépôt d’un dossier. Les deux approches éclairent des dimensions différentes des ressources ; leurs pourcentages ne sont pas interchangeables et ne permettent pas de relier les mêmes personnes.",
+        "La fiche liée conserve donc ses données et sa date de vérification. La nouvelle publication lui apporte un contexte, sans actualiser son indicateur. Le Bulletin et la typologie reposent sur une même source administrative ; leur présence dans la bibliographie ne vaut pas deux confirmations indépendantes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on dire que 55 % des femmes sont surendettées ?",
+      "answer": "Non. Le dénominateur est la population administrative recensée, pas l’ensemble des femmes en France."
+    },
+    {
+      "question": "L’ajustement statistique établit-il une cause unique ?",
+      "answer": "Non. Comparer des caractéristiques observées ne permet pas d’isoler toutes les causes possibles ni de reconstituer chaque parcours."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Surendettement : pourquoi les femmes sont-elles surreprésentées ?",
+      "publisher": "Banque de France",
+      "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/surendettement-pourquoi-les-femmes-sont-elles-surrepresentees",
+      "date": "23 décembre 2026",
+      "type": "page officielle de publication du Bulletin 267/5"
+    },
+    {
+      "title": "Bulletin 267/5 — analyse et modèle de capacité de remboursement",
+      "publisher": "Banque de France",
+      "url": "https://www.banque-france.fr/system/files/2026-12/BDF267-5_Surendettement_web.pdf",
+      "date": "novembre–décembre 2026 ; mis en ligne le 23 décembre",
+      "type": "étude primaire ; note 2 page 2, pages 5–6, encadré 2 et annexe 2"
+    },
+    {
+      "title": "Typologie du surendettement des ménages — 2025",
+      "publisher": "Banque de France",
+      "url": "https://www.banque-france.fr/system/files/2026-04/Typologie-surendettement-2025.pdf",
+      "date": "édition 2026 ; données 2025",
+      "type": "statistiques administratives et méthode ; repères et annexe A5, page imprimée 51"
+    },
+    {
+      "title": "Dossier sur la dépendance financière — définition et méthodes",
+      "publisher": "Insee",
+      "url": "https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf",
+      "date": "3 décembre 2026 ; données 2023",
+      "type": "étude primaire distincte ; figure 6 et méthodes du niveau de vie autonome"
+    }
+  ],
+  "editorialChecks": {
+    "generatedBy": "veille web assistée par Codex",
+    "model": "codex",
+    "generatedAt": "2026-12-25T13:07:29Z",
+    "requiresHumanReview": false,
+    "reviewedAt": "2026-12-25T13:07:29Z",
+    "reviewNote": "Publication du 23 décembre confirmée par la page officielle ; PDF du Bulletin lu, notamment note 2 page 2, encadré 2 page 6 et annexe 2 page 11 : écart 53 euros avec effets départementaux, puis 6 euros non significatifs ; analyse des déposants sans codébiteur, dossiers recevables ayant reçu une solution en 2025. Les 55 % incluent les codébiteurs et ne sont pas une prévalence dans la population. Total 148 013 non utilisé comme dénominateur sexué. Typologie et annexe A5 vérifiées pour les unités et champs distincts ; formulations familiales divergentes dans le résumé du Bulletin écartées. Pas de nouvelle comparaison reconstituée ni de causalité attribuée au sexe. Sujet absent des 82 articles et 118 fiches. Fiche de dépendance financière relue et reliée pour le contexte seulement : indicateur Insee différent, aucune donnée, source ou date de fiche modifiée ; pas de nouvelle fiche fondée sur le seul écart non significatif du modèle sélectionné. Classement vérifié, conservé : mêmes 118 fiches et priorités internes, mortalité et violences en tête, hommes-esperance-vie première et mpox dernier homme."
+  }
+}

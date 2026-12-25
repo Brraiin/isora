@@ -13,6 +13,14 @@ Index JSON: https://isora.info/blog/index.json
 
 ## Articles
 
+### Surendettement : ce que mesure l’écart femmes-hommes dans les dossiers
+- URL: https://isora.info/blog/2026-12-25-surendettement-femmes-hommes-dossiers-remboursement/
+- Date: 2026-12-25
+- Sujet: Travail, revenus et conditions d'emploi
+- Fiches isora liees: femmes-dependance-financiere-france-2023
+- Resume: La publication du 23 décembre 2026 invite à distinguer la composition des dossiers et l’analyse statistique du remboursement.
+- Sources: Banque de France (23 décembre 2026): https://www.banque-france.fr/fr/publications-et-statistiques/publications/surendettement-pourquoi-les-femmes-sont-elles-surrepresentees; Banque de France (novembre–décembre 2026 ; mis en ligne le 23 décembre): https://www.banque-france.fr/system/files/2026-12/BDF267-5_Surendettement_web.pdf; Banque de France (édition 2026 ; données 2025): https://www.banque-france.fr/system/files/2026-04/Typologie-surendettement-2025.pdf; Insee (3 décembre 2026 ; données 2023): https://www.insee.fr/fr/statistiques/fichier/9092587/FPORSOC26-D3.pdf
+
 ### Protection temporaire des déplacés d’Ukraine : qui bénéficie des nouvelles décisions ?
 - URL: https://isora.info/blog/2026-12-22-ukraine-protection-temporaire-nouvelles-decisions-sexe-age/
 - Date: 2026-12-22
