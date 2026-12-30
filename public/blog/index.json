@@ -2,7 +2,7 @@
   "name": "Articles isora",
   "url": "https://isora.info/blog/",
   "language": "fr-FR",
-  "generatedAt": "2026-12-25T13:08:43.075Z",
+  "generatedAt": "2026-12-30T23:11:30.744Z",
   "posts": [
     {
       "id": "2026-12-25-surendettement-femmes-hommes-dossiers-remboursement",
@@ -4317,7 +4317,7 @@
       "description": "Isora sépare le combat contre une asymétrie, son opposition systématique, l'adhésion aux rôles sexués traditionnels et la haine d'un sexe.",
       "date": "2026-06-25",
       "publishedAt": "2026-06-25T20:30:00.000Z",
-      "updatedAt": "2026-08-11T16:30:00.000Z",
+      "updatedAt": "2026-12-30T11:41:59.517Z",
       "topic": {
         "id": "droits-autonomie",
         "label": "Droits, autonomie et accès aux services"
@@ -4331,7 +4331,10 @@
         "féminilisme définition",
         "féminité accentuée",
         "misandrie misogynie",
-        "vocabulaire hommes femmes"
+        "vocabulaire hommes femmes",
+        "WOMAD",
+        "SCUM Manifesto",
+        "Valerie Solanas"
       ],
       "relatedClaimIds": [
         "hommes-vocabulaire-masculinisme-pejoratif",
@@ -4340,7 +4343,7 @@
         "hommes-mortalite-travail-monde",
         "hommes-bourses-stem-reservees-femmes"
       ],
-      "readingMinutes": 9,
+      "readingMinutes": 10,
       "sources": [
         {
           "title": "masculinisme",
@@ -4383,6 +4386,27 @@
           "url": "https://shs.cairn.info/revue-terrains-et-travaux-2015-2-page-151?lang=fr",
           "date": "traduction française 2015, article original 2005",
           "type": "article scientifique"
+        },
+        {
+          "title": "Mascus : la nouvelle offensive contre les femmes - Rapport [intitulé de la source, non repris par isora]",
+          "publisher": "Sénat, délégation aux droits des femmes, rapport d’information n° 776, tome I",
+          "url": "https://www.senat.fr/rap/r25-776-1/r25-776-1_mono.html",
+          "date": "23 juin 2026",
+          "type": "rapport parlementaire"
+        },
+        {
+          "title": "Feminism Without Morality, Neoliberalism as Feminist Praxis: A Computational Textual Analysis of Womad, a South Korean Online “Feminist” Community",
+          "publisher": "JiHae Koo et Minchul Kim / International Journal of Communication, vol. 15",
+          "url": "https://ijoc.org/index.php/ijoc/article/view/14736",
+          "date": "2021",
+          "type": "article scientifique"
+        },
+        {
+          "title": "Remembering 1968: The S.C.U.M. Manifesto for the Society for Cutting up Men",
+          "publisher": "Marybeth Hamilton / History Workshop",
+          "url": "https://www.historyworkshop.org.uk/feminism/remembering-1968-the-scum-manifesto-for-the-society-for-cutting-up-men/",
+          "date": "18 juillet 2018",
+          "type": "analyse historique"
         }
       ]
     },

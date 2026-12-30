@@ -92,7 +92,7 @@ export const lexiconEntries: LexiconEntry[] = [
     category: "repere",
     definition: "Combat contre les asymétries en défaveur des filles et des femmes.",
     detail:
-      "Dans isora, le terme désigne un mouvement ou une position centrée sur les droits, risques, violences, représentations ou conséquences défavorables aux filles et aux femmes. Il ne décrit à lui seul ni une opinion sur les hommes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être féministe et masculiniste selon les asymétries qu'elle défend.",
+      "Dans isora, le terme désigne un mouvement ou une position centrée sur les droits, risques, violences, représentations ou conséquences défavorables aux filles et aux femmes. Il ne décrit à lui seul ni une opinion sur les hommes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être féministe et masculiniste selon les asymétries qu’elle combat.",
     forms: {
       fr: ["féminisme", "féministe", "féministes"],
       en: ["feminism", "feminist", "feminists"],
@@ -106,7 +106,7 @@ export const lexiconEntries: LexiconEntry[] = [
     category: "repere",
     definition: "Combat contre les asymétries en défaveur des garçons et des hommes.",
     detail:
-      "Dans isora, ce repère sert à nommer la défense factuelle et pacifique des vulnérabilités masculines. Il ne décrit à lui seul ni une opinion sur les femmes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être masculiniste et féministe selon les asymétries qu'elle défend. Lorsqu'un dictionnaire, un média ou un rapport public emploie masculinisme pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, isora conserve le titre exact pour la traçabilité mais ne reprend pas cette qualification à son compte : chaque élément est reclassé séparément selon son contenu observable.",
+      "Dans isora, ce repère sert à nommer la défense pacifique des garçons et des hommes face aux asymétries documentées. Il ne décrit à lui seul ni une opinion sur les femmes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être masculiniste et féministe selon les asymétries qu’elle combat. Lorsqu'un dictionnaire, un média ou un rapport public emploie masculinisme pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, isora conserve le titre exact pour la traçabilité mais ne reprend pas cette qualification à son compte : chaque élément est reclassé séparément selon son contenu observable.",
     forms: {
       fr: ["masculinisme", "masculiniste", "masculinistes"],
       en: ["masculinism", "masculinist", "masculinists"],
@@ -194,7 +194,7 @@ export const lexiconEntries: LexiconEntry[] = [
     category: "haine",
     definition: "Haine ou mépris des femmes.",
     detail:
-      "La misogynie décrit une hostilité envers les femmes comme groupe. Elle peut être exprimée par des hommes ou par des femmes. Elle n'est pas synonyme de masculinisme au sens d'une défense factuelle des asymétries défavorables aux hommes.",
+      "La misogynie décrit une hostilité envers les femmes comme groupe. Elle peut être exprimée par des hommes ou par des femmes. Elle n'est pas synonyme de masculinisme au sens que lui donne isora.",
     forms: {
       fr: ["misogynie", "misogyne", "misogynes"],
       en: ["misogyny", "misogynist", "misogynists"],

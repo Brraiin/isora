@@ -63,6 +63,17 @@ export function latestEditorialDate(...values) {
   return dates.length > 0 ? dates.reduce((latest, date) => date > latest ? date : latest) : null;
 }
 
+/** An article-only revision must not refresh banners on unrelated linked claims. */
+export function getLinkedClaimsUpdatedAt(post) {
+  const linked = post.editorialChecks?.linkedClaimsUpdatedAt;
+  if (linked === undefined) return post.updatedAt;
+  const day = parseEditorialDate(linked);
+  if (!day || day < parseEditorialDate(post.publishedAt) || day > parseEditorialDate(post.updatedAt)) {
+    throw new Error(`Date de mise à jour des fiches liées invalide pour ${post.slug}`);
+  }
+  return linked;
+}
+
 /** Use claim verification and rendered update dates, independently of build time. */
 export function getClaimModifiedDate(claim, updates = []) {
   return latestEditorialDate(

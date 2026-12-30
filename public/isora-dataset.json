@@ -2,7 +2,7 @@
   "name": "isora - référentiel des asymétries documentées selon le sexe",
   "url": "https://isora.info",
   "methodUrl": "https://isora.info/methode/",
-  "generatedAt": "2026-12-25T13:08:42.905Z",
+  "generatedAt": "2026-12-30T23:11:30.532Z",
   "language": "fr",
   "sourceLanguage": "fr",
   "license": "Sources externes citees fiche par fiche; donnees editoriales isora consultables avec attribution.",
@@ -165,6 +165,8 @@
     "ménopause",
     "mésothéliome",
     "métiers dangereux",
+    "misandrie",
+    "misogynie",
     "mobilité",
     "mobilité interne",
     "monde",
@@ -299,7 +301,7 @@
         "term": "Féminisme",
         "category": "repere",
         "definition": "Combat contre les asymétries en défaveur des filles et des femmes.",
-        "detail": "Dans isora, le terme désigne un mouvement ou une position centrée sur les droits, risques, violences, représentations ou conséquences défavorables aux filles et aux femmes. Il ne décrit à lui seul ni une opinion sur les hommes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être féministe et masculiniste selon les asymétries qu'elle défend.",
+        "detail": "Dans isora, le terme désigne un mouvement ou une position centrée sur les droits, risques, violences, représentations ou conséquences défavorables aux filles et aux femmes. Il ne décrit à lui seul ni une opinion sur les hommes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être féministe et masculiniste selon les asymétries qu’elle combat.",
         "forms": {
           "fr": [
             "féminisme",
@@ -335,7 +337,7 @@
         "term": "Masculinisme",
         "category": "repere",
         "definition": "Combat contre les asymétries en défaveur des garçons et des hommes.",
-        "detail": "Dans isora, ce repère sert à nommer la défense factuelle et pacifique des vulnérabilités masculines. Il ne décrit à lui seul ni une opinion sur les femmes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être masculiniste et féministe selon les asymétries qu'elle défend. Lorsqu'un dictionnaire, un média ou un rapport public emploie masculinisme pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, isora conserve le titre exact pour la traçabilité mais ne reprend pas cette qualification à son compte : chaque élément est reclassé séparément selon son contenu observable.",
+        "detail": "Dans isora, ce repère sert à nommer la défense pacifique des garçons et des hommes face aux asymétries documentées. Il ne décrit à lui seul ni une opinion sur les femmes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être masculiniste et féministe selon les asymétries qu’elle combat. Lorsqu'un dictionnaire, un média ou un rapport public emploie masculinisme pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, isora conserve le titre exact pour la traçabilité mais ne reprend pas cette qualification à son compte : chaque élément est reclassé séparément selon son contenu observable.",
         "forms": {
           "fr": [
             "masculinisme",
@@ -554,7 +556,7 @@
         "term": "Misogynie",
         "category": "haine",
         "definition": "Haine ou mépris des femmes.",
-        "detail": "La misogynie décrit une hostilité envers les femmes comme groupe. Elle peut être exprimée par des hommes ou par des femmes. Elle n'est pas synonyme de masculinisme au sens d'une défense factuelle des asymétries défavorables aux hommes.",
+        "detail": "La misogynie décrit une hostilité envers les femmes comme groupe. Elle peut être exprimée par des hommes ou par des femmes. Elle n'est pas synonyme de masculinisme au sens que lui donne isora.",
         "forms": {
           "fr": [
             "misogynie",
@@ -3530,8 +3532,8 @@
       "angle": "perception",
       "domain": "Droits",
       "metric": "4 axes",
-      "summary": "Isora emploie masculinisme pour le combat factuel et pacifique contre les asymétries en défaveur des garçons et des hommes. Lorsqu'une source utilise ce mot pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, le site conserve son intitulé exact pour la traçabilité mais ne reprend pas cette qualification à son compte. L'opposition de principe ou la disqualification systématique de ce combat pacifique relève de l'antimasculinisme. Chaque élément est classé séparément selon son contenu observable.",
-      "nuance": "Mise à jour du 11 août 2026 : Isora sépare quatre axes indépendants. Combat : féminisme pour les asymétries en défaveur des filles et des femmes; masculinisme pour celles en défaveur des garçons et des hommes. Opposition de principe ou disqualification systématique : antiféminisme et antimasculinisme. Normes de rôles traditionnels : virilisme et féminilisme. Hostilité : misandrie et misogynie. Le titre ou la citation d'une source reste exact, mais son vocabulaire ne détermine pas la qualification d'Isora. Chaque qualification exige un contenu observable distinct, et un désaccord avec une statistique, une méthode ou une revendication précise ne suffit pas. Une revendication masculine pacifique ne doit jamais être assimilée à l'antiféminisme, au virilisme, à la misogynie ou à la violence par simple association.",
+      "summary": "Pour isora, le masculinisme désigne le combat pacifique contre les asymétries en défaveur des garçons et des hommes. L’Office québécois de la langue française regroupe sous ce mot les mouvements qui concernent la condition masculine, tout en signalant une connotation péjorative. Dans son rapport de 2026, le Sénat français emploie le même terme pour désigner une forme politisée de misogynie et d’antiféminisme. Ces trois définitions couvrent des réalités différentes.",
+      "nuance": "Mise à jour du 31 décembre 2026 sur les différences de sens entre la fiche québécoise et le rapport du Sénat. Le lexique d’isora distingue l’objet du combat (féminisme ou masculinisme), son rejet de principe (antiféminisme ou antimasculinisme), la prescription de rôles traditionnels (virilisme ou féminilisme) et l’hostilité envers un sexe (misandrie ou misogynie). Défendre les femmes ne suffit pas à établir la misandrie, pas plus que défendre les hommes ne suffit à établir la misogynie. Contester une mesure précise ne signifie pas rejeter un combat. Ces sources documentent des usages du vocabulaire sans mesurer la fréquence de ces attitudes.",
       "tags": [
         "vocabulaire",
         "masculinisme",
@@ -3540,6 +3542,8 @@
         "antimasculinisme",
         "virilisme",
         "féminilisme",
+        "misandrie",
+        "misogynie",
         "dictionnaires",
         "représentations"
       ],
@@ -3551,11 +3555,11 @@
       "sourcePopulation": "Matériau examiné par les sources : entrées de dictionnaires et de terminologie pour les mots français masculinisme, féminisme, misogyne et misandre, rapports publics 2026 du HCE et du Sénat, et travaux de sciences sociales sur la virilité, la masculinité hégémonique et la féminité accentuée. Ces sources ne mesurent pas les chromosomes.",
       "libelle_source": "Matériau examiné par les sources : entrées de dictionnaires et de terminologie pour les mots français masculinisme, féminisme, misogyne et misandre, rapports publics 2026 du HCE et du Sénat, et travaux de sciences sociales sur la virilité, la masculinité hégémonique et la féminité accentuée. Ces sources ne mesurent pas les chromosomes.",
       "mesure_chromosomes": false,
-      "date_consultation": "11 août 2026",
+      "date_consultation": "31 décembre 2026",
       "legalType": "lexicographie et représentations publiques",
       "translationStatus": "source-language",
       "confidence": "forte",
-      "lastChecked": "11 août 2026",
+      "lastChecked": "31 décembre 2026",
       "source": {
         "label": "Grand dictionnaire terminologique - masculinisme",
         "publisher": "Office québécois de la langue française / Grand dictionnaire terminologique",

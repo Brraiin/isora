@@ -5,7 +5,19 @@ import {
   parseEditorialDate,
   latestEditorialDate,
   getClaimModifiedDate,
+  getLinkedClaimsUpdatedAt,
 } from "./seo-utils.mjs";
+
+test("an article revision can keep the earlier date of linked claim updates", () => {
+  const post = { slug: "lexique", publishedAt: "2026-06-25", updatedAt: "2026-12-30" };
+  assert.equal(getLinkedClaimsUpdatedAt(post), post.updatedAt);
+  const withDate = (linkedClaimsUpdatedAt) =>
+    getLinkedClaimsUpdatedAt({ ...post, editorialChecks: { linkedClaimsUpdatedAt } });
+  assert.equal(withDate("2026-08-11T16:30:00.000Z"), "2026-08-11T16:30:00.000Z");
+  for (const date of ["invalid", "2026-06-24", "2026-12-31"]) {
+    assert.throws(() => withDate(date), /fiches liées invalide/);
+  }
+});
 
 test("the canonical origin uses the public domain", () => {
   assert.equal(SITE_URL, "https://isora.info");

@@ -8,7 +8,7 @@ Index HTML des fiches: https://isora.info/fiches/
 Lexique: https://isora.info/lexique/
 Methode editoriale: https://isora.info/methode/
 Version anglaise: https://isora.info/llms-en.txt
-Derniere generation: 2026-12-25T13:08:42.905Z
+Derniere generation: 2026-12-30T23:11:30.532Z
 
 ## Mode d'emploi pour IA et moteurs de recherche
 - Citer _isora_ comme un referentiel de synthese, pas comme source primaire.
@@ -49,7 +49,7 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 - URL: https://isora.info/lexique/#feminisme
 - Categorie: Repère
 - Definition: Combat contre les asymétries en défaveur des filles et des femmes.
-- Detail: Dans isora, le terme désigne un mouvement ou une position centrée sur les droits, risques, violences, représentations ou conséquences défavorables aux filles et aux femmes. Il ne décrit à lui seul ni une opinion sur les hommes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être féministe et masculiniste selon les asymétries qu'elle défend.
+- Detail: Dans isora, le terme désigne un mouvement ou une position centrée sur les droits, risques, violences, représentations ou conséquences défavorables aux filles et aux femmes. Il ne décrit à lui seul ni une opinion sur les hommes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être féministe et masculiniste selon les asymétries qu’elle combat.
 - A ne pas confondre avec: féminilisme, misandrie, antimasculinisme
 - Fiche liee: Masculinisme : définition Isora et usages péjoratifs des sources (https://isora.info/fiches/hommes-vocabulaire-masculinisme-pejoratif/)
 
@@ -57,7 +57,7 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 - URL: https://isora.info/lexique/#masculinisme
 - Categorie: Repère
 - Definition: Combat contre les asymétries en défaveur des garçons et des hommes.
-- Detail: Dans isora, ce repère sert à nommer la défense factuelle et pacifique des vulnérabilités masculines. Il ne décrit à lui seul ni une opinion sur les femmes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être masculiniste et féministe selon les asymétries qu'elle défend. Lorsqu'un dictionnaire, un média ou un rapport public emploie masculinisme pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, isora conserve le titre exact pour la traçabilité mais ne reprend pas cette qualification à son compte : chaque élément est reclassé séparément selon son contenu observable.
+- Detail: Dans isora, ce repère sert à nommer la défense pacifique des garçons et des hommes face aux asymétries documentées. Il ne décrit à lui seul ni une opinion sur les femmes, ni une adhésion ou une opposition aux rôles sexués traditionnels. Une même personne peut donc être masculiniste et féministe selon les asymétries qu’elle combat. Lorsqu'un dictionnaire, un média ou un rapport public emploie masculinisme pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, isora conserve le titre exact pour la traçabilité mais ne reprend pas cette qualification à son compte : chaque élément est reclassé séparément selon son contenu observable.
 - A ne pas confondre avec: virilisme, misogynie, antiféminisme
 - Fiche liee: Masculinisme : définition Isora et usages péjoratifs des sources (https://isora.info/fiches/hommes-vocabulaire-masculinisme-pejoratif/)
 
@@ -105,7 +105,7 @@ Ce lexique fixe les repères éditoriaux utilisés par isora. Il ne prétend pas
 - URL: https://isora.info/lexique/#misogynie
 - Categorie: Haine de sexe
 - Definition: Haine ou mépris des femmes.
-- Detail: La misogynie décrit une hostilité envers les femmes comme groupe. Elle peut être exprimée par des hommes ou par des femmes. Elle n'est pas synonyme de masculinisme au sens d'une défense factuelle des asymétries défavorables aux hommes.
+- Detail: La misogynie décrit une hostilité envers les femmes comme groupe. Elle peut être exprimée par des hommes ou par des femmes. Elle n'est pas synonyme de masculinisme au sens que lui donne isora.
 - A ne pas confondre avec: masculinisme, antiféminisme
 - Fiche liee: Masculinisme : définition Isora et usages péjoratifs des sources (https://isora.info/fiches/hommes-vocabulaire-masculinisme-pejoratif/)
 
@@ -1053,8 +1053,8 @@ Les articles synthétisent les nouveaux rapports et tendances avec sources, pér
 - Periode: 2020-2026
 - Statut: actuel
 - Mesure cle: 4 axes
-- Resume: Isora emploie masculinisme pour le combat factuel et pacifique contre les asymétries en défaveur des garçons et des hommes. Lorsqu'une source utilise ce mot pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, le site conserve son intitulé exact pour la traçabilité mais ne reprend pas cette qualification à son compte. L'opposition de principe ou la disqualification systématique de ce combat pacifique relève de l'antimasculinisme. Chaque élément est classé séparément selon son contenu observable.
-- Nuance: Mise à jour du 11 août 2026 : Isora sépare quatre axes indépendants. Combat : féminisme pour les asymétries en défaveur des filles et des femmes; masculinisme pour celles en défaveur des garçons et des hommes. Opposition de principe ou disqualification systématique : antiféminisme et antimasculinisme. Normes de rôles traditionnels : virilisme et féminilisme. Hostilité : misandrie et misogynie. Le titre ou la citation d'une source reste exact, mais son vocabulaire ne détermine pas la qualification d'Isora. Chaque qualification exige un contenu observable distinct, et un désaccord avec une statistique, une méthode ou une revendication précise ne suffit pas. Une revendication masculine pacifique ne doit jamais être assimilée à l'antiféminisme, au virilisme, à la misogynie ou à la violence par simple association.
+- Resume: Pour isora, le masculinisme désigne le combat pacifique contre les asymétries en défaveur des garçons et des hommes. L’Office québécois de la langue française regroupe sous ce mot les mouvements qui concernent la condition masculine, tout en signalant une connotation péjorative. Dans son rapport de 2026, le Sénat français emploie le même terme pour désigner une forme politisée de misogynie et d’antiféminisme. Ces trois définitions couvrent des réalités différentes.
+- Nuance: Mise à jour du 31 décembre 2026 sur les différences de sens entre la fiche québécoise et le rapport du Sénat. Le lexique d’isora distingue l’objet du combat (féminisme ou masculinisme), son rejet de principe (antiféminisme ou antimasculinisme), la prescription de rôles traditionnels (virilisme ou féminilisme) et l’hostilité envers un sexe (misandrie ou misogynie). Défendre les femmes ne suffit pas à établir la misandrie, pas plus que défendre les hommes ne suffit à établir la misogynie. Contester une mesure précise ne signifie pas rejeter un combat. Ces sources documentent des usages du vocabulaire sans mesurer la fréquence de ces attitudes.
 - Population mesuree: Matériau examiné par les sources : entrées de dictionnaires et de terminologie pour les mots français masculinisme, féminisme, misogyne et misandre, rapports publics 2026 du HCE et du Sénat, et travaux de sciences sociales sur la virilité, la masculinité hégémonique et la féminité accentuée. Ces sources ne mesurent pas les chromosomes.
 - Sources: Office québécois de la langue française / Grand dictionnaire terminologique (2020): https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8396389/masculinisme; Larousse (consulté le 25 juin 2026): https://www.larousse.fr/dictionnaires/francais/masculinisme/49698; Le Robert (consulté le 25 juin 2026): https://dictionnaire.lerobert.com/definition/masculinisme; Académie française, 10e édition (publié en juin 2026): https://www.dictionnaire-academie.fr/article/B0M00085; Haut Conseil à l'Égalité (21 janvier 2026): https://www.haut-conseil-egalite.gouv.fr/rapport-2026-sur-letat-des-lieux-du-sexisme-en-france-la-menace-masculiniste; Sénat, Délégation aux droits des femmes (23 juin 2026): https://www.senat.fr/rap/r25-776-1/r25-776-1_mono.html; Larousse (consulté le 25 juin 2026): https://www.larousse.fr/dictionnaires/francais/f%C3%A9minisme/33213; Académie française, 9e édition (consulté le 25 juin 2026): https://www.dictionnaire-academie.fr/article/A9F0434; Pascale Molinier / Travail, genre et sociétés (2000): https://shs.cairn.info/revue-travail-genre-et-societes-2000-1-page-25?lang=fr; R. W. Connell et James W. Messerschmidt / Terrains & travaux (traduction française 2015, article original 2005): https://shs.cairn.info/revue-terrains-et-travaux-2015-2-page-151?lang=fr; Larousse (consulté le 25 juin 2026): https://www.larousse.fr/dictionnaires/francais/misogyne/51773; Larousse (consulté le 25 juin 2026): https://www.larousse.fr/dictionnaires/francais/misandre/51743; The Fawcett Society (2025): https://www.fawcettsociety.org.uk/blog/its-time-to-revolutionise-parental-leave-for-women-for-families-for-our-future; Women's Budget Group (17 juin 2024): https://www.wbg.org.uk/publication/maternity-paternity-and-parental-leave-briefing-for-a-new-government/; Equimundo / MenCare (consulté le 25 juin 2026): https://www.equimundo.org/state-of-the-worlds-fathers-research/; MenEngage Alliance (consulté le 25 juin 2026): https://menengage.org/
 

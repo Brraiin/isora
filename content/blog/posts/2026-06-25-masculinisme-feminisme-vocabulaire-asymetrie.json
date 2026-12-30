@@ -7,7 +7,7 @@
   "description": "Isora sépare le combat contre une asymétrie, son opposition systématique, l'adhésion aux rôles sexués traditionnels et la haine d'un sexe.",
   "date": "2026-06-25",
   "publishedAt": "2026-06-25T20:30:00.000Z",
-  "updatedAt": "2026-08-11T16:30:00.000Z",
+  "updatedAt": "2026-12-30T11:41:59.517Z",
   "topic": {
     "id": "droits-autonomie",
     "label": "Droits, autonomie et accès aux services"
@@ -21,7 +21,10 @@
     "féminilisme définition",
     "féminité accentuée",
     "misandrie misogynie",
-    "vocabulaire hommes femmes"
+    "vocabulaire hommes femmes",
+    "WOMAD",
+    "SCUM Manifesto",
+    "Valerie Solanas"
   ],
   "relatedClaimIds": [
     "hommes-vocabulaire-masculinisme-pejoratif",
@@ -30,18 +33,18 @@
     "hommes-mortalite-travail-monde",
     "hommes-bourses-stem-reservees-femmes"
   ],
-  "readingMinutes": 9,
-  "summary": "Isora adopte des définitions éditoriales fondées sur l'objet de chaque position. Le féminisme combat les asymétries en défaveur des filles et des femmes; le masculinisme combat celles en défaveur des garçons et des hommes. L'antiféminisme et l'antimasculinisme désignent l'opposition de principe ou la disqualification systématique de ces combats pacifiques, pas une critique ponctuelle. Le virilisme et le féminilisme prescrivent des rôles sexués traditionnels. La misandrie et la misogynie restent les mots de la haine ou du mépris fondé sur le sexe.",
+  "readingMinutes": 10,
+  "summary": "Comment distinguer la défense des droits d’un sexe de l’hostilité envers l’autre ? Le lexique d’isora sépare quatre questions. Qui cherche-t-on à défendre ? À quel combat s’oppose-t-on ? Quels rôles attend-on des femmes ou des hommes ? Les propos expriment-ils de la haine ou du mépris ? Les usages du mot « masculinisme », les messages du forum WOMAD et le SCUM Manifesto de Valerie Solanas illustrent l’intérêt de ces distinctions.",
   "keyPoints": [
     "Féminisme et masculinisme sont définis par le groupe dont les asymétries défavorables constituent l'objet du combat.",
-    "Une personne peut être à la fois féministe et masculiniste; aucune fréquence de recoupement n'est présumée.",
+    "Une même personne peut défendre à la fois les droits des femmes et ceux des hommes.",
     "L'antiféminisme et l'antimasculinisme désignent l'opposition de principe ou la disqualification systématique, respectivement, des combats féministes et masculinistes pacifiques.",
     "Contester une statistique, une méthode, une mesure ou une revendication précise ne suffit pas à caractériser l'antiféminisme ou l'antimasculinisme.",
     "Le virilisme prescrit ou hiérarchise des rôles masculins traditionnels; il n'est pas synonyme de masculinisme.",
     "Féminilisme est un néologisme éditorial d'isora pour la prescription des rôles féminins traditionnels; il n'est pas synonyme de féminisme.",
     "Le simple goût personnel pour une apparence féminine, une attitude virile ou un geste galant ne suffit pas : virilisme et féminilisme commencent lorsque ces choix deviennent des attentes fondées sur le sexe.",
-    "Misandrie et misogynie désignent respectivement la haine ou le mépris des hommes et des femmes; ces notions forment un troisième axe indépendant.",
-    "Quand une source emploie masculinisme dans un sens péjoratif, Isora conserve son intitulé pour la traçabilité sans reprendre cette qualification à son compte. Le contenu est reclassé séparément en antiféminisme, virilisme, misogynie, violence ou misandrie lorsqu'un élément observable l'établit. Une disqualification systématique du masculinisme pacifique est qualifiée d'antimasculinisme."
+    "Le quatrième axe concerne l’hostilité. La misandrie désigne la haine ou le mépris des hommes. La misogynie désigne la haine ou le mépris des femmes.",
+    "Le sens de « masculinisme » varie selon les sources. Pour comprendre un texte, il faut identifier le sens retenu par son auteur et les faits qu’il décrit."
   ],
   "sections": [
     {
@@ -88,12 +91,20 @@
       ]
     },
     {
-      "heading": "Lire les sources sans adopter leur amalgame",
+      "heading": "Quel sens les sources donnent-elles au mot « masculinisme » ?",
       "paragraphs": [
-        "Le choix d'isora ne change pas automatiquement l'usage dominant. L'Académie française définit actuellement le masculinisme comme un mouvement qui voit les avancées du féminisme comme une menace et qui valorise un homme viril et dominateur. Le HCE emploie également le mot pour une forme structurée d'antiféminisme. L'OQLF retient une définition plus large liée à la condition masculine, tout en signalant une connotation péjorative.",
-        "Isora conserve le titre exact de ces documents et les citations verbatim, car les modifier falsifierait la source. En revanche, leur vocabulaire n'impose pas celui du site. Une opposition au féminisme est classée comme antiféminisme; la prescription d'un homme viril et dominateur comme virilisme; la haine ou le mépris des femmes comme misogynie; une menace ou une violence comme l'acte précis qui est documenté.",
-        "Une revendication pacifique contre une asymétrie défavorable aux hommes reste du masculinisme au sens d'isora. Elle ne devient ni viriliste, ni misogyne, ni violente parce qu'un rapport, un gouvernement ou un média l'associe à ces catégories. Une telle assimilation peut constituer une disqualification sexiste ou une violence lexicale lorsqu'elle efface la revendication à cause du sexe qu'elle défend; cette qualification éditoriale ne doit pas être confondue avec une infraction pénale automatiquement établie.",
-        "La divergence constitue donc une asymétrie de vocabulaire documentable. Isora n'attribue pas automatiquement une intention misandre à l'auteur d'une source : il sépare les données mesurées, l'interprétation de la source et sa propre qualification fondée sur le contenu observable."
+        "Dans sa fiche de 2020, l’Office québécois de la langue française (OQLF) regroupe sous ce terme les mouvements sociaux qui concernent la condition masculine. Il mentionne aussi bien les droits parentaux que la défense de rôles masculins traditionnels. Il signale une connotation péjorative, y compris pour cette définition large.",
+        "En France, l’Académie française décrit en 2026 un mouvement qui perçoit les avancées du féminisme comme une menace. Le Haut Conseil à l’égalité et le Sénat étudient des courants antiféministes. Les rapporteures du Sénat emploient « masculinisme » pour désigner une forme politisée de misogynie et d’antiféminisme. Il s’agit du vocabulaire de ces sources, distinct de la définition retenue par isora.",
+        "Le rapport cite aussi le Parquet national antiterroriste. Parmi les courants étudiés, seuls des extrémistes de la mouvance incel remplissaient alors, selon le parquet, les critères permettant de qualifier leurs actes de terroristes. Le terme incel vient de l’anglais involuntary celibate, qui signifie « célibataire involontaire ». Cette appréciation porte sur les cas examinés. Elle ne s’étend ni à toutes les personnes en situation de célibat involontaire ni à la défense pacifique des droits des hommes.",
+        "Chez isora, une demande de places d’hébergement pour des hommes victimes de violences relève de la défense de leurs droits. Pour y voir de la misogynie, il faudrait relever dans les propos une marque de haine ou de mépris envers les femmes. Cette exigence de preuve vaut aussi pour la misandrie."
+      ]
+    },
+    {
+      "heading": "Que peut-on conclure d’un message ou d’un manifeste ?",
+      "paragraphs": [
+        "En Corée du Sud, JiHae Koo et Minchul Kim ont étudié les publications du forum WOMAD du 1er mai au 31 août 2018. Après traitement des textes, leur analyse thématique porte sur 20 419 documents. Dans certains messages, des internautes imaginent des violences contre des hommes identifiables. Les chercheurs qualifient certains de ces propos de misandres. Le nombre de documents étudiés ne correspond ni à un nombre de menaces ni à un nombre de victimes.",
+        "Aux États-Unis, le SCUM Manifesto de Valerie Solanas, diffusé dès 1967, évoque la destruction du sexe masculin. L’historienne Marybeth Hamilton rappelle que Solanas était la seule membre de l’organisation décrite dans le manifeste. Elle retrace aussi la façon dont certaines militantes féministes ont lu et discuté ce texte.",
+        "Ces deux sources permettent d’examiner des propos précis. Elles ne mesurent ni la fréquence de la misandrie dans les mouvements féministes ni le nombre de passages à l’acte. Le même principe s’applique à un message misogyne publié sur un forum consacré aux difficultés des hommes."
       ]
     },
     {
@@ -140,7 +151,7 @@
     },
     {
       "question": "Pourquoi isora n'utilise-t-il pas simplement les définitions des dictionnaires ?",
-      "answer": "Le site documente ces définitions mais adopte un lexique éditorial pour séparer l'objet d'un combat, les normes de rôles et la haine d'un sexe. Le titre exact d'une source est conservé, puis son contenu est requalifié selon les faits observables. Une revendication masculine pacifique n'est jamais assimilée au virilisme, à la misogynie ou à la violence sans preuve."
+      "answer": "Les dictionnaires décrivent plusieurs usages. Le lexique d’isora distingue l’objet du combat, l’opposition de principe à ce combat, les rôles prescrits et l’hostilité envers un sexe. Le site conserve les titres et les citations des sources. Il examine ensuite séparément les propos et les actes documentés."
     }
   ],
   "sources": [
@@ -185,12 +196,34 @@
       "url": "https://shs.cairn.info/revue-terrains-et-travaux-2015-2-page-151?lang=fr",
       "date": "traduction française 2015, article original 2005",
       "type": "article scientifique"
+    },
+    {
+      "title": "Mascus : la nouvelle offensive contre les femmes - Rapport [intitulé de la source, non repris par isora]",
+      "publisher": "Sénat, délégation aux droits des femmes, rapport d’information n° 776, tome I",
+      "url": "https://www.senat.fr/rap/r25-776-1/r25-776-1_mono.html",
+      "date": "23 juin 2026",
+      "type": "rapport parlementaire"
+    },
+    {
+      "title": "Feminism Without Morality, Neoliberalism as Feminist Praxis: A Computational Textual Analysis of Womad, a South Korean Online “Feminist” Community",
+      "publisher": "JiHae Koo et Minchul Kim / International Journal of Communication, vol. 15",
+      "url": "https://ijoc.org/index.php/ijoc/article/view/14736",
+      "date": "2021",
+      "type": "article scientifique"
+    },
+    {
+      "title": "Remembering 1968: The S.C.U.M. Manifesto for the Society for Cutting up Men",
+      "publisher": "Marybeth Hamilton / History Workshop",
+      "url": "https://www.historyworkshop.org.uk/feminism/remembering-1968-the-scum-manifesto-for-the-society-for-cutting-up-men/",
+      "date": "18 juillet 2018",
+      "type": "analyse historique"
     }
   ],
   "editorialChecks": {
     "generatedBy": "mise à jour éditoriale Codex",
     "model": "codex",
-    "generatedAt": "2026-08-11T16:30:00.000Z",
-    "requiresHumanReview": false
+    "generatedAt": "2026-12-30T11:41:59.517Z",
+    "requiresHumanReview": false,
+    "linkedClaimsUpdatedAt": "2026-08-11T16:30:00.000Z"
   }
 }

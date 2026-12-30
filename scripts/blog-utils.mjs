@@ -451,6 +451,7 @@ function renderCss() {
       .post-card-featured .post-card-action { grid-column: auto; }
     }
     @media (max-width: 840px) {
+      .lexicon-term::after { position: fixed; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
       .hero-inner,
       .blog-toolbar,
       .featured-grid { grid-template-columns: 1fr; }

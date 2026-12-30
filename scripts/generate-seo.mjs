@@ -15,7 +15,7 @@ import {
 } from "./blog-utils.mjs";
 import { renderFaviconLinks } from "./favicon-links.mjs";
 import { renderStaticHeader, renderStaticHeaderCss } from "./static-header.mjs";
-import { SITE_URL, getClaimModifiedDate, latestEditorialDate } from "./seo-utils.mjs";
+import { SITE_URL, getClaimModifiedDate, getLinkedClaimsUpdatedAt, latestEditorialDate } from "./seo-utils.mjs";
 import { renderEditorialMethodHtml } from "./editorial-method.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -221,7 +221,7 @@ function buildHomeBlogUpdates() {
         blogTitle: post.title,
         blogUrl: `/blog/${post.slug}/`,
         date: post.date,
-        updatedAt: post.updatedAt,
+        updatedAt: getLinkedClaimsUpdatedAt(post),
       };
       const current = updatesByClaimId.get(claimId);
 
@@ -679,6 +679,7 @@ function renderClaimCss() {
     .term-links a { font-size: 0.92rem; font-weight: 850; }
     .method { border-top: 1px solid #d8d8d0; padding: 28px 0 42px; color: #555; line-height: 1.65; }
     @media (max-width: 860px) {
+      .lexicon-term::after { position: fixed; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
       main, .index-grid, .lexicon-grid { grid-template-columns: 1fr; }
       .hero-inner { padding: 42px 0 34px; }
       aside { position: static; }
@@ -1312,7 +1313,7 @@ const sitemapEntries = [
   },
   {
     loc: `${siteUrl}/lexique/`,
-    lastmod: seoReleaseDate,
+    lastmod: latestEditorialDate(seoReleaseDate, "2026-12-30"),
     changefreq: "monthly",
     priority: "0.8",
   },

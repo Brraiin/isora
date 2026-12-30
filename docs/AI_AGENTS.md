@@ -91,6 +91,13 @@ editoriales et modifications significatives des gabarits. Ne jamais remplacer
 ces dates par celle de chaque build. La constante `seoReleaseDate` du generateur
 est avancee seulement lors d'une vraie modification des gabarits publics ou de la methode.
 
+Quand une révision d’article ne concerne pas toutes ses fiches liées, conserver
+dans `editorialChecks.linkedClaimsUpdatedAt` la date ISO de la dernière mise à
+jour commune. L’article conserve sa propre date `updatedAt`. Pour une fiche
+effectivement révisée, dater le contenu et citer la source de son bandeau dans
+`src/data/manual-claim-updates.json`. Retirer la date commune explicite lors
+d’une nouvelle révision qui concerne toutes les fiches liées.
+
 ## Blog quotidien IA + SEO
 
 Le blog quotidien Isora vit dans ce projet, au chemin canonique :

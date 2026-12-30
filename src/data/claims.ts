@@ -2452,7 +2452,7 @@ const rawClaims: RawClaim[] = [
     title: "Masculinisme : définition Isora et usages péjoratifs des sources",
     metric: "4 axes",
     summary:
-      "Isora emploie masculinisme pour le combat factuel et pacifique contre les asymétries en défaveur des garçons et des hommes. Lorsqu'une source utilise ce mot pour désigner l'antiféminisme, le virilisme, la misogynie ou des actes violents, le site conserve son intitulé exact pour la traçabilité mais ne reprend pas cette qualification à son compte. L'opposition de principe ou la disqualification systématique de ce combat pacifique relève de l'antimasculinisme. Chaque élément est classé séparément selon son contenu observable.",
+      "Pour isora, le masculinisme désigne le combat pacifique contre les asymétries en défaveur des garçons et des hommes. L’Office québécois de la langue française regroupe sous ce mot les mouvements qui concernent la condition masculine, tout en signalant une connotation péjorative. Dans son rapport de 2026, le Sénat français emploie le même terme pour désigner une forme politisée de misogynie et d’antiféminisme. Ces trois définitions couvrent des réalités différentes.",
     tags: [
       "vocabulaire",
       "masculinisme",
@@ -2461,6 +2461,8 @@ const rawClaims: RawClaim[] = [
       "antimasculinisme",
       "virilisme",
       "féminilisme",
+      "misandrie",
+      "misogynie",
       "dictionnaires",
       "représentations",
     ],
@@ -2568,9 +2570,9 @@ const rawClaims: RawClaim[] = [
       en: {
         title: "Masculinism: Isora's definition and sources' pejorative uses",
         summary:
-          "Isora uses masculinism for factual and peaceful action against asymmetries disadvantaging boys and men. When a source uses the French word masculinisme for anti-feminism, virilism, misogyny or violent acts, the site preserves the exact source title for traceability but does not adopt that classification. Principled opposition to, or systematic disqualification of, that peaceful advocacy is anti-masculinism. Each element is classified separately from observable content.",
+          "isora uses the French word masculinisme for peaceful advocacy addressing disadvantages faced by boys and men. The Office québécois de la langue française uses it for social movements concerned with the condition of men and notes a negative connotation. In its 2026 report, the French Senate uses the same term for a politicized form of misogyny and anti-feminism. These definitions differ in scope.",
         nuance:
-          "Updated on 11 August 2026: Isora separates four independent axes. Advocacy: feminism addresses asymmetries disadvantaging girls and women; masculinism addresses those disadvantaging boys and men. Principled opposition or systematic disqualification: anti-feminism and anti-masculinism. Traditional gender-role norms: virilism prescribes a traditional virile male role; the editorial neologism féminilisme prescribes a traditional feminine female role. Hostility: misandry means hatred or contempt of men; misogyny means hatred or contempt of women. A source title or quotation is preserved exactly, but its terminology does not control Isora's classification. Each qualification requires separate observable evidence, and a disagreement with one statistic, method or claim is not enough.",
+          "Updated on 31 December 2026 to compare the Québec terminology entry and the French Senate report. The isora glossary distinguishes advocacy (feminism or masculinism), opposition to it in principle (anti-feminism or anti-masculinism), the prescription of traditional gender roles (virilism or the editorial term féminilisme), and hostility towards either sex (misandry or misogyny). Advocacy for women alone does not establish misandry, and advocacy for men alone does not establish misogyny. Disagreement over a specific measure does not establish opposition to the cause. The sources document uses of words and do not measure how common these attitudes are.",
         sourcePopulation:
           "Material examined by the sources: dictionary and terminology entries for the French words masculinisme, féminisme, misogyne and misandre; 2026 public reports by the HCE and the French Senate; and social-science work on virility, hegemonic masculinity and emphasized femininity. These sources do not measure chromosomes.",
         tags: [
@@ -2581,15 +2583,17 @@ const rawClaims: RawClaim[] = [
           "anti-masculinism",
           "virilism",
           "féminilisme",
+          "misandry",
+          "misogyny",
           "dictionaries",
           "representations",
         ],
       },
     },
     confidence: "forte",
-    lastChecked: "11 août 2026",
+    lastChecked: "31 décembre 2026",
     nuance:
-      "Mise à jour du 11 août 2026 : Isora sépare quatre axes indépendants. Combat : féminisme pour les asymétries en défaveur des filles et des femmes; masculinisme pour celles en défaveur des garçons et des hommes. Opposition de principe ou disqualification systématique : antiféminisme et antimasculinisme. Normes de rôles traditionnels : virilisme et féminilisme. Hostilité : misandrie et misogynie. Le titre ou la citation d'une source reste exact, mais son vocabulaire ne détermine pas la qualification d'Isora. Chaque qualification exige un contenu observable distinct, et un désaccord avec une statistique, une méthode ou une revendication précise ne suffit pas. Une revendication masculine pacifique ne doit jamais être assimilée à l'antiféminisme, au virilisme, à la misogynie ou à la violence par simple association.",
+      "Mise à jour du 31 décembre 2026 sur les différences de sens entre la fiche québécoise et le rapport du Sénat. Le lexique d’isora distingue l’objet du combat (féminisme ou masculinisme), son rejet de principe (antiféminisme ou antimasculinisme), la prescription de rôles traditionnels (virilisme ou féminilisme) et l’hostilité envers un sexe (misandrie ou misogynie). Défendre les femmes ne suffit pas à établir la misandrie, pas plus que défendre les hommes ne suffit à établir la misogynie. Contester une mesure précise ne signifie pas rejeter un combat. Ces sources documentent des usages du vocabulaire sans mesurer la fréquence de ces attitudes.",
   },
   {
     id: "hommes-perception-garde-enfants-hce-2025",
